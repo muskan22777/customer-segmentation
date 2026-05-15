@@ -1,0 +1,2001 @@
+CustomerID,Age,Gender,City,Tenure_Months,Recency_Days,Frequency,Monetary_Value,Satisfaction_Score,Preferred_Category,Returns,Cluster,Segment
+CUST1000,41,Female,Jaipur,35,37,14,3234.89,7,Fashion,0,2,Loyal Customers
+CUST1001,62,Male,Hyderabad,4,354,2,158.83,4,Fashion,1,0,Lost Customers
+CUST1002,52,Male,Kolkata,12,116,7,1831.05,5,Fashion,3,0,Lost Customers
+CUST1003,26,Female,Jaipur,15,134,6,819.97,5,Electronics,0,3,Lost Customers
+CUST1004,27,Male,Jaipur,46,26,35,8847.95,9,Electronics,11,1,Champions
+CUST1005,28,Male,Mumbai,30,25,47,7268.7,9,Electronics,23,1,Champions
+CUST1006,35,Male,Delhi,45,29,48,11059.67,8,Fashion,0,1,Champions
+CUST1007,39,Female,Delhi,9,223,1,226.86,2,Groceries,0,3,Lost Customers
+CUST1008,59,Female,Bangalore,11,98,8,1226.47,6,Groceries,0,0,Lost Customers
+CUST1009,45,Female,Pune,9,123,9,2680.34,5,Sports,3,0,Lost Customers
+CUST1010,33,Male,Kolkata,51,28,28,8581.94,9,Fashion,8,1,Champions
+CUST1011,59,Female,Kolkata,4,280,4,354.19,3,Home & Living,2,0,Lost Customers
+CUST1012,36,Male,Jaipur,5,238,3,442.38,3,Home & Living,1,3,Lost Customers
+CUST1013,36,Male,Jaipur,15,17,15,3783.35,6,Electronics,6,2,Loyal Customers
+CUST1014,44,Male,Jaipur,29,15,32,7369.32,9,Groceries,12,1,Champions
+CUST1015,32,Male,Jaipur,56,3,41,9153.57,8,Sports,15,1,Champions
+CUST1016,33,Male,Jaipur,25,52,12,4201.62,7,Electronics,3,2,Loyal Customers
+CUST1017,40,Male,Pune,34,20,14,6835.63,6,Sports,1,2,Loyal Customers
+CUST1018,54,Male,Chennai,34,13,19,6409.64,9,Electronics,2,2,Loyal Customers
+CUST1019,29,Male,Hyderabad,16,42,11,5596.77,8,Sports,0,2,Loyal Customers
+CUST1020,30,Female,Hyderabad,7,109,8,2275.61,6,Electronics,4,3,Lost Customers
+CUST1021,36,Female,Jaipur,51,24,48,17288.83,9,Sports,23,1,Champions
+CUST1022,47,Male,Kolkata,13,35,8,3199.37,6,Fashion,1,2,Loyal Customers
+CUST1023,49,Female,Bangalore,28,20,16,4177.53,6,Groceries,2,2,Loyal Customers
+CUST1024,29,Female,Jaipur,13,42,11,5696.47,8,Home & Living,5,2,Loyal Customers
+CUST1025,27,Male,Kolkata,8,132,6,1067.95,5,Sports,2,3,Lost Customers
+CUST1026,41,Female,Chennai,32,25,28,18554.12,10,Fashion,2,1,Champions
+CUST1027,50,Female,Pune,13,42,13,5353.66,9,Home & Living,4,2,Loyal Customers
+CUST1028,49,Female,Mumbai,19,131,8,1451.0,6,Electronics,1,0,Lost Customers
+CUST1029,43,Male,Mumbai,26,6,37,6911.81,9,Home & Living,12,1,Champions
+CUST1030,38,Female,Pune,20,130,8,2316.68,5,Sports,4,3,Lost Customers
+CUST1031,25,Male,Chennai,48,4,31,8628.41,9,Groceries,8,1,Champions
+CUST1032,28,Male,Chennai,27,27,28,16147.9,9,Electronics,7,1,Champions
+CUST1033,46,Female,Hyderabad,1,276,3,171.07,4,Groceries,0,0,Lost Customers
+CUST1034,38,Female,Chennai,5,213,2,870.13,4,Groceries,1,3,Lost Customers
+CUST1035,26,Male,Delhi,4,310,1,184.47,3,Electronics,0,3,Lost Customers
+CUST1036,39,Female,Kolkata,33,17,14,4152.14,9,Electronics,2,2,Loyal Customers
+CUST1037,43,Male,Bangalore,43,26,43,7558.73,8,Home & Living,6,1,Champions
+CUST1038,22,Female,Delhi,17,87,6,1461.28,5,Groceries,2,3,Lost Customers
+CUST1039,33,Male,Delhi,17,50,8,3344.79,7,Electronics,4,2,Loyal Customers
+CUST1040,32,Male,Mumbai,42,12,20,5684.73,9,Sports,0,1,Champions
+CUST1041,43,Female,Mumbai,24,44,15,4348.72,9,Sports,4,2,Loyal Customers
+CUST1042,25,Male,Chennai,49,6,22,5550.82,10,Electronics,9,1,Champions
+CUST1043,26,Male,Mumbai,8,256,2,938.58,1,Electronics,1,3,Lost Customers
+CUST1044,50,Male,Jaipur,20,30,10,6399.31,8,Groceries,5,2,Loyal Customers
+CUST1045,20,Female,Jaipur,13,78,5,828.72,6,Sports,0,3,Lost Customers
+CUST1046,28,Male,Hyderabad,24,54,19,5373.04,7,Fashion,4,2,Loyal Customers
+CUST1047,50,Male,Mumbai,24,17,16,5182.01,8,Home & Living,1,2,Loyal Customers
+CUST1048,28,Male,Bangalore,15,27,9,5326.46,7,Home & Living,3,2,Loyal Customers
+CUST1049,43,Male,Delhi,38,17,47,11063.6,8,Sports,8,1,Champions
+CUST1050,30,Female,Bangalore,10,351,2,899.24,2,Electronics,0,3,Lost Customers
+CUST1051,25,Female,Bangalore,7,98,6,929.62,4,Fashion,0,3,Lost Customers
+CUST1052,60,Male,Kolkata,1,318,2,579.24,3,Fashion,0,0,Lost Customers
+CUST1053,48,Female,Mumbai,9,362,2,602.78,3,Home & Living,0,0,Lost Customers
+CUST1054,54,Male,Chennai,18,113,5,1574.83,6,Fashion,1,0,Lost Customers
+CUST1055,20,Female,Kolkata,3,337,4,818.54,4,Electronics,2,3,Lost Customers
+CUST1056,28,Female,Jaipur,56,23,25,13732.98,10,Home & Living,4,1,Champions
+CUST1057,25,Female,Bangalore,24,7,18,5671.68,10,Sports,9,2,Loyal Customers
+CUST1058,35,Female,Bangalore,54,28,32,14553.53,10,Electronics,16,1,Champions
+CUST1059,43,Female,Pune,31,47,12,4655.43,9,Electronics,6,2,Loyal Customers
+CUST1060,32,Male,Bangalore,35,13,8,2702.76,9,Groceries,4,2,Loyal Customers
+CUST1061,49,Male,Delhi,22,13,17,2194.98,9,Groceries,1,2,Loyal Customers
+CUST1062,47,Female,Chennai,10,155,3,232.36,1,Sports,1,0,Lost Customers
+CUST1063,31,Male,Mumbai,29,46,10,6442.02,9,Sports,4,2,Loyal Customers
+CUST1064,43,Male,Chennai,33,56,11,2154.69,9,Electronics,0,2,Loyal Customers
+CUST1065,48,Male,Delhi,34,22,9,2841.68,8,Fashion,4,2,Loyal Customers
+CUST1066,36,Male,Hyderabad,44,19,35,10136.72,10,Groceries,0,1,Champions
+CUST1067,52,Female,Bangalore,2,241,3,225.28,3,Sports,0,0,Lost Customers
+CUST1068,43,Male,Chennai,44,3,32,14351.09,8,Home & Living,1,1,Champions
+CUST1069,29,Female,Bangalore,6,160,2,580.05,1,Home & Living,0,3,Lost Customers
+CUST1070,31,Male,Bangalore,11,140,6,1666.96,4,Fashion,3,3,Lost Customers
+CUST1071,28,Female,Jaipur,34,12,46,12378.97,8,Groceries,10,1,Champions
+CUST1072,38,Female,Bangalore,50,25,31,17983.66,9,Home & Living,6,1,Champions
+CUST1073,26,Male,Mumbai,8,258,3,280.43,4,Electronics,0,3,Lost Customers
+CUST1074,22,Male,Pune,10,131,5,1279.75,4,Sports,2,3,Lost Customers
+CUST1075,48,Female,Delhi,16,139,4,1692.11,6,Fashion,1,0,Lost Customers
+CUST1076,43,Male,Pune,8,80,6,2511.09,5,Groceries,2,0,Lost Customers
+CUST1077,32,Male,Bangalore,30,18,22,19919.73,9,Electronics,3,1,Champions
+CUST1078,32,Female,Chennai,24,34,12,5702.38,9,Home & Living,0,2,Loyal Customers
+CUST1079,32,Female,Pune,46,1,49,14204.06,8,Home & Living,5,1,Champions
+CUST1080,31,Male,Bangalore,2,224,3,594.22,1,Groceries,1,3,Lost Customers
+CUST1081,53,Female,Delhi,15,75,4,692.16,5,Fashion,1,0,Lost Customers
+CUST1082,29,Female,Kolkata,18,22,15,3476.45,8,Groceries,5,2,Loyal Customers
+CUST1083,37,Male,Bangalore,44,29,15,13234.71,10,Electronics,0,1,Champions
+CUST1084,37,Female,Pune,21,31,8,5598.96,9,Home & Living,3,2,Loyal Customers
+CUST1085,41,Female,Kolkata,31,41,9,3209.66,6,Home & Living,4,2,Loyal Customers
+CUST1086,31,Female,Jaipur,19,118,9,2301.64,5,Fashion,2,3,Lost Customers
+CUST1087,50,Male,Delhi,22,135,3,1293.97,5,Fashion,1,0,Lost Customers
+CUST1088,41,Male,Pune,2,363,2,906.15,4,Sports,1,0,Lost Customers
+CUST1089,28,Male,Bangalore,22,38,19,2509.46,8,Fashion,3,2,Loyal Customers
+CUST1090,37,Female,Jaipur,42,4,32,18378.08,8,Home & Living,4,1,Champions
+CUST1091,48,Male,Jaipur,6,76,4,605.73,6,Fashion,2,0,Lost Customers
+CUST1092,32,Female,Hyderabad,10,82,7,2282.62,4,Groceries,0,3,Lost Customers
+CUST1093,28,Female,Mumbai,17,127,9,2859.96,4,Sports,3,3,Lost Customers
+CUST1094,37,Female,Mumbai,19,100,5,1644.25,6,Home & Living,2,2,Loyal Customers
+CUST1095,31,Male,Mumbai,13,50,9,4760.35,9,Groceries,0,2,Loyal Customers
+CUST1096,29,Female,Kolkata,20,45,14,5038.76,9,Home & Living,1,2,Loyal Customers
+CUST1097,39,Female,Pune,32,12,19,6872.96,9,Electronics,3,2,Loyal Customers
+CUST1098,41,Female,Kolkata,33,21,49,15003.0,8,Sports,9,1,Champions
+CUST1099,26,Female,Pune,45,14,27,10686.41,8,Fashion,2,1,Champions
+CUST1100,41,Female,Jaipur,35,25,17,11064.35,9,Sports,8,1,Champions
+CUST1101,39,Male,Jaipur,21,119,4,2193.86,6,Home & Living,1,2,Loyal Customers
+CUST1102,37,Male,Delhi,26,21,18,4876.78,7,Sports,5,2,Loyal Customers
+CUST1103,50,Male,Pune,18,16,12,3709.02,9,Home & Living,2,2,Loyal Customers
+CUST1104,53,Female,Bangalore,3,266,4,593.54,1,Electronics,2,0,Lost Customers
+CUST1105,49,Male,Chennai,15,34,15,4289.98,9,Electronics,4,2,Loyal Customers
+CUST1106,42,Female,Hyderabad,34,43,9,4420.39,9,Fashion,0,2,Loyal Customers
+CUST1107,34,Male,Delhi,14,64,6,1861.21,4,Home & Living,2,3,Lost Customers
+CUST1108,37,Male,Chennai,24,51,16,5112.07,8,Sports,7,2,Loyal Customers
+CUST1109,35,Male,Hyderabad,24,8,18,10822.49,8,Home & Living,8,2,Loyal Customers
+CUST1110,53,Male,Hyderabad,28,56,16,5450.0,7,Home & Living,8,2,Loyal Customers
+CUST1111,26,Female,Chennai,38,11,47,19369.01,8,Sports,5,1,Champions
+CUST1112,35,Male,Kolkata,10,187,2,826.27,2,Groceries,1,3,Lost Customers
+CUST1113,62,Male,Mumbai,11,155,1,533.2,4,Groceries,0,0,Lost Customers
+CUST1114,47,Male,Jaipur,17,136,4,2634.46,5,Home & Living,2,0,Lost Customers
+CUST1115,43,Male,Chennai,9,197,4,740.55,4,Electronics,1,0,Lost Customers
+CUST1116,35,Female,Hyderabad,10,168,3,165.77,2,Groceries,0,3,Lost Customers
+CUST1117,35,Female,Kolkata,39,27,48,15474.67,9,Sports,9,1,Champions
+CUST1118,64,Male,Mumbai,1,157,2,746.5,3,Groceries,1,0,Lost Customers
+CUST1119,49,Male,Delhi,23,33,9,5858.13,6,Home & Living,4,2,Loyal Customers
+CUST1120,38,Female,Jaipur,8,305,2,824.28,2,Fashion,0,3,Lost Customers
+CUST1121,54,Male,Bangalore,11,349,4,185.86,1,Home & Living,0,0,Lost Customers
+CUST1122,49,Male,Delhi,35,54,17,6506.92,8,Groceries,0,2,Loyal Customers
+CUST1123,27,Female,Bangalore,43,25,43,12223.24,8,Groceries,16,1,Champions
+CUST1124,44,Female,Chennai,29,48,18,3377.74,6,Home & Living,4,2,Loyal Customers
+CUST1125,45,Female,Chennai,12,36,9,5283.16,7,Home & Living,3,2,Loyal Customers
+CUST1126,58,Female,Mumbai,9,236,2,855.83,1,Electronics,1,0,Lost Customers
+CUST1127,46,Female,Bangalore,4,247,4,354.23,1,Groceries,0,0,Lost Customers
+CUST1128,43,Male,Kolkata,30,3,26,16381.64,10,Fashion,7,1,Champions
+CUST1129,50,Male,Delhi,21,14,12,5815.54,9,Home & Living,4,2,Loyal Customers
+CUST1130,46,Female,Hyderabad,27,38,15,2930.68,8,Electronics,2,2,Loyal Customers
+CUST1131,32,Male,Jaipur,12,13,17,6703.92,8,Groceries,7,2,Loyal Customers
+CUST1132,34,Female,Mumbai,27,29,48,16608.59,10,Electronics,22,1,Champions
+CUST1133,48,Male,Mumbai,20,32,12,3959.12,6,Home & Living,5,2,Loyal Customers
+CUST1134,57,Female,Chennai,7,219,1,750.82,3,Sports,0,0,Lost Customers
+CUST1135,49,Female,Hyderabad,26,29,10,6413.67,9,Groceries,3,2,Loyal Customers
+CUST1136,50,Female,Chennai,29,56,16,6242.13,7,Electronics,2,2,Loyal Customers
+CUST1137,55,Male,Pune,12,137,3,1427.35,5,Sports,1,0,Lost Customers
+CUST1138,37,Male,Delhi,21,58,18,4072.35,9,Electronics,0,2,Loyal Customers
+CUST1139,34,Female,Kolkata,4,288,4,138.18,4,Electronics,2,3,Lost Customers
+CUST1140,18,Female,Mumbai,9,298,1,192.26,3,Electronics,0,3,Lost Customers
+CUST1141,34,Male,Kolkata,17,33,9,5486.05,6,Fashion,4,2,Loyal Customers
+CUST1142,36,Female,Hyderabad,24,26,9,6035.35,7,Home & Living,4,2,Loyal Customers
+CUST1143,39,Male,Kolkata,27,12,8,5505.85,8,Electronics,0,2,Loyal Customers
+CUST1144,31,Male,Bangalore,29,12,17,2815.18,6,Home & Living,2,2,Loyal Customers
+CUST1145,38,Male,Hyderabad,57,8,28,15555.5,8,Groceries,12,1,Champions
+CUST1146,59,Male,Jaipur,6,142,8,1866.08,4,Sports,2,0,Lost Customers
+CUST1147,38,Female,Kolkata,21,28,19,3133.64,6,Home & Living,6,2,Loyal Customers
+CUST1148,29,Female,Jaipur,31,2,36,15090.54,10,Groceries,17,1,Champions
+CUST1149,45,Female,Hyderabad,31,25,14,6530.44,9,Electronics,0,2,Loyal Customers
+CUST1150,22,Male,Pune,11,161,2,451.61,4,Electronics,0,3,Lost Customers
+CUST1151,54,Female,Jaipur,12,37,12,2341.77,7,Electronics,2,2,Loyal Customers
+CUST1152,39,Male,Hyderabad,27,22,19,6081.67,8,Groceries,5,2,Loyal Customers
+CUST1153,51,Female,Mumbai,29,38,15,6951.81,8,Electronics,7,2,Loyal Customers
+CUST1154,19,Male,Hyderabad,6,211,1,979.39,2,Electronics,0,3,Lost Customers
+CUST1155,36,Male,Hyderabad,28,14,9,5522.77,8,Groceries,2,2,Loyal Customers
+CUST1156,35,Female,Pune,7,69,4,1707.6,5,Fashion,2,3,Lost Customers
+CUST1157,57,Female,Hyderabad,14,114,9,930.28,5,Groceries,3,0,Lost Customers
+CUST1158,29,Female,Kolkata,33,44,9,3337.01,8,Groceries,1,2,Loyal Customers
+CUST1159,25,Female,Bangalore,14,132,3,2180.14,6,Home & Living,1,3,Lost Customers
+CUST1160,53,Male,Bangalore,21,38,11,6733.67,6,Groceries,4,2,Loyal Customers
+CUST1161,44,Male,Chennai,18,81,6,2252.85,4,Home & Living,2,0,Lost Customers
+CUST1162,20,Male,Pune,15,108,3,1625.64,4,Fashion,1,3,Lost Customers
+CUST1163,44,Male,Pune,21,41,13,6885.03,7,Fashion,2,2,Loyal Customers
+CUST1164,39,Male,Mumbai,38,20,35,18718.23,8,Groceries,16,1,Champions
+CUST1165,37,Male,Chennai,8,192,1,703.61,3,Home & Living,0,3,Lost Customers
+CUST1166,32,Female,Jaipur,22,56,8,3072.03,9,Groceries,4,2,Loyal Customers
+CUST1167,25,Female,Jaipur,34,18,17,8230.17,9,Fashion,1,1,Champions
+CUST1168,37,Female,Mumbai,26,6,33,12402.51,9,Groceries,13,1,Champions
+CUST1169,36,Female,Bangalore,14,67,5,2426.86,4,Electronics,2,3,Lost Customers
+CUST1170,56,Female,Bangalore,14,119,6,2788.14,5,Sports,1,0,Lost Customers
+CUST1171,26,Female,Mumbai,45,29,29,5960.1,10,Sports,3,1,Champions
+CUST1172,49,Female,Kolkata,35,31,14,2280.88,9,Electronics,6,2,Loyal Customers
+CUST1173,28,Male,Jaipur,17,12,13,5275.87,7,Sports,4,2,Loyal Customers
+CUST1174,26,Male,Hyderabad,8,133,6,2160.55,4,Groceries,2,3,Lost Customers
+CUST1175,36,Male,Mumbai,50,4,19,5119.47,9,Sports,9,1,Champions
+CUST1176,51,Female,Mumbai,10,111,3,2570.29,5,Fashion,1,0,Lost Customers
+CUST1177,36,Male,Bangalore,17,48,8,3593.04,8,Electronics,4,2,Loyal Customers
+CUST1178,40,Male,Kolkata,3,319,3,854.12,2,Electronics,0,0,Lost Customers
+CUST1179,38,Male,Kolkata,46,15,37,7688.8,8,Sports,1,1,Champions
+CUST1180,49,Female,Mumbai,33,46,13,5947.16,6,Groceries,1,2,Loyal Customers
+CUST1181,39,Male,Delhi,59,19,28,6822.43,9,Home & Living,10,1,Champions
+CUST1182,36,Female,Hyderabad,6,355,3,151.96,3,Groceries,0,3,Lost Customers
+CUST1183,50,Female,Jaipur,3,286,3,778.48,3,Fashion,0,0,Lost Customers
+CUST1184,40,Female,Chennai,33,38,9,3637.76,6,Sports,0,2,Loyal Customers
+CUST1185,43,Male,Chennai,22,123,7,1343.02,6,Fashion,0,2,Loyal Customers
+CUST1186,56,Male,Pune,5,344,3,795.69,1,Electronics,0,0,Lost Customers
+CUST1187,34,Female,Jaipur,16,84,5,1685.64,5,Electronics,1,3,Lost Customers
+CUST1188,28,Male,Bangalore,33,37,16,4678.28,9,Home & Living,2,2,Loyal Customers
+CUST1189,46,Male,Chennai,30,50,14,4256.47,7,Groceries,2,2,Loyal Customers
+CUST1190,42,Female,Hyderabad,25,21,44,14716.61,9,Electronics,7,1,Champions
+CUST1191,62,Male,Chennai,2,185,3,159.91,2,Home & Living,1,0,Lost Customers
+CUST1192,36,Female,Jaipur,3,272,2,389.05,2,Groceries,0,3,Lost Customers
+CUST1193,30,Female,Bangalore,16,121,6,1660.6,6,Fashion,1,3,Lost Customers
+CUST1194,29,Female,Mumbai,35,58,16,2026.57,8,Home & Living,7,2,Loyal Customers
+CUST1195,43,Male,Jaipur,24,18,17,4740.16,7,Fashion,3,2,Loyal Customers
+CUST1196,48,Male,Hyderabad,12,140,5,2177.89,4,Sports,1,0,Lost Customers
+CUST1197,20,Female,Hyderabad,5,294,4,782.84,4,Fashion,0,3,Lost Customers
+CUST1198,59,Female,Jaipur,11,363,2,240.83,2,Groceries,0,0,Lost Customers
+CUST1199,49,Female,Bangalore,17,99,7,1037.28,5,Electronics,1,0,Lost Customers
+CUST1200,45,Female,Mumbai,23,61,4,1457.0,5,Electronics,2,2,Loyal Customers
+CUST1201,25,Female,Hyderabad,53,3,17,14545.61,8,Sports,3,1,Champions
+CUST1202,39,Male,Pune,38,7,36,5947.1,10,Home & Living,4,1,Champions
+CUST1203,25,Male,Pune,1,233,4,235.55,1,Sports,0,3,Lost Customers
+CUST1204,25,Female,Jaipur,19,94,9,1893.34,6,Sports,4,3,Lost Customers
+CUST1205,35,Male,Jaipur,56,6,32,17673.07,9,Groceries,11,1,Champions
+CUST1206,34,Male,Bangalore,26,11,45,17020.22,8,Sports,12,1,Champions
+CUST1207,40,Male,Hyderabad,16,94,6,2729.28,5,Sports,2,2,Loyal Customers
+CUST1208,42,Male,Jaipur,55,22,45,16465.3,10,Groceries,2,1,Champions
+CUST1209,34,Female,Chennai,42,3,30,11222.23,8,Sports,14,1,Champions
+CUST1210,38,Male,Kolkata,31,28,18,5380.63,9,Groceries,1,2,Loyal Customers
+CUST1211,24,Female,Pune,17,114,6,1819.19,5,Electronics,1,3,Lost Customers
+CUST1212,30,Female,Bangalore,16,143,8,1982.9,4,Fashion,2,3,Lost Customers
+CUST1213,36,Female,Pune,20,30,19,4501.8,7,Groceries,0,2,Loyal Customers
+CUST1214,34,Female,Delhi,13,123,9,1998.26,5,Electronics,4,3,Lost Customers
+CUST1215,43,Male,Bangalore,12,55,9,2095.72,8,Home & Living,3,2,Loyal Customers
+CUST1216,51,Female,Chennai,24,39,13,4679.68,6,Electronics,5,2,Loyal Customers
+CUST1217,30,Female,Hyderabad,13,125,6,696.39,6,Sports,3,3,Lost Customers
+CUST1218,39,Female,Bangalore,21,149,8,2789.18,5,Sports,2,3,Lost Customers
+CUST1219,40,Male,Mumbai,8,333,4,437.9,4,Groceries,2,0,Lost Customers
+CUST1220,50,Male,Chennai,13,143,7,2743.41,6,Home & Living,3,0,Lost Customers
+CUST1221,36,Male,Bangalore,15,112,9,1489.9,5,Groceries,1,3,Lost Customers
+CUST1222,26,Female,Jaipur,43,18,21,8161.9,9,Fashion,3,1,Champions
+CUST1223,32,Female,Hyderabad,19,24,12,4649.41,9,Groceries,5,2,Loyal Customers
+CUST1224,34,Male,Chennai,28,17,15,2648.39,9,Home & Living,4,2,Loyal Customers
+CUST1225,45,Female,Kolkata,17,35,13,6491.19,8,Fashion,6,2,Loyal Customers
+CUST1226,49,Female,Delhi,5,268,3,607.07,4,Groceries,1,0,Lost Customers
+CUST1227,44,Male,Kolkata,12,57,19,4439.17,8,Fashion,8,2,Loyal Customers
+CUST1228,51,Male,Mumbai,9,332,2,353.73,2,Fashion,0,0,Lost Customers
+CUST1229,34,Male,Kolkata,20,135,3,2655.51,6,Sports,0,3,Lost Customers
+CUST1230,45,Female,Mumbai,23,91,3,2851.05,4,Home & Living,1,0,Lost Customers
+CUST1231,52,Female,Jaipur,14,47,10,5290.41,9,Home & Living,2,2,Loyal Customers
+CUST1232,36,Female,Bangalore,22,148,8,2758.25,4,Sports,0,3,Lost Customers
+CUST1233,34,Male,Jaipur,19,35,13,3149.13,6,Groceries,5,2,Loyal Customers
+CUST1234,27,Male,Pune,51,6,42,7479.53,10,Fashion,15,1,Champions
+CUST1235,27,Female,Bangalore,11,81,7,1941.54,5,Fashion,2,3,Lost Customers
+CUST1236,32,Male,Mumbai,31,21,8,5647.32,6,Sports,1,2,Loyal Customers
+CUST1237,37,Male,Pune,43,20,36,16275.14,8,Home & Living,0,1,Champions
+CUST1238,43,Male,Chennai,13,60,9,998.76,5,Groceries,1,2,Loyal Customers
+CUST1239,41,Male,Jaipur,51,15,27,12021.04,8,Fashion,5,1,Champions
+CUST1240,56,Female,Pune,2,359,3,637.22,1,Fashion,0,0,Lost Customers
+CUST1241,34,Female,Kolkata,8,320,1,786.6,3,Electronics,0,3,Lost Customers
+CUST1242,40,Male,Mumbai,4,329,2,796.2,2,Home & Living,0,0,Lost Customers
+CUST1243,38,Male,Jaipur,13,56,8,5980.04,9,Home & Living,0,2,Loyal Customers
+CUST1244,32,Female,Hyderabad,31,13,28,18724.49,10,Electronics,10,1,Champions
+CUST1245,56,Male,Mumbai,11,191,2,149.97,3,Fashion,0,0,Lost Customers
+CUST1246,51,Female,Pune,17,30,12,6175.33,7,Sports,4,2,Loyal Customers
+CUST1247,58,Male,Bangalore,1,341,3,572.26,3,Electronics,0,0,Lost Customers
+CUST1248,36,Male,Mumbai,7,264,2,701.08,4,Groceries,1,3,Lost Customers
+CUST1249,54,Female,Pune,3,177,2,657.65,4,Fashion,0,0,Lost Customers
+CUST1250,47,Female,Kolkata,28,52,11,6816.8,6,Home & Living,5,2,Loyal Customers
+CUST1251,41,Male,Hyderabad,19,28,17,3390.65,9,Electronics,1,2,Loyal Customers
+CUST1252,29,Female,Delhi,8,197,4,586.9,4,Home & Living,1,3,Lost Customers
+CUST1253,43,Male,Jaipur,35,53,18,2461.8,9,Sports,8,2,Loyal Customers
+CUST1254,34,Female,Jaipur,32,2,17,8699.88,9,Fashion,2,2,Loyal Customers
+CUST1255,46,Male,Bangalore,21,126,7,786.99,4,Home & Living,0,0,Lost Customers
+CUST1256,51,Female,Hyderabad,7,330,4,470.08,3,Home & Living,2,0,Lost Customers
+CUST1257,20,Male,Delhi,7,63,9,1247.14,5,Sports,0,3,Lost Customers
+CUST1258,40,Male,Kolkata,6,143,3,2556.24,5,Fashion,1,3,Lost Customers
+CUST1259,29,Male,Jaipur,29,14,29,11507.66,8,Home & Living,14,1,Champions
+CUST1260,40,Female,Kolkata,8,146,6,1953.54,5,Groceries,3,3,Lost Customers
+CUST1261,25,Male,Jaipur,7,287,1,948.39,3,Sports,0,3,Lost Customers
+CUST1262,40,Female,Hyderabad,25,26,43,8394.13,8,Groceries,10,1,Champions
+CUST1263,53,Female,Kolkata,24,37,19,2516.33,8,Sports,5,2,Loyal Customers
+CUST1264,48,Female,Kolkata,10,271,2,333.7,1,Fashion,0,0,Lost Customers
+CUST1265,20,Male,Mumbai,13,90,6,568.13,4,Electronics,0,3,Lost Customers
+CUST1266,40,Female,Pune,20,122,4,1398.02,4,Groceries,0,3,Lost Customers
+CUST1267,36,Female,Mumbai,18,139,8,2514.29,4,Sports,2,3,Lost Customers
+CUST1268,49,Male,Chennai,24,55,15,6042.03,6,Groceries,3,2,Loyal Customers
+CUST1269,44,Female,Delhi,34,15,12,6668.75,6,Sports,1,2,Loyal Customers
+CUST1270,35,Male,Pune,4,169,2,245.1,1,Sports,0,3,Lost Customers
+CUST1271,36,Female,Bangalore,11,277,4,204.72,3,Electronics,2,3,Lost Customers
+CUST1272,49,Female,Jaipur,10,296,4,595.6,4,Sports,0,0,Lost Customers
+CUST1273,18,Female,Chennai,3,294,3,329.8,4,Fashion,1,3,Lost Customers
+CUST1274,42,Male,Jaipur,15,23,12,2350.54,9,Home & Living,5,2,Loyal Customers
+CUST1275,40,Male,Pune,13,13,17,2841.02,8,Groceries,8,2,Loyal Customers
+CUST1276,58,Male,Jaipur,15,104,4,2715.45,4,Groceries,1,0,Lost Customers
+CUST1277,24,Male,Pune,12,133,8,1828.24,5,Sports,4,3,Lost Customers
+CUST1278,23,Female,Kolkata,11,65,4,1092.86,5,Fashion,0,3,Lost Customers
+CUST1279,22,Male,Mumbai,15,133,6,1038.01,6,Home & Living,2,3,Lost Customers
+CUST1280,22,Female,Bangalore,6,345,1,755.53,4,Electronics,0,3,Lost Customers
+CUST1281,38,Female,Bangalore,24,29,13,5916.49,8,Electronics,3,2,Loyal Customers
+CUST1282,45,Male,Mumbai,28,21,14,4298.25,8,Fashion,2,2,Loyal Customers
+CUST1283,26,Female,Delhi,48,29,19,9608.25,9,Electronics,9,1,Champions
+CUST1284,53,Male,Bangalore,15,100,3,2154.3,6,Sports,0,0,Lost Customers
+CUST1285,26,Female,Delhi,35,22,21,7031.89,8,Groceries,10,1,Champions
+CUST1286,30,Female,Jaipur,32,25,8,2048.43,8,Electronics,3,2,Loyal Customers
+CUST1287,40,Female,Delhi,15,52,17,4941.76,8,Fashion,7,2,Loyal Customers
+CUST1288,35,Female,Bangalore,23,16,14,4749.34,6,Electronics,6,2,Loyal Customers
+CUST1289,24,Male,Kolkata,21,140,6,2543.26,5,Home & Living,0,3,Lost Customers
+CUST1290,31,Male,Hyderabad,52,23,30,9979.97,10,Home & Living,2,1,Champions
+CUST1291,44,Female,Kolkata,52,13,35,17081.48,8,Home & Living,1,1,Champions
+CUST1292,22,Female,Chennai,6,299,4,711.73,4,Groceries,2,3,Lost Customers
+CUST1293,31,Female,Kolkata,33,43,18,5207.52,9,Home & Living,8,2,Loyal Customers
+CUST1294,44,Female,Mumbai,38,7,33,14721.58,8,Home & Living,4,1,Champions
+CUST1295,32,Female,Chennai,33,29,14,5689.75,7,Home & Living,1,2,Loyal Customers
+CUST1296,50,Female,Pune,12,136,4,1611.32,6,Groceries,0,0,Lost Customers
+CUST1297,29,Female,Delhi,31,30,10,6925.87,7,Home & Living,0,2,Loyal Customers
+CUST1298,50,Male,Kolkata,16,75,8,558.83,4,Sports,3,0,Lost Customers
+CUST1299,36,Male,Bangalore,54,7,40,12854.01,8,Home & Living,0,1,Champions
+CUST1300,31,Female,Hyderabad,25,15,42,16713.79,9,Home & Living,18,1,Champions
+CUST1301,38,Male,Hyderabad,22,35,18,6895.76,6,Groceries,9,2,Loyal Customers
+CUST1302,44,Female,Pune,27,36,8,6719.64,7,Home & Living,3,2,Loyal Customers
+CUST1303,59,Female,Mumbai,6,84,7,1660.17,4,Fashion,2,0,Lost Customers
+CUST1304,41,Male,Mumbai,23,96,8,827.43,6,Fashion,1,2,Loyal Customers
+CUST1305,26,Female,Jaipur,10,238,2,470.24,1,Electronics,1,3,Lost Customers
+CUST1306,29,Female,Hyderabad,12,57,11,4413.57,8,Groceries,1,2,Loyal Customers
+CUST1307,42,Female,Hyderabad,23,40,16,6826.51,6,Sports,6,2,Loyal Customers
+CUST1308,33,Female,Pune,10,83,7,673.49,5,Fashion,3,3,Lost Customers
+CUST1309,31,Female,Pune,24,21,13,2716.41,9,Sports,3,2,Loyal Customers
+CUST1310,47,Male,Kolkata,29,34,8,6187.65,7,Sports,2,2,Loyal Customers
+CUST1311,32,Male,Pune,37,16,19,14927.52,10,Home & Living,0,1,Champions
+CUST1312,31,Female,Mumbai,55,13,37,13348.68,10,Electronics,14,1,Champions
+CUST1313,44,Female,Jaipur,4,193,2,386.44,3,Groceries,1,0,Lost Customers
+CUST1314,48,Female,Bangalore,3,228,3,100.03,1,Sports,0,0,Lost Customers
+CUST1315,48,Male,Kolkata,11,143,5,2746.97,6,Fashion,0,0,Lost Customers
+CUST1316,35,Female,Hyderabad,34,14,19,3128.64,6,Groceries,6,2,Loyal Customers
+CUST1317,40,Male,Mumbai,58,15,38,11070.88,9,Fashion,14,1,Champions
+CUST1318,44,Female,Bangalore,29,1,31,12335.54,8,Electronics,2,1,Champions
+CUST1319,39,Female,Mumbai,31,44,12,4892.46,6,Home & Living,2,2,Loyal Customers
+CUST1320,38,Female,Mumbai,24,28,13,2462.5,6,Home & Living,3,2,Loyal Customers
+CUST1321,38,Female,Jaipur,13,112,7,2624.9,5,Groceries,1,3,Lost Customers
+CUST1322,28,Male,Hyderabad,21,82,5,1194.61,6,Groceries,1,3,Lost Customers
+CUST1323,29,Female,Pune,22,51,18,6662.72,8,Home & Living,5,2,Loyal Customers
+CUST1324,52,Male,Hyderabad,8,262,2,238.53,4,Groceries,0,0,Lost Customers
+CUST1325,45,Female,Bangalore,11,120,6,974.84,5,Groceries,0,0,Lost Customers
+CUST1326,35,Male,Pune,18,96,8,2330.97,4,Electronics,3,3,Lost Customers
+CUST1327,26,Male,Hyderabad,19,63,5,2826.61,5,Electronics,2,3,Lost Customers
+CUST1328,38,Female,Mumbai,26,54,14,3589.91,6,Sports,2,2,Loyal Customers
+CUST1329,30,Female,Pune,28,42,11,2830.26,8,Home & Living,4,2,Loyal Customers
+CUST1330,33,Male,Chennai,21,54,15,6929.03,8,Home & Living,1,2,Loyal Customers
+CUST1331,26,Male,Mumbai,22,97,9,1537.4,5,Fashion,1,3,Lost Customers
+CUST1332,42,Male,Hyderabad,50,25,21,12878.88,8,Sports,1,1,Champions
+CUST1333,28,Female,Delhi,24,4,31,14299.53,10,Electronics,12,1,Champions
+CUST1334,43,Female,Bangalore,59,3,22,10182.21,9,Groceries,10,1,Champions
+CUST1335,40,Male,Bangalore,58,14,32,7581.29,10,Home & Living,4,1,Champions
+CUST1336,43,Female,Pune,7,166,3,945.61,1,Groceries,1,0,Lost Customers
+CUST1337,45,Male,Kolkata,12,71,8,1399.49,4,Fashion,1,0,Lost Customers
+CUST1338,33,Female,Pune,23,32,17,2885.77,9,Groceries,4,2,Loyal Customers
+CUST1339,34,Male,Hyderabad,56,18,45,19934.57,9,Groceries,6,1,Champions
+CUST1340,50,Female,Chennai,12,18,13,2430.66,8,Fashion,3,2,Loyal Customers
+CUST1341,45,Male,Delhi,14,48,12,2582.29,8,Home & Living,5,2,Loyal Customers
+CUST1342,35,Female,Hyderabad,27,5,47,17530.59,10,Electronics,1,1,Champions
+CUST1343,39,Male,Kolkata,17,38,15,4773.44,7,Electronics,4,2,Loyal Customers
+CUST1344,46,Male,Delhi,34,25,14,5025.45,6,Sports,5,2,Loyal Customers
+CUST1345,51,Male,Delhi,15,91,7,2010.9,6,Sports,2,0,Lost Customers
+CUST1346,48,Female,Hyderabad,20,62,5,2355.73,6,Sports,0,2,Loyal Customers
+CUST1347,44,Male,Bangalore,27,19,17,10741.76,10,Sports,7,2,Loyal Customers
+CUST1348,41,Male,Kolkata,24,32,10,6390.17,6,Fashion,0,2,Loyal Customers
+CUST1349,20,Female,Pune,15,81,3,2113.93,6,Electronics,0,3,Lost Customers
+CUST1350,53,Female,Mumbai,25,59,19,6920.16,9,Home & Living,8,2,Loyal Customers
+CUST1351,22,Female,Pune,11,172,3,721.65,1,Sports,0,3,Lost Customers
+CUST1352,47,Female,Jaipur,20,137,6,691.9,4,Home & Living,3,0,Lost Customers
+CUST1353,26,Female,Pune,26,1,18,7656.23,9,Sports,4,2,Loyal Customers
+CUST1354,39,Female,Kolkata,41,25,34,7685.47,9,Sports,17,1,Champions
+CUST1355,32,Male,Kolkata,23,106,9,2454.08,6,Groceries,2,2,Loyal Customers
+CUST1356,37,Male,Bangalore,47,3,40,18114.61,8,Groceries,18,1,Champions
+CUST1357,47,Female,Bangalore,6,141,6,2327.18,6,Home & Living,0,0,Lost Customers
+CUST1358,52,Male,Jaipur,2,275,1,961.48,3,Sports,0,0,Lost Customers
+CUST1359,35,Female,Chennai,21,146,6,2991.32,6,Home & Living,2,3,Lost Customers
+CUST1360,48,Female,Kolkata,20,31,12,4170.26,6,Groceries,6,2,Loyal Customers
+CUST1361,49,Female,Kolkata,18,102,5,1545.97,6,Electronics,0,0,Lost Customers
+CUST1362,39,Male,Kolkata,29,48,14,3575.05,9,Groceries,1,2,Loyal Customers
+CUST1363,54,Male,Chennai,17,16,9,2216.58,8,Sports,0,2,Loyal Customers
+CUST1364,62,Female,Chennai,1,180,1,761.52,3,Sports,0,0,Lost Customers
+CUST1365,29,Female,Bangalore,29,37,8,5470.09,6,Electronics,4,2,Loyal Customers
+CUST1366,31,Male,Kolkata,2,187,2,121.55,4,Sports,0,3,Lost Customers
+CUST1367,41,Male,Hyderabad,3,301,3,663.11,2,Electronics,0,0,Lost Customers
+CUST1368,26,Male,Bangalore,52,17,48,18359.88,10,Electronics,15,1,Champions
+CUST1369,43,Female,Hyderabad,56,22,23,13581.84,9,Fashion,1,1,Champions
+CUST1370,30,Female,Bangalore,55,25,20,13844.8,8,Fashion,9,1,Champions
+CUST1371,44,Male,Hyderabad,32,25,32,9249.27,10,Electronics,12,1,Champions
+CUST1372,40,Male,Hyderabad,38,9,40,18991.29,10,Sports,4,1,Champions
+CUST1373,21,Male,Delhi,18,79,9,2157.57,5,Sports,0,3,Lost Customers
+CUST1374,38,Male,Bangalore,32,8,17,5738.31,9,Groceries,4,2,Loyal Customers
+CUST1375,39,Female,Jaipur,16,51,11,4500.29,7,Electronics,3,2,Loyal Customers
+CUST1376,40,Female,Kolkata,7,348,2,712.43,4,Sports,0,0,Lost Customers
+CUST1377,29,Male,Delhi,54,29,28,10609.21,8,Home & Living,11,1,Champions
+CUST1378,42,Female,Delhi,10,332,1,264.21,3,Groceries,0,0,Lost Customers
+CUST1379,47,Female,Bangalore,16,44,9,3032.91,8,Home & Living,2,2,Loyal Customers
+CUST1380,33,Male,Hyderabad,27,15,30,17181.16,10,Groceries,6,1,Champions
+CUST1381,55,Male,Mumbai,12,73,3,2144.29,5,Electronics,1,0,Lost Customers
+CUST1382,38,Male,Chennai,15,110,4,1292.36,4,Sports,2,3,Lost Customers
+CUST1383,42,Female,Kolkata,6,304,2,788.19,4,Sports,1,0,Lost Customers
+CUST1384,43,Male,Bangalore,16,84,9,1751.45,5,Fashion,3,2,Loyal Customers
+CUST1385,31,Female,Chennai,3,280,3,875.28,2,Groceries,1,3,Lost Customers
+CUST1386,36,Male,Kolkata,24,29,13,6292.53,6,Home & Living,2,2,Loyal Customers
+CUST1387,32,Male,Bangalore,30,27,17,7532.88,10,Home & Living,6,2,Loyal Customers
+CUST1388,52,Female,Chennai,23,100,5,2591.11,6,Electronics,2,2,Loyal Customers
+CUST1389,22,Male,Pune,3,276,1,514.81,4,Groceries,0,3,Lost Customers
+CUST1390,48,Female,Hyderabad,1,265,2,703.91,4,Fashion,1,0,Lost Customers
+CUST1391,33,Female,Kolkata,26,23,9,2235.98,7,Groceries,4,2,Loyal Customers
+CUST1392,47,Male,Delhi,28,50,9,5877.53,6,Home & Living,0,2,Loyal Customers
+CUST1393,50,Female,Bangalore,11,141,8,1656.48,5,Fashion,0,0,Lost Customers
+CUST1394,47,Male,Pune,32,46,16,4976.83,6,Groceries,4,2,Loyal Customers
+CUST1395,60,Female,Kolkata,1,165,2,683.87,4,Fashion,1,0,Lost Customers
+CUST1396,23,Male,Chennai,1,234,3,388.77,3,Sports,1,3,Lost Customers
+CUST1397,35,Female,Mumbai,20,25,10,2273.66,6,Fashion,0,2,Loyal Customers
+CUST1398,48,Female,Mumbai,11,145,8,2355.73,6,Fashion,0,0,Lost Customers
+CUST1399,37,Female,Mumbai,16,60,6,1780.98,6,Home & Living,1,2,Loyal Customers
+CUST1400,26,Female,Jaipur,46,9,20,6620.43,9,Electronics,7,1,Champions
+CUST1401,54,Male,Delhi,11,167,2,407.12,3,Electronics,0,0,Lost Customers
+CUST1402,53,Female,Bangalore,13,27,14,5357.94,7,Fashion,1,2,Loyal Customers
+CUST1403,18,Male,Hyderabad,4,156,4,351.5,2,Fashion,2,3,Lost Customers
+CUST1404,36,Female,Bangalore,26,38,12,4673.3,9,Groceries,5,2,Loyal Customers
+CUST1405,55,Female,Mumbai,8,277,4,844.77,1,Electronics,2,0,Lost Customers
+CUST1406,52,Male,Pune,34,16,10,4140.78,9,Sports,5,2,Loyal Customers
+CUST1407,43,Male,Pune,57,11,34,17117.98,8,Fashion,16,1,Champions
+CUST1408,32,Male,Jaipur,8,187,2,706.62,2,Groceries,0,3,Lost Customers
+CUST1409,25,Female,Chennai,44,12,48,18641.44,8,Electronics,18,1,Champions
+CUST1410,43,Male,Pune,23,10,18,5689.4,8,Fashion,0,2,Loyal Customers
+CUST1411,34,Male,Kolkata,9,249,2,552.22,3,Home & Living,0,3,Lost Customers
+CUST1412,63,Female,Jaipur,4,220,4,360.07,2,Groceries,1,0,Lost Customers
+CUST1413,56,Female,Jaipur,17,69,4,1275.77,5,Electronics,0,0,Lost Customers
+CUST1414,25,Male,Mumbai,23,113,9,1867.61,5,Fashion,4,3,Lost Customers
+CUST1415,28,Male,Kolkata,26,16,19,6848.08,9,Groceries,8,2,Loyal Customers
+CUST1416,28,Female,Kolkata,27,14,9,5817.58,8,Sports,1,2,Loyal Customers
+CUST1417,29,Male,Kolkata,12,44,10,2960.08,6,Groceries,1,2,Loyal Customers
+CUST1418,26,Male,Pune,14,91,9,2520.67,4,Home & Living,1,3,Lost Customers
+CUST1419,55,Female,Bangalore,22,130,4,1991.17,4,Fashion,2,0,Lost Customers
+CUST1420,51,Male,Hyderabad,20,123,6,2002.36,5,Electronics,3,0,Lost Customers
+CUST1421,55,Male,Kolkata,23,118,4,1681.29,6,Electronics,2,0,Lost Customers
+CUST1422,25,Male,Chennai,34,28,36,6084.15,9,Groceries,5,1,Champions
+CUST1423,51,Female,Chennai,12,50,15,2735.82,6,Electronics,1,2,Loyal Customers
+CUST1424,41,Female,Jaipur,40,25,38,9615.19,8,Fashion,10,1,Champions
+CUST1425,51,Male,Delhi,21,30,12,4218.86,6,Fashion,3,2,Loyal Customers
+CUST1426,41,Male,Hyderabad,28,46,9,3006.32,6,Fashion,2,2,Loyal Customers
+CUST1427,60,Male,Bangalore,9,297,4,637.69,1,Home & Living,0,0,Lost Customers
+CUST1428,52,Male,Delhi,25,28,17,6596.04,9,Sports,2,2,Loyal Customers
+CUST1429,41,Female,Kolkata,56,2,47,18643.23,8,Groceries,10,1,Champions
+CUST1430,44,Female,Kolkata,59,17,40,10448.83,8,Home & Living,15,1,Champions
+CUST1431,20,Female,Pune,22,83,7,2362.06,4,Fashion,3,3,Lost Customers
+CUST1432,35,Male,Pune,21,88,9,1392.46,6,Groceries,1,2,Loyal Customers
+CUST1433,37,Male,Hyderabad,43,26,28,9378.67,10,Home & Living,12,1,Champions
+CUST1434,36,Female,Delhi,53,26,25,14197.28,8,Home & Living,0,1,Champions
+CUST1435,53,Male,Hyderabad,17,72,8,1130.43,5,Home & Living,1,0,Lost Customers
+CUST1436,37,Female,Jaipur,46,10,23,10369.42,8,Home & Living,1,1,Champions
+CUST1437,20,Female,Delhi,7,233,4,755.3,4,Home & Living,1,3,Lost Customers
+CUST1438,25,Female,Hyderabad,18,75,5,1354.1,5,Home & Living,2,3,Lost Customers
+CUST1439,32,Female,Hyderabad,30,22,44,9887.37,10,Groceries,20,1,Champions
+CUST1440,35,Female,Chennai,38,11,21,17713.21,10,Sports,4,1,Champions
+CUST1441,23,Male,Jaipur,1,158,3,226.49,2,Sports,0,3,Lost Customers
+CUST1442,51,Female,Kolkata,14,20,13,6289.67,8,Fashion,3,2,Loyal Customers
+CUST1443,29,Female,Mumbai,20,47,19,2463.57,7,Electronics,2,2,Loyal Customers
+CUST1444,29,Female,Chennai,7,339,3,579.22,4,Fashion,1,3,Lost Customers
+CUST1445,35,Female,Hyderabad,5,234,2,908.52,3,Electronics,1,3,Lost Customers
+CUST1446,28,Female,Mumbai,9,247,2,272.82,3,Fashion,1,3,Lost Customers
+CUST1447,29,Female,Hyderabad,21,70,6,1798.28,4,Sports,1,3,Lost Customers
+CUST1448,49,Female,Pune,32,57,13,5749.77,9,Home & Living,6,2,Loyal Customers
+CUST1449,30,Male,Pune,45,7,23,9918.26,9,Fashion,5,1,Champions
+CUST1450,43,Female,Pune,15,76,5,2351.66,4,Sports,0,0,Lost Customers
+CUST1451,47,Male,Delhi,17,98,3,1572.87,5,Electronics,1,0,Lost Customers
+CUST1452,38,Male,Hyderabad,34,51,17,4884.04,7,Sports,6,2,Loyal Customers
+CUST1453,64,Female,Hyderabad,1,182,1,325.8,1,Groceries,0,0,Lost Customers
+CUST1454,32,Female,Kolkata,53,19,32,9986.4,8,Home & Living,16,1,Champions
+CUST1455,31,Male,Jaipur,12,20,9,6850.37,8,Electronics,3,2,Loyal Customers
+CUST1456,43,Female,Jaipur,46,10,33,15277.62,10,Electronics,11,1,Champions
+CUST1457,35,Female,Chennai,29,33,9,2281.12,6,Fashion,4,2,Loyal Customers
+CUST1458,32,Male,Hyderabad,35,19,43,8304.79,9,Home & Living,17,1,Champions
+CUST1459,29,Female,Jaipur,30,13,36,15423.78,9,Home & Living,15,1,Champions
+CUST1460,29,Male,Delhi,36,23,23,11096.25,8,Home & Living,8,1,Champions
+CUST1461,26,Male,Kolkata,13,112,8,1274.23,6,Home & Living,4,3,Lost Customers
+CUST1462,45,Male,Chennai,10,129,3,1022.59,6,Sports,0,0,Lost Customers
+CUST1463,35,Male,Delhi,9,99,7,825.88,6,Electronics,3,3,Lost Customers
+CUST1464,50,Male,Pune,9,289,2,834.99,4,Home & Living,1,0,Lost Customers
+CUST1465,29,Male,Kolkata,25,37,15,2603.73,7,Fashion,4,2,Loyal Customers
+CUST1466,37,Male,Mumbai,17,57,17,3817.02,9,Electronics,7,2,Loyal Customers
+CUST1467,60,Female,Kolkata,9,250,4,997.77,3,Sports,0,0,Lost Customers
+CUST1468,39,Male,Delhi,33,28,13,3413.83,9,Home & Living,0,2,Loyal Customers
+CUST1469,54,Male,Chennai,3,364,4,315.11,1,Fashion,2,0,Lost Customers
+CUST1470,28,Male,Chennai,52,3,48,16342.88,8,Fashion,14,1,Champions
+CUST1471,22,Male,Kolkata,2,177,2,931.88,2,Fashion,0,3,Lost Customers
+CUST1472,38,Female,Pune,49,16,41,17983.57,8,Home & Living,16,1,Champions
+CUST1473,40,Female,Jaipur,2,208,1,626.77,1,Groceries,0,0,Lost Customers
+CUST1474,44,Male,Chennai,27,52,9,6284.18,6,Groceries,3,2,Loyal Customers
+CUST1475,47,Female,Mumbai,4,357,4,365.45,3,Fashion,0,0,Lost Customers
+CUST1476,28,Female,Kolkata,54,18,26,13245.76,10,Sports,3,1,Champions
+CUST1477,56,Female,Chennai,20,138,9,2929.61,4,Sports,2,0,Lost Customers
+CUST1478,53,Female,Bangalore,4,307,1,273.41,4,Sports,0,0,Lost Customers
+CUST1479,48,Female,Delhi,15,53,14,2047.72,8,Sports,6,2,Loyal Customers
+CUST1480,58,Female,Delhi,10,69,4,1323.08,5,Groceries,2,0,Lost Customers
+CUST1481,58,Female,Chennai,19,80,3,2301.14,4,Electronics,0,0,Lost Customers
+CUST1482,47,Male,Kolkata,19,26,12,2097.24,7,Groceries,3,2,Loyal Customers
+CUST1483,52,Female,Delhi,16,109,3,779.84,4,Home & Living,1,0,Lost Customers
+CUST1484,46,Male,Hyderabad,21,65,3,2734.83,5,Home & Living,1,2,Loyal Customers
+CUST1485,38,Female,Mumbai,2,331,1,962.98,3,Sports,0,3,Lost Customers
+CUST1486,27,Male,Jaipur,44,19,47,19981.89,10,Groceries,12,1,Champions
+CUST1487,39,Male,Jaipur,24,47,14,2371.67,7,Groceries,4,2,Loyal Customers
+CUST1488,34,Male,Jaipur,2,354,1,918.64,3,Fashion,0,3,Lost Customers
+CUST1489,34,Female,Kolkata,11,191,3,583.79,3,Home & Living,0,3,Lost Customers
+CUST1490,48,Male,Mumbai,33,26,12,6977.11,8,Home & Living,4,2,Loyal Customers
+CUST1491,49,Male,Hyderabad,17,63,8,823.06,4,Groceries,4,0,Lost Customers
+CUST1492,39,Female,Jaipur,29,27,17,6951.43,6,Groceries,2,2,Loyal Customers
+CUST1493,33,Male,Pune,38,23,31,18435.9,8,Groceries,2,1,Champions
+CUST1494,48,Male,Delhi,28,54,19,5527.45,6,Groceries,6,2,Loyal Customers
+CUST1495,54,Male,Mumbai,29,31,9,6223.99,8,Sports,1,2,Loyal Customers
+CUST1496,53,Female,Pune,12,103,8,2814.57,5,Groceries,0,0,Lost Customers
+CUST1497,43,Male,Pune,58,27,23,8659.93,9,Home & Living,3,1,Champions
+CUST1498,45,Female,Pune,2,316,4,390.69,3,Home & Living,0,0,Lost Customers
+CUST1499,41,Male,Mumbai,9,315,3,144.37,1,Home & Living,1,0,Lost Customers
+CUST1500,57,Female,Delhi,17,64,6,980.64,6,Fashion,2,0,Lost Customers
+CUST1501,31,Male,Kolkata,18,39,19,6916.7,7,Groceries,6,2,Loyal Customers
+CUST1502,45,Female,Bangalore,17,48,14,2038.83,6,Fashion,3,2,Loyal Customers
+CUST1503,54,Male,Bangalore,2,164,2,833.31,4,Fashion,0,0,Lost Customers
+CUST1504,36,Female,Delhi,12,126,7,997.73,4,Home & Living,1,3,Lost Customers
+CUST1505,30,Female,Delhi,42,7,38,8581.28,8,Electronics,12,1,Champions
+CUST1506,21,Male,Bangalore,8,360,1,451.83,3,Home & Living,0,3,Lost Customers
+CUST1507,52,Male,Jaipur,8,250,4,744.95,4,Sports,1,0,Lost Customers
+CUST1508,34,Male,Bangalore,4,227,1,423.71,4,Electronics,0,3,Lost Customers
+CUST1509,21,Female,Pune,16,61,3,2444.29,6,Groceries,0,3,Lost Customers
+CUST1510,31,Male,Chennai,10,126,5,2540.23,6,Electronics,0,3,Lost Customers
+CUST1511,37,Female,Pune,12,54,19,4657.4,6,Sports,2,2,Loyal Customers
+CUST1512,28,Female,Delhi,7,152,4,400.4,1,Fashion,1,3,Lost Customers
+CUST1513,62,Female,Pune,7,216,4,124.37,1,Electronics,2,0,Lost Customers
+CUST1514,36,Male,Chennai,30,20,48,8871.61,10,Groceries,5,1,Champions
+CUST1515,30,Female,Mumbai,25,29,37,6593.21,9,Home & Living,16,1,Champions
+CUST1516,47,Female,Kolkata,12,38,15,4886.77,7,Sports,6,2,Loyal Customers
+CUST1517,54,Female,Delhi,3,167,2,176.74,3,Fashion,0,0,Lost Customers
+CUST1518,50,Male,Delhi,6,325,4,815.51,2,Home & Living,1,0,Lost Customers
+CUST1519,31,Male,Pune,43,13,30,6600.68,8,Fashion,12,1,Champions
+CUST1520,57,Female,Delhi,10,86,4,1143.7,6,Sports,2,0,Lost Customers
+CUST1521,46,Male,Pune,20,41,17,4535.0,9,Sports,2,2,Loyal Customers
+CUST1522,46,Male,Pune,4,188,4,517.6,3,Fashion,2,0,Lost Customers
+CUST1523,48,Female,Bangalore,6,304,1,852.74,2,Home & Living,0,0,Lost Customers
+CUST1524,18,Male,Hyderabad,3,352,3,681.68,3,Electronics,0,3,Lost Customers
+CUST1525,46,Female,Hyderabad,13,52,13,4941.83,7,Sports,1,2,Loyal Customers
+CUST1526,33,Female,Hyderabad,21,14,16,4134.47,7,Sports,0,2,Loyal Customers
+CUST1527,30,Female,Delhi,21,56,13,6569.38,6,Sports,4,2,Loyal Customers
+CUST1528,36,Female,Kolkata,49,13,40,15729.83,8,Groceries,15,1,Champions
+CUST1529,64,Male,Bangalore,8,150,4,637.91,4,Sports,1,0,Lost Customers
+CUST1530,55,Female,Jaipur,9,331,3,839.13,3,Electronics,0,0,Lost Customers
+CUST1531,25,Male,Chennai,3,348,4,400.51,2,Home & Living,1,3,Lost Customers
+CUST1532,46,Female,Delhi,9,195,3,668.69,3,Fashion,0,0,Lost Customers
+CUST1533,56,Male,Jaipur,12,139,6,970.58,6,Sports,3,0,Lost Customers
+CUST1534,52,Male,Bangalore,14,87,8,1007.13,4,Sports,1,0,Lost Customers
+CUST1535,45,Male,Chennai,8,178,3,334.36,3,Fashion,0,0,Lost Customers
+CUST1536,63,Male,Chennai,2,191,4,355.42,1,Groceries,0,0,Lost Customers
+CUST1537,52,Male,Pune,33,32,17,4564.18,6,Sports,5,2,Loyal Customers
+CUST1538,50,Female,Chennai,13,11,17,5516.39,9,Home & Living,6,2,Loyal Customers
+CUST1539,41,Female,Chennai,24,24,34,14606.71,8,Electronics,14,1,Champions
+CUST1540,41,Female,Chennai,6,152,2,797.11,4,Fashion,0,0,Lost Customers
+CUST1541,43,Male,Bangalore,9,124,9,2802.86,6,Electronics,1,0,Lost Customers
+CUST1542,46,Male,Bangalore,15,20,8,5774.14,8,Sports,1,2,Loyal Customers
+CUST1543,42,Male,Bangalore,12,134,4,2959.83,6,Home & Living,2,0,Lost Customers
+CUST1544,34,Male,Kolkata,7,108,4,991.67,4,Home & Living,1,3,Lost Customers
+CUST1545,51,Female,Pune,14,45,19,4604.43,9,Home & Living,8,2,Loyal Customers
+CUST1546,43,Female,Bangalore,24,23,39,12721.76,8,Groceries,12,1,Champions
+CUST1547,55,Female,Mumbai,23,112,6,917.12,5,Fashion,1,0,Lost Customers
+CUST1548,39,Male,Chennai,18,11,12,3091.52,8,Fashion,4,2,Loyal Customers
+CUST1549,28,Male,Delhi,19,76,6,1923.74,4,Home & Living,3,3,Lost Customers
+CUST1550,53,Male,Bangalore,18,55,18,5428.26,7,Home & Living,1,2,Loyal Customers
+CUST1551,35,Male,Kolkata,4,190,3,871.39,4,Home & Living,0,3,Lost Customers
+CUST1552,51,Male,Chennai,15,64,3,745.86,6,Sports,1,0,Lost Customers
+CUST1553,55,Female,Mumbai,23,68,3,1132.09,4,Sports,0,0,Lost Customers
+CUST1554,23,Male,Kolkata,8,263,2,414.57,2,Sports,1,3,Lost Customers
+CUST1555,39,Male,Pune,18,27,9,2730.48,9,Groceries,2,2,Loyal Customers
+CUST1556,44,Female,Chennai,48,18,32,18689.08,8,Home & Living,13,1,Champions
+CUST1557,32,Female,Chennai,57,1,42,8551.96,8,Sports,8,1,Champions
+CUST1558,49,Male,Delhi,23,91,3,1248.56,4,Electronics,0,0,Lost Customers
+CUST1559,22,Male,Chennai,19,89,3,1355.56,4,Home & Living,0,3,Lost Customers
+CUST1560,50,Female,Jaipur,17,114,9,1203.69,6,Fashion,4,0,Lost Customers
+CUST1561,39,Female,Bangalore,21,55,12,4229.43,9,Electronics,1,2,Loyal Customers
+CUST1562,30,Male,Delhi,26,5,44,6060.45,8,Electronics,20,1,Champions
+CUST1563,26,Female,Delhi,34,6,26,11164.14,10,Fashion,4,1,Champions
+CUST1564,39,Male,Pune,33,45,15,2144.01,6,Fashion,2,2,Loyal Customers
+CUST1565,28,Male,Chennai,13,89,4,906.28,4,Groceries,2,3,Lost Customers
+CUST1566,35,Female,Delhi,30,17,10,2043.1,9,Sports,3,2,Loyal Customers
+CUST1567,46,Female,Kolkata,12,50,8,4213.47,8,Fashion,3,2,Loyal Customers
+CUST1568,22,Male,Pune,1,221,1,496.16,2,Sports,0,3,Lost Customers
+CUST1569,28,Female,Chennai,22,37,8,4706.19,7,Fashion,4,2,Loyal Customers
+CUST1570,28,Female,Mumbai,28,48,8,4400.92,7,Fashion,1,2,Loyal Customers
+CUST1571,27,Male,Pune,15,147,4,1965.59,4,Sports,1,3,Lost Customers
+CUST1572,53,Male,Pune,18,15,13,4316.0,9,Groceries,6,2,Loyal Customers
+CUST1573,44,Male,Delhi,18,107,9,873.59,4,Sports,2,0,Lost Customers
+CUST1574,42,Female,Delhi,2,158,3,521.47,3,Groceries,1,0,Lost Customers
+CUST1575,23,Female,Mumbai,7,280,3,125.41,4,Groceries,0,3,Lost Customers
+CUST1576,29,Male,Pune,26,18,23,7621.77,10,Home & Living,4,1,Champions
+CUST1577,46,Male,Mumbai,2,278,3,104.38,4,Fashion,0,0,Lost Customers
+CUST1578,31,Female,Pune,22,54,15,3946.95,8,Sports,2,2,Loyal Customers
+CUST1579,37,Female,Delhi,20,57,13,2207.8,8,Electronics,2,2,Loyal Customers
+CUST1580,33,Female,Chennai,30,11,15,2035.46,9,Groceries,1,2,Loyal Customers
+CUST1581,18,Female,Delhi,5,227,4,654.66,3,Fashion,0,3,Lost Customers
+CUST1582,28,Female,Bangalore,32,47,14,2670.12,8,Home & Living,3,2,Loyal Customers
+CUST1583,35,Female,Kolkata,31,37,8,6538.81,8,Home & Living,1,2,Loyal Customers
+CUST1584,24,Male,Chennai,14,105,8,2920.52,4,Groceries,2,3,Lost Customers
+CUST1585,28,Female,Chennai,18,58,9,4687.91,7,Groceries,3,2,Loyal Customers
+CUST1586,26,Female,Kolkata,50,28,45,12539.45,10,Sports,20,1,Champions
+CUST1587,44,Male,Delhi,43,26,19,19299.75,9,Electronics,9,1,Champions
+CUST1588,43,Male,Hyderabad,28,6,17,14723.85,8,Electronics,8,1,Champions
+CUST1589,29,Male,Chennai,57,19,49,12775.48,9,Electronics,14,1,Champions
+CUST1590,44,Female,Jaipur,54,22,17,14334.54,8,Electronics,7,1,Champions
+CUST1591,35,Male,Delhi,23,147,4,2173.16,4,Electronics,1,3,Lost Customers
+CUST1592,42,Female,Delhi,36,24,23,6528.38,10,Home & Living,0,2,Loyal Customers
+CUST1593,37,Male,Delhi,35,14,13,3600.28,7,Home & Living,1,2,Loyal Customers
+CUST1594,52,Male,Kolkata,10,346,4,360.22,2,Sports,1,0,Lost Customers
+CUST1595,48,Male,Bangalore,28,24,8,2394.65,8,Electronics,1,2,Loyal Customers
+CUST1596,38,Female,Kolkata,12,73,7,1485.48,4,Electronics,2,3,Lost Customers
+CUST1597,41,Female,Bangalore,42,8,32,13818.53,10,Sports,1,1,Champions
+CUST1598,34,Male,Bangalore,47,20,39,6602.31,8,Fashion,16,1,Champions
+CUST1599,40,Male,Chennai,35,16,21,9847.18,10,Fashion,10,1,Champions
+CUST1600,30,Female,Mumbai,47,4,31,7766.53,10,Fashion,8,1,Champions
+CUST1601,30,Male,Mumbai,31,37,12,2105.75,7,Electronics,4,2,Loyal Customers
+CUST1602,37,Female,Delhi,49,6,48,13751.39,8,Fashion,23,1,Champions
+CUST1603,41,Female,Jaipur,37,27,45,9226.96,9,Sports,21,1,Champions
+CUST1604,44,Female,Chennai,41,27,39,9823.0,9,Fashion,8,1,Champions
+CUST1605,37,Female,Chennai,33,44,15,3325.24,8,Home & Living,2,2,Loyal Customers
+CUST1606,43,Female,Kolkata,18,52,18,6011.37,9,Groceries,4,2,Loyal Customers
+CUST1607,39,Male,Hyderabad,13,46,9,2974.98,9,Home & Living,1,2,Loyal Customers
+CUST1608,46,Female,Delhi,22,47,14,6247.32,9,Groceries,7,2,Loyal Customers
+CUST1609,33,Male,Bangalore,15,88,5,2457.9,6,Groceries,2,3,Lost Customers
+CUST1610,31,Male,Mumbai,37,12,26,7600.94,10,Sports,9,1,Champions
+CUST1611,41,Male,Chennai,17,102,9,840.14,5,Sports,3,2,Loyal Customers
+CUST1612,54,Female,Delhi,10,137,3,1011.8,4,Electronics,1,0,Lost Customers
+CUST1613,26,Female,Bangalore,29,19,31,17546.6,9,Home & Living,3,1,Champions
+CUST1614,32,Male,Jaipur,7,161,1,398.49,1,Home & Living,0,3,Lost Customers
+CUST1615,49,Female,Pune,6,291,4,316.96,3,Groceries,1,0,Lost Customers
+CUST1616,32,Female,Pune,38,24,38,7985.17,10,Electronics,17,1,Champions
+CUST1617,35,Male,Delhi,18,53,19,3046.53,8,Groceries,5,2,Loyal Customers
+CUST1618,45,Female,Delhi,11,312,4,953.07,2,Home & Living,1,0,Lost Customers
+CUST1619,24,Female,Pune,6,112,6,1376.77,4,Fashion,0,3,Lost Customers
+CUST1620,32,Female,Kolkata,51,5,48,10424.11,10,Home & Living,13,1,Champions
+CUST1621,45,Male,Kolkata,23,59,13,6929.67,9,Home & Living,4,2,Loyal Customers
+CUST1622,37,Female,Hyderabad,31,12,19,2872.49,8,Groceries,7,2,Loyal Customers
+CUST1623,34,Female,Bangalore,25,12,14,6469.87,7,Fashion,0,2,Loyal Customers
+CUST1624,44,Male,Kolkata,19,107,5,2016.79,4,Groceries,1,0,Lost Customers
+CUST1625,48,Male,Jaipur,26,13,10,2186.11,7,Fashion,2,2,Loyal Customers
+CUST1626,36,Female,Delhi,29,39,13,2783.06,8,Home & Living,5,2,Loyal Customers
+CUST1627,48,Male,Delhi,7,65,5,1352.37,4,Sports,0,0,Lost Customers
+CUST1628,32,Female,Hyderabad,56,10,48,19424.19,10,Sports,18,1,Champions
+CUST1629,47,Female,Jaipur,12,41,18,2312.22,7,Sports,0,2,Loyal Customers
+CUST1630,28,Male,Kolkata,8,67,3,712.86,5,Sports,1,3,Lost Customers
+CUST1631,63,Female,Pune,8,233,2,893.13,2,Groceries,1,0,Lost Customers
+CUST1632,44,Female,Pune,25,17,14,4426.33,7,Sports,2,2,Loyal Customers
+CUST1633,42,Male,Mumbai,23,37,15,3814.33,8,Home & Living,5,2,Loyal Customers
+CUST1634,41,Male,Delhi,52,16,43,9162.84,8,Sports,4,1,Champions
+CUST1635,52,Female,Mumbai,24,19,13,5090.51,6,Fashion,0,2,Loyal Customers
+CUST1636,39,Male,Mumbai,21,58,16,4043.5,6,Electronics,5,2,Loyal Customers
+CUST1637,41,Female,Mumbai,18,45,14,4107.56,9,Home & Living,4,2,Loyal Customers
+CUST1638,40,Female,Bangalore,31,39,19,3237.31,8,Home & Living,3,2,Loyal Customers
+CUST1639,38,Female,Chennai,35,25,14,3368.33,6,Groceries,6,2,Loyal Customers
+CUST1640,31,Male,Delhi,49,12,21,5562.93,8,Sports,6,1,Champions
+CUST1641,44,Male,Chennai,13,45,16,4328.63,6,Fashion,7,2,Loyal Customers
+CUST1642,39,Male,Jaipur,16,24,8,6151.01,6,Groceries,0,2,Loyal Customers
+CUST1643,32,Male,Pune,27,22,14,5706.54,7,Sports,4,2,Loyal Customers
+CUST1644,39,Female,Bangalore,30,28,39,14683.94,9,Sports,6,1,Champions
+CUST1645,25,Male,Mumbai,1,186,3,608.46,4,Electronics,1,3,Lost Customers
+CUST1646,27,Male,Jaipur,15,135,8,1745.47,4,Groceries,4,3,Lost Customers
+CUST1647,27,Male,Chennai,11,79,3,2150.84,5,Electronics,1,3,Lost Customers
+CUST1648,31,Male,Kolkata,22,149,9,1380.58,6,Fashion,3,3,Lost Customers
+CUST1649,42,Female,Bangalore,17,41,16,5676.26,7,Home & Living,2,2,Loyal Customers
+CUST1650,32,Female,Hyderabad,48,2,19,19213.48,9,Groceries,9,1,Champions
+CUST1651,54,Male,Mumbai,31,21,12,5873.26,6,Fashion,2,2,Loyal Customers
+CUST1652,27,Male,Delhi,19,139,8,1172.15,6,Fashion,2,3,Lost Customers
+CUST1653,53,Female,Mumbai,23,92,9,1220.41,6,Electronics,4,2,Loyal Customers
+CUST1654,29,Female,Hyderabad,28,12,18,2205.41,9,Electronics,9,2,Loyal Customers
+CUST1655,37,Female,Bangalore,50,3,34,15534.87,10,Electronics,3,1,Champions
+CUST1656,33,Male,Delhi,20,32,17,4245.42,7,Home & Living,4,2,Loyal Customers
+CUST1657,39,Male,Bangalore,32,26,15,4700.4,9,Fashion,4,2,Loyal Customers
+CUST1658,35,Female,Jaipur,13,123,5,2926.1,5,Groceries,2,3,Lost Customers
+CUST1659,29,Male,Mumbai,12,108,3,2009.48,5,Electronics,1,3,Lost Customers
+CUST1660,50,Female,Mumbai,18,30,12,6456.57,8,Sports,5,2,Loyal Customers
+CUST1661,41,Female,Bangalore,11,220,1,985.05,1,Home & Living,0,0,Lost Customers
+CUST1662,56,Female,Delhi,12,116,7,2636.29,4,Groceries,2,0,Lost Customers
+CUST1663,52,Male,Hyderabad,22,38,9,3047.09,7,Groceries,4,2,Loyal Customers
+CUST1664,29,Female,Hyderabad,40,2,30,15142.36,8,Groceries,6,1,Champions
+CUST1665,26,Male,Delhi,34,6,22,17624.23,9,Electronics,6,1,Champions
+CUST1666,38,Male,Hyderabad,18,28,13,4498.42,7,Fashion,5,2,Loyal Customers
+CUST1667,33,Male,Mumbai,48,17,42,12785.33,8,Groceries,5,1,Champions
+CUST1668,25,Male,Hyderabad,24,18,24,11630.99,8,Electronics,3,1,Champions
+CUST1669,54,Female,Chennai,28,12,9,2129.48,8,Home & Living,4,2,Loyal Customers
+CUST1670,26,Female,Hyderabad,45,26,31,9852.87,8,Home & Living,4,1,Champions
+CUST1671,42,Male,Hyderabad,10,354,2,447.82,3,Electronics,1,0,Lost Customers
+CUST1672,40,Female,Jaipur,39,24,31,6168.18,8,Groceries,8,1,Champions
+CUST1673,49,Female,Pune,21,28,8,6563.0,7,Electronics,2,2,Loyal Customers
+CUST1674,40,Male,Kolkata,25,22,8,3434.93,9,Groceries,0,2,Loyal Customers
+CUST1675,31,Female,Mumbai,11,243,3,345.08,1,Sports,0,3,Lost Customers
+CUST1676,26,Male,Hyderabad,33,23,34,8184.16,9,Home & Living,11,1,Champions
+CUST1677,53,Female,Mumbai,24,52,14,6347.71,6,Fashion,5,2,Loyal Customers
+CUST1678,32,Male,Jaipur,10,254,4,631.15,4,Sports,1,3,Lost Customers
+CUST1679,53,Female,Bangalore,10,255,1,836.52,4,Home & Living,0,0,Lost Customers
+CUST1680,28,Male,Mumbai,4,319,2,729.58,4,Sports,1,3,Lost Customers
+CUST1681,36,Male,Delhi,34,50,17,2346.52,6,Home & Living,1,2,Loyal Customers
+CUST1682,30,Male,Kolkata,26,6,29,16912.02,10,Sports,3,1,Champions
+CUST1683,26,Female,Hyderabad,20,69,8,2214.28,5,Electronics,1,3,Lost Customers
+CUST1684,43,Female,Delhi,7,253,4,476.17,2,Sports,2,0,Lost Customers
+CUST1685,38,Female,Chennai,7,124,4,1397.5,4,Sports,2,3,Lost Customers
+CUST1686,20,Female,Chennai,6,71,8,1486.38,5,Groceries,3,3,Lost Customers
+CUST1687,51,Female,Delhi,24,40,14,6293.72,9,Fashion,7,2,Loyal Customers
+CUST1688,30,Male,Chennai,8,97,8,2689.41,6,Electronics,1,3,Lost Customers
+CUST1689,27,Female,Pune,33,22,42,15225.87,10,Home & Living,14,1,Champions
+CUST1690,46,Male,Delhi,12,51,17,5704.42,9,Fashion,1,2,Loyal Customers
+CUST1691,47,Female,Pune,20,26,15,5726.99,7,Electronics,0,2,Loyal Customers
+CUST1692,31,Female,Mumbai,19,18,11,4725.42,6,Electronics,5,2,Loyal Customers
+CUST1693,34,Male,Jaipur,20,27,19,2652.26,7,Sports,0,2,Loyal Customers
+CUST1694,41,Female,Jaipur,49,19,33,16186.01,9,Sports,0,1,Champions
+CUST1695,37,Female,Jaipur,16,125,8,1685.26,4,Home & Living,4,3,Lost Customers
+CUST1696,54,Female,Mumbai,35,13,16,2889.4,7,Fashion,2,2,Loyal Customers
+CUST1697,58,Female,Chennai,15,132,6,2098.24,4,Electronics,3,0,Lost Customers
+CUST1698,29,Male,Kolkata,45,15,29,19996.27,8,Home & Living,8,1,Champions
+CUST1699,29,Male,Mumbai,20,36,16,2887.79,9,Electronics,2,2,Loyal Customers
+CUST1700,36,Female,Chennai,25,15,12,3425.93,9,Fashion,3,2,Loyal Customers
+CUST1701,40,Female,Pune,45,16,35,18050.37,10,Fashion,4,1,Champions
+CUST1702,34,Male,Chennai,29,38,9,4940.72,6,Electronics,3,2,Loyal Customers
+CUST1703,33,Female,Mumbai,57,28,34,18121.21,9,Fashion,6,1,Champions
+CUST1704,25,Male,Jaipur,36,29,24,9552.56,8,Electronics,11,1,Champions
+CUST1705,34,Male,Pune,1,172,4,269.13,2,Groceries,1,3,Lost Customers
+CUST1706,44,Female,Jaipur,26,41,10,4677.07,6,Sports,4,2,Loyal Customers
+CUST1707,47,Female,Jaipur,1,208,2,796.6,3,Electronics,1,0,Lost Customers
+CUST1708,49,Female,Kolkata,14,46,8,3177.83,6,Home & Living,1,2,Loyal Customers
+CUST1709,41,Female,Pune,11,93,5,2425.57,5,Fashion,1,3,Lost Customers
+CUST1710,27,Male,Kolkata,21,75,6,2905.49,5,Sports,3,3,Lost Customers
+CUST1711,38,Male,Bangalore,20,67,4,2760.28,5,Sports,2,2,Loyal Customers
+CUST1712,52,Female,Delhi,29,29,11,6573.75,7,Electronics,5,2,Loyal Customers
+CUST1713,33,Female,Kolkata,25,40,17,3549.33,9,Electronics,2,2,Loyal Customers
+CUST1714,38,Male,Jaipur,27,58,13,3635.03,7,Groceries,6,2,Loyal Customers
+CUST1715,36,Male,Hyderabad,10,303,4,918.11,2,Sports,0,3,Lost Customers
+CUST1716,45,Male,Kolkata,3,215,2,620.26,1,Sports,1,0,Lost Customers
+CUST1717,58,Female,Pune,2,331,2,870.33,2,Fashion,1,0,Lost Customers
+CUST1718,28,Female,Kolkata,58,5,15,8088.31,9,Groceries,5,1,Champions
+CUST1719,35,Male,Chennai,8,97,6,1395.55,5,Electronics,2,3,Lost Customers
+CUST1720,31,Female,Kolkata,2,178,2,851.41,1,Fashion,1,3,Lost Customers
+CUST1721,43,Male,Bangalore,31,10,32,11326.61,10,Home & Living,16,1,Champions
+CUST1722,33,Female,Chennai,53,4,31,17017.46,8,Groceries,3,1,Champions
+CUST1723,30,Female,Jaipur,13,94,7,1229.67,6,Home & Living,3,3,Lost Customers
+CUST1724,23,Male,Mumbai,16,144,6,1914.72,4,Home & Living,3,3,Lost Customers
+CUST1725,43,Male,Kolkata,6,222,1,749.78,2,Home & Living,0,0,Lost Customers
+CUST1726,41,Female,Hyderabad,36,26,33,5801.88,8,Sports,1,1,Champions
+CUST1727,28,Male,Jaipur,6,69,8,1275.09,5,Home & Living,0,3,Lost Customers
+CUST1728,40,Female,Delhi,26,26,15,2682.52,9,Electronics,7,2,Loyal Customers
+CUST1729,36,Female,Bangalore,43,11,22,6396.61,9,Sports,0,1,Champions
+CUST1730,36,Male,Hyderabad,38,11,47,19534.52,9,Electronics,12,1,Champions
+CUST1731,59,Female,Mumbai,6,211,3,523.73,2,Home & Living,0,0,Lost Customers
+CUST1732,43,Female,Mumbai,7,88,9,1447.51,5,Electronics,0,0,Lost Customers
+CUST1733,50,Female,Jaipur,19,43,16,3516.04,9,Sports,3,2,Loyal Customers
+CUST1734,33,Female,Delhi,33,24,8,3199.74,7,Electronics,1,2,Loyal Customers
+CUST1735,64,Male,Bangalore,1,216,2,411.06,3,Groceries,0,0,Lost Customers
+CUST1736,51,Male,Chennai,26,14,14,5450.13,8,Home & Living,5,2,Loyal Customers
+CUST1737,58,Female,Kolkata,7,169,1,325.43,2,Groceries,0,0,Lost Customers
+CUST1738,54,Female,Mumbai,30,30,16,6512.71,9,Home & Living,0,2,Loyal Customers
+CUST1739,35,Male,Bangalore,34,27,10,5963.31,6,Home & Living,5,2,Loyal Customers
+CUST1740,46,Female,Hyderabad,20,13,8,2014.56,7,Electronics,4,2,Loyal Customers
+CUST1741,45,Male,Kolkata,23,53,18,6180.59,9,Home & Living,8,2,Loyal Customers
+CUST1742,28,Male,Mumbai,23,71,7,1487.02,5,Groceries,3,3,Lost Customers
+CUST1743,44,Male,Mumbai,19,41,8,5976.44,6,Groceries,2,2,Loyal Customers
+CUST1744,45,Female,Pune,27,32,16,4452.25,6,Electronics,8,2,Loyal Customers
+CUST1745,61,Male,Kolkata,8,293,3,568.21,3,Groceries,1,0,Lost Customers
+CUST1746,30,Female,Hyderabad,34,43,9,2774.21,6,Home & Living,4,2,Loyal Customers
+CUST1747,28,Male,Kolkata,28,51,8,2291.38,7,Home & Living,4,2,Loyal Customers
+CUST1748,62,Male,Pune,8,343,4,129.65,3,Fashion,0,0,Lost Customers
+CUST1749,47,Male,Hyderabad,6,86,6,1704.97,4,Fashion,2,0,Lost Customers
+CUST1750,30,Female,Hyderabad,29,5,43,5654.91,8,Fashion,21,1,Champions
+CUST1751,58,Female,Chennai,10,169,3,160.29,2,Home & Living,1,0,Lost Customers
+CUST1752,34,Male,Kolkata,10,96,9,762.74,6,Fashion,4,3,Lost Customers
+CUST1753,35,Female,Bangalore,23,37,14,6537.32,7,Fashion,1,2,Loyal Customers
+CUST1754,42,Female,Delhi,41,1,30,6046.99,10,Fashion,10,1,Champions
+CUST1755,26,Female,Bangalore,14,116,7,2065.65,4,Groceries,0,3,Lost Customers
+CUST1756,51,Female,Jaipur,8,80,9,1162.04,6,Sports,4,0,Lost Customers
+CUST1757,48,Female,Kolkata,33,42,11,5278.15,7,Groceries,2,2,Loyal Customers
+CUST1758,26,Female,Pune,5,275,3,757.84,4,Fashion,1,3,Lost Customers
+CUST1759,25,Female,Chennai,19,110,3,2027.56,5,Sports,0,3,Lost Customers
+CUST1760,43,Male,Hyderabad,47,12,33,17116.09,9,Fashion,11,1,Champions
+CUST1761,31,Male,Bangalore,23,45,17,3623.53,6,Sports,3,2,Loyal Customers
+CUST1762,42,Male,Mumbai,13,19,16,6611.12,6,Fashion,7,2,Loyal Customers
+CUST1763,20,Male,Kolkata,21,86,3,2393.56,6,Home & Living,0,3,Lost Customers
+CUST1764,42,Female,Kolkata,42,5,29,18986.66,10,Fashion,5,1,Champions
+CUST1765,49,Male,Kolkata,10,137,3,2834.97,6,Groceries,0,0,Lost Customers
+CUST1766,53,Female,Pune,21,111,4,2858.88,4,Electronics,2,0,Lost Customers
+CUST1767,24,Male,Kolkata,11,352,1,743.23,3,Sports,0,3,Lost Customers
+CUST1768,49,Male,Delhi,35,20,19,3511.38,6,Home & Living,0,2,Loyal Customers
+CUST1769,33,Male,Hyderabad,1,195,4,481.02,1,Fashion,0,3,Lost Customers
+CUST1770,27,Male,Kolkata,37,27,45,10517.76,9,Fashion,13,1,Champions
+CUST1771,41,Female,Pune,11,213,4,207.78,1,Groceries,2,0,Lost Customers
+CUST1772,28,Male,Bangalore,52,15,40,7536.87,8,Fashion,13,1,Champions
+CUST1773,44,Male,Delhi,15,31,18,3603.31,9,Sports,8,2,Loyal Customers
+CUST1774,25,Female,Kolkata,18,70,5,976.03,5,Sports,2,3,Lost Customers
+CUST1775,29,Female,Kolkata,59,27,28,11684.58,9,Fashion,9,1,Champions
+CUST1776,40,Male,Mumbai,12,59,8,3507.28,6,Electronics,1,2,Loyal Customers
+CUST1777,56,Male,Mumbai,14,136,5,2702.51,5,Electronics,2,0,Lost Customers
+CUST1778,43,Male,Mumbai,11,115,3,1352.55,4,Electronics,1,0,Lost Customers
+CUST1779,48,Male,Jaipur,23,62,3,2132.97,5,Electronics,1,2,Loyal Customers
+CUST1780,31,Male,Mumbai,23,95,7,2719.38,6,Fashion,3,2,Loyal Customers
+CUST1781,37,Female,Bangalore,26,26,9,2757.29,6,Home & Living,4,2,Loyal Customers
+CUST1782,51,Female,Mumbai,20,25,9,4213.68,7,Electronics,3,2,Loyal Customers
+CUST1783,37,Male,Jaipur,23,24,10,2968.95,7,Electronics,2,2,Loyal Customers
+CUST1784,38,Female,Kolkata,44,13,49,12777.39,9,Home & Living,19,1,Champions
+CUST1785,53,Male,Kolkata,6,308,3,949.64,2,Electronics,0,0,Lost Customers
+CUST1786,57,Male,Chennai,16,134,8,807.3,6,Electronics,2,0,Lost Customers
+CUST1787,31,Male,Chennai,30,13,12,2842.2,7,Fashion,5,2,Loyal Customers
+CUST1788,38,Male,Jaipur,16,37,8,5273.85,7,Sports,4,2,Loyal Customers
+CUST1789,33,Female,Hyderabad,11,286,1,563.2,2,Groceries,0,3,Lost Customers
+CUST1790,31,Female,Hyderabad,47,10,27,6814.41,10,Sports,2,1,Champions
+CUST1791,59,Male,Delhi,23,66,3,2209.69,4,Fashion,1,0,Lost Customers
+CUST1792,38,Female,Kolkata,12,20,8,6474.35,7,Sports,3,2,Loyal Customers
+CUST1793,36,Male,Mumbai,11,112,5,2531.53,6,Fashion,0,3,Lost Customers
+CUST1794,29,Female,Bangalore,59,12,37,12035.6,10,Fashion,16,1,Champions
+CUST1795,62,Male,Chennai,1,316,2,490.4,1,Home & Living,1,0,Lost Customers
+CUST1796,61,Female,Kolkata,10,320,4,368.98,4,Sports,1,0,Lost Customers
+CUST1797,23,Female,Bangalore,20,87,7,871.21,4,Fashion,2,3,Lost Customers
+CUST1798,54,Male,Bangalore,17,115,9,1215.56,4,Sports,2,0,Lost Customers
+CUST1799,46,Female,Mumbai,10,178,1,351.64,2,Fashion,0,0,Lost Customers
+CUST1800,42,Female,Chennai,14,92,8,2430.22,6,Sports,2,2,Loyal Customers
+CUST1801,27,Male,Chennai,47,21,40,11557.22,10,Home & Living,2,1,Champions
+CUST1802,38,Female,Pune,19,124,6,1063.02,4,Electronics,0,3,Lost Customers
+CUST1803,32,Female,Kolkata,11,73,6,1433.61,4,Groceries,1,3,Lost Customers
+CUST1804,32,Female,Kolkata,17,48,8,3457.08,8,Electronics,0,2,Loyal Customers
+CUST1805,29,Male,Bangalore,14,136,6,2168.54,6,Groceries,1,3,Lost Customers
+CUST1806,36,Female,Chennai,7,201,2,752.93,1,Electronics,1,3,Lost Customers
+CUST1807,24,Female,Chennai,8,218,4,639.35,3,Sports,2,3,Lost Customers
+CUST1808,51,Male,Chennai,32,39,19,6305.57,8,Electronics,7,2,Loyal Customers
+CUST1809,25,Female,Delhi,28,15,18,17493.4,9,Fashion,0,1,Champions
+CUST1810,43,Female,Hyderabad,1,153,3,394.25,1,Sports,0,0,Lost Customers
+CUST1811,48,Female,Mumbai,4,276,2,648.52,2,Fashion,0,0,Lost Customers
+CUST1812,43,Female,Chennai,39,3,40,12587.14,9,Groceries,1,1,Champions
+CUST1813,24,Male,Kolkata,5,301,1,676.43,3,Groceries,0,3,Lost Customers
+CUST1814,38,Female,Jaipur,7,310,4,543.12,4,Fashion,0,3,Lost Customers
+CUST1815,29,Female,Delhi,30,18,16,2959.37,7,Electronics,5,2,Loyal Customers
+CUST1816,23,Male,Delhi,8,76,6,1096.07,6,Fashion,3,3,Lost Customers
+CUST1817,32,Male,Bangalore,24,45,15,4653.48,6,Sports,3,2,Loyal Customers
+CUST1818,38,Female,Kolkata,58,22,40,17323.03,8,Electronics,11,1,Champions
+CUST1819,52,Female,Delhi,17,20,15,6161.2,9,Groceries,3,2,Loyal Customers
+CUST1820,27,Female,Chennai,4,361,4,233.29,3,Groceries,2,3,Lost Customers
+CUST1821,33,Male,Mumbai,32,20,47,15076.69,8,Home & Living,12,1,Champions
+CUST1822,28,Female,Mumbai,12,17,9,6123.13,9,Sports,2,2,Loyal Customers
+CUST1823,28,Male,Jaipur,30,25,9,6987.91,7,Groceries,1,2,Loyal Customers
+CUST1824,35,Female,Chennai,30,34,17,3405.37,7,Electronics,1,2,Loyal Customers
+CUST1825,33,Male,Pune,6,274,1,862.88,1,Groceries,0,3,Lost Customers
+CUST1826,49,Male,Jaipur,27,57,16,6203.02,9,Home & Living,0,2,Loyal Customers
+CUST1827,35,Female,Mumbai,35,46,18,4190.17,6,Groceries,2,2,Loyal Customers
+CUST1828,28,Female,Chennai,14,92,3,2202.63,5,Groceries,1,3,Lost Customers
+CUST1829,41,Female,Bangalore,14,54,8,4636.6,6,Fashion,4,2,Loyal Customers
+CUST1830,52,Male,Delhi,24,32,18,2119.42,9,Sports,5,2,Loyal Customers
+CUST1831,44,Female,Jaipur,20,26,14,2599.44,9,Fashion,4,2,Loyal Customers
+CUST1832,32,Female,Hyderabad,24,27,36,13539.22,8,Sports,12,1,Champions
+CUST1833,29,Female,Mumbai,28,29,21,15892.84,8,Electronics,2,1,Champions
+CUST1834,43,Male,Chennai,16,25,12,5464.01,8,Sports,6,2,Loyal Customers
+CUST1835,51,Female,Kolkata,15,55,15,4639.06,7,Electronics,4,2,Loyal Customers
+CUST1836,57,Male,Hyderabad,3,154,1,340.21,3,Groceries,0,0,Lost Customers
+CUST1837,34,Male,Mumbai,29,24,15,5698.11,8,Home & Living,5,2,Loyal Customers
+CUST1838,47,Male,Mumbai,8,99,3,1923.8,6,Electronics,0,0,Lost Customers
+CUST1839,32,Male,Pune,6,149,6,1161.62,4,Groceries,2,3,Lost Customers
+CUST1840,43,Male,Kolkata,27,14,18,16936.8,9,Electronics,4,1,Champions
+CUST1841,29,Male,Kolkata,21,136,8,1592.93,6,Groceries,1,3,Lost Customers
+CUST1842,43,Female,Chennai,24,2,27,5820.27,9,Fashion,7,2,Loyal Customers
+CUST1843,34,Male,Hyderabad,7,187,4,479.4,3,Home & Living,2,3,Lost Customers
+CUST1844,40,Male,Chennai,54,8,23,17152.1,9,Fashion,10,1,Champions
+CUST1845,51,Male,Jaipur,27,28,19,4899.17,9,Fashion,7,2,Loyal Customers
+CUST1846,26,Female,Delhi,48,19,46,10660.81,8,Electronics,3,1,Champions
+CUST1847,45,Female,Chennai,6,225,1,833.82,1,Electronics,0,0,Lost Customers
+CUST1848,43,Female,Chennai,26,27,13,4797.38,9,Groceries,3,2,Loyal Customers
+CUST1849,51,Male,Pune,18,116,9,2061.75,6,Sports,0,0,Lost Customers
+CUST1850,34,Male,Pune,42,29,19,10013.23,8,Groceries,9,1,Champions
+CUST1851,44,Female,Kolkata,17,125,8,577.06,6,Groceries,4,2,Loyal Customers
+CUST1852,28,Male,Bangalore,15,30,8,3959.84,7,Home & Living,0,2,Loyal Customers
+CUST1853,61,Male,Jaipur,7,177,2,870.24,2,Sports,0,0,Lost Customers
+CUST1854,45,Male,Delhi,23,51,19,3906.15,8,Electronics,6,2,Loyal Customers
+CUST1855,29,Male,Chennai,25,17,32,11472.62,8,Groceries,10,1,Champions
+CUST1856,31,Female,Bangalore,58,18,31,13114.79,9,Groceries,12,1,Champions
+CUST1857,43,Male,Hyderabad,31,53,16,3961.91,7,Sports,0,2,Loyal Customers
+CUST1858,36,Female,Bangalore,19,62,7,2764.63,4,Fashion,0,3,Lost Customers
+CUST1859,37,Male,Chennai,39,3,16,15203.57,9,Home & Living,8,1,Champions
+CUST1860,59,Female,Delhi,16,101,3,1125.21,4,Sports,1,0,Lost Customers
+CUST1861,53,Male,Jaipur,27,50,18,2983.44,7,Home & Living,8,2,Loyal Customers
+CUST1862,37,Female,Kolkata,29,15,19,6865.72,7,Electronics,6,2,Loyal Customers
+CUST1863,34,Male,Mumbai,20,59,15,5882.43,9,Fashion,6,2,Loyal Customers
+CUST1864,49,Female,Pune,15,55,9,4178.67,6,Fashion,2,2,Loyal Customers
+CUST1865,54,Male,Jaipur,18,149,3,1781.46,5,Groceries,1,0,Lost Customers
+CUST1866,44,Male,Pune,58,15,41,17024.64,10,Electronics,11,1,Champions
+CUST1867,34,Male,Kolkata,56,15,35,18273.9,10,Sports,11,1,Champions
+CUST1868,33,Male,Hyderabad,9,342,3,378.6,3,Groceries,1,3,Lost Customers
+CUST1869,18,Male,Jaipur,7,187,3,583.74,1,Electronics,0,3,Lost Customers
+CUST1870,47,Male,Hyderabad,17,35,14,4364.13,6,Home & Living,6,2,Loyal Customers
+CUST1871,45,Female,Mumbai,32,26,11,5167.32,8,Home & Living,5,2,Loyal Customers
+CUST1872,34,Male,Bangalore,11,128,9,1991.81,4,Sports,4,3,Lost Customers
+CUST1873,37,Male,Mumbai,33,15,15,3817.57,6,Electronics,0,2,Loyal Customers
+CUST1874,34,Female,Hyderabad,42,24,44,19878.39,8,Groceries,6,1,Champions
+CUST1875,30,Male,Jaipur,26,26,29,15399.46,9,Fashion,14,1,Champions
+CUST1876,26,Female,Hyderabad,9,130,8,1110.16,4,Home & Living,4,3,Lost Customers
+CUST1877,49,Female,Bangalore,10,103,7,565.4,6,Sports,1,0,Lost Customers
+CUST1878,33,Female,Kolkata,36,3,21,7306.24,10,Sports,2,1,Champions
+CUST1879,47,Male,Chennai,21,36,18,3098.61,6,Groceries,5,2,Loyal Customers
+CUST1880,48,Female,Delhi,23,17,16,5434.33,8,Electronics,1,2,Loyal Customers
+CUST1881,39,Male,Chennai,23,62,5,1638.32,5,Electronics,1,2,Loyal Customers
+CUST1882,40,Female,Jaipur,43,24,37,10455.88,8,Groceries,1,1,Champions
+CUST1883,37,Female,Pune,59,25,28,11722.56,10,Fashion,5,1,Champions
+CUST1884,40,Male,Bangalore,15,90,8,1640.81,5,Home & Living,1,2,Loyal Customers
+CUST1885,32,Male,Jaipur,30,29,48,17393.26,9,Home & Living,17,1,Champions
+CUST1886,22,Female,Delhi,23,148,9,2627.51,6,Groceries,3,3,Lost Customers
+CUST1887,53,Male,Bangalore,29,16,8,4284.69,7,Home & Living,0,2,Loyal Customers
+CUST1888,32,Female,Mumbai,35,5,45,5467.62,10,Groceries,11,1,Champions
+CUST1889,33,Male,Mumbai,19,22,19,3988.17,9,Home & Living,6,2,Loyal Customers
+CUST1890,40,Female,Bangalore,10,82,6,1142.8,4,Electronics,3,3,Lost Customers
+CUST1891,51,Male,Delhi,11,294,4,613.6,2,Fashion,0,0,Lost Customers
+CUST1892,51,Female,Chennai,10,212,3,354.25,3,Electronics,0,0,Lost Customers
+CUST1893,31,Female,Jaipur,20,26,19,3069.01,9,Groceries,0,2,Loyal Customers
+CUST1894,41,Male,Pune,18,129,4,1074.26,5,Fashion,2,0,Lost Customers
+CUST1895,28,Female,Delhi,31,33,10,2415.19,8,Home & Living,5,2,Loyal Customers
+CUST1896,34,Male,Delhi,21,34,15,6771.98,8,Home & Living,1,2,Loyal Customers
+CUST1897,33,Female,Mumbai,6,239,1,716.3,3,Home & Living,0,3,Lost Customers
+CUST1898,43,Male,Jaipur,39,19,16,15966.54,9,Fashion,6,1,Champions
+CUST1899,33,Male,Jaipur,27,21,35,6769.08,8,Sports,3,1,Champions
+CUST1900,33,Male,Hyderabad,16,43,16,4835.64,7,Sports,3,2,Loyal Customers
+CUST1901,34,Male,Delhi,39,29,23,15364.27,9,Sports,2,1,Champions
+CUST1902,29,Male,Jaipur,29,10,20,13267.12,10,Groceries,8,1,Champions
+CUST1903,23,Female,Jaipur,13,118,5,2180.5,6,Groceries,2,3,Lost Customers
+CUST1904,38,Male,Chennai,25,19,9,3924.79,9,Groceries,1,2,Loyal Customers
+CUST1905,64,Male,Kolkata,7,244,1,532.85,2,Groceries,0,0,Lost Customers
+CUST1906,18,Female,Delhi,4,211,3,988.03,4,Groceries,0,3,Lost Customers
+CUST1907,46,Female,Mumbai,22,15,8,3180.04,6,Electronics,2,2,Loyal Customers
+CUST1908,39,Male,Mumbai,12,28,12,3702.21,9,Sports,4,2,Loyal Customers
+CUST1909,45,Female,Delhi,16,19,19,2675.92,7,Electronics,5,2,Loyal Customers
+CUST1910,43,Female,Pune,21,139,7,1223.96,6,Groceries,2,2,Loyal Customers
+CUST1911,37,Female,Mumbai,16,42,9,2554.6,7,Electronics,0,2,Loyal Customers
+CUST1912,39,Male,Hyderabad,12,93,9,894.15,4,Home & Living,0,3,Lost Customers
+CUST1913,46,Male,Delhi,26,57,11,2530.63,9,Sports,1,2,Loyal Customers
+CUST1914,54,Female,Bangalore,20,113,4,744.05,4,Electronics,1,0,Lost Customers
+CUST1915,47,Male,Kolkata,26,24,13,4116.93,9,Electronics,4,2,Loyal Customers
+CUST1916,32,Female,Bangalore,15,38,12,5513.69,7,Electronics,1,2,Loyal Customers
+CUST1917,30,Male,Bangalore,6,263,4,121.98,3,Sports,0,3,Lost Customers
+CUST1918,42,Female,Hyderabad,23,62,9,1476.88,5,Electronics,1,2,Loyal Customers
+CUST1919,32,Female,Hyderabad,54,16,31,19715.44,10,Home & Living,2,1,Champions
+CUST1920,37,Male,Kolkata,5,340,2,691.41,4,Home & Living,1,3,Lost Customers
+CUST1921,37,Female,Delhi,20,23,18,2348.23,9,Groceries,7,2,Loyal Customers
+CUST1922,50,Female,Mumbai,2,244,1,458.28,1,Groceries,0,0,Lost Customers
+CUST1923,31,Female,Kolkata,15,65,4,2492.12,4,Sports,1,3,Lost Customers
+CUST1924,51,Male,Hyderabad,16,29,9,5922.68,6,Home & Living,1,2,Loyal Customers
+CUST1925,37,Female,Pune,32,3,16,8116.56,9,Sports,0,2,Loyal Customers
+CUST1926,46,Male,Bangalore,27,53,13,2893.14,8,Fashion,2,2,Loyal Customers
+CUST1927,45,Female,Kolkata,14,27,17,2145.85,7,Groceries,6,2,Loyal Customers
+CUST1928,46,Female,Jaipur,12,148,5,929.68,4,Electronics,1,0,Lost Customers
+CUST1929,43,Male,Hyderabad,35,46,12,6126.54,9,Sports,5,2,Loyal Customers
+CUST1930,35,Male,Mumbai,40,21,18,19114.49,9,Fashion,6,1,Champions
+CUST1931,64,Female,Kolkata,6,266,1,777.69,4,Fashion,0,0,Lost Customers
+CUST1932,60,Female,Jaipur,4,257,1,847.03,1,Electronics,0,0,Lost Customers
+CUST1933,36,Female,Bangalore,32,21,13,3740.13,6,Electronics,0,2,Loyal Customers
+CUST1934,40,Male,Hyderabad,29,24,39,10426.55,8,Fashion,5,1,Champions
+CUST1935,34,Male,Chennai,33,50,19,6314.86,8,Home & Living,8,2,Loyal Customers
+CUST1936,26,Female,Bangalore,34,15,32,13711.06,10,Groceries,12,1,Champions
+CUST1937,29,Male,Hyderabad,1,194,4,696.62,2,Home & Living,0,3,Lost Customers
+CUST1938,43,Male,Jaipur,42,25,21,16500.58,10,Groceries,3,1,Champions
+CUST1939,24,Male,Chennai,15,99,5,1188.64,6,Fashion,1,3,Lost Customers
+CUST1940,32,Male,Hyderabad,32,48,11,6253.89,7,Groceries,0,2,Loyal Customers
+CUST1941,54,Female,Mumbai,13,127,5,2992.83,6,Groceries,0,0,Lost Customers
+CUST1942,45,Male,Delhi,20,143,8,2075.99,5,Home & Living,2,0,Lost Customers
+CUST1943,33,Male,Pune,1,272,1,101.42,1,Groceries,0,3,Lost Customers
+CUST1944,51,Male,Hyderabad,25,17,16,6312.17,6,Groceries,3,2,Loyal Customers
+CUST1945,37,Female,Chennai,51,15,29,9050.88,8,Home & Living,13,1,Champions
+CUST1946,38,Male,Kolkata,24,1,28,17880.08,9,Electronics,14,1,Champions
+CUST1947,32,Male,Jaipur,9,204,1,950.49,2,Electronics,0,3,Lost Customers
+CUST1948,62,Female,Kolkata,8,293,4,768.61,1,Groceries,0,0,Lost Customers
+CUST1949,35,Male,Hyderabad,11,112,9,1272.12,6,Fashion,3,3,Lost Customers
+CUST1950,48,Male,Kolkata,6,79,7,2769.54,5,Sports,1,0,Lost Customers
+CUST1951,43,Male,Hyderabad,20,104,7,776.02,4,Sports,2,0,Lost Customers
+CUST1952,28,Male,Pune,40,8,28,19013.8,8,Groceries,0,1,Champions
+CUST1953,50,Male,Bangalore,7,311,4,483.89,1,Home & Living,2,0,Lost Customers
+CUST1954,49,Male,Chennai,17,24,13,6634.94,6,Home & Living,5,2,Loyal Customers
+CUST1955,45,Male,Delhi,22,33,8,2927.63,9,Sports,3,2,Loyal Customers
+CUST1956,30,Male,Chennai,31,57,16,4416.96,8,Groceries,6,2,Loyal Customers
+CUST1957,34,Male,Hyderabad,31,21,20,6616.88,8,Sports,4,2,Loyal Customers
+CUST1958,27,Female,Hyderabad,51,8,39,18643.33,8,Sports,19,1,Champions
+CUST1959,39,Female,Jaipur,10,93,6,2154.23,5,Groceries,3,3,Lost Customers
+CUST1960,38,Female,Jaipur,46,7,30,17045.68,8,Sports,12,1,Champions
+CUST1961,35,Male,Hyderabad,20,108,7,917.64,5,Groceries,2,3,Lost Customers
+CUST1962,36,Female,Hyderabad,32,38,16,2852.65,6,Groceries,6,2,Loyal Customers
+CUST1963,38,Female,Mumbai,20,51,11,6499.55,9,Home & Living,1,2,Loyal Customers
+CUST1964,33,Female,Hyderabad,22,55,10,6996.58,6,Sports,0,2,Loyal Customers
+CUST1965,46,Female,Jaipur,14,29,19,3349.87,6,Electronics,0,2,Loyal Customers
+CUST1966,24,Male,Bangalore,20,122,9,2683.94,6,Home & Living,2,3,Lost Customers
+CUST1967,40,Male,Chennai,24,47,11,5006.93,8,Electronics,0,2,Loyal Customers
+CUST1968,45,Female,Pune,15,76,8,1506.78,4,Groceries,0,0,Lost Customers
+CUST1969,50,Male,Delhi,32,19,11,3848.22,6,Fashion,2,2,Loyal Customers
+CUST1970,31,Male,Chennai,20,121,8,2875.95,5,Electronics,3,3,Lost Customers
+CUST1971,35,Female,Jaipur,4,256,4,552.29,4,Sports,0,3,Lost Customers
+CUST1972,38,Female,Chennai,20,119,4,1208.65,5,Electronics,1,3,Lost Customers
+CUST1973,30,Male,Kolkata,30,54,10,6044.89,7,Groceries,1,2,Loyal Customers
+CUST1974,29,Male,Mumbai,27,27,38,11375.04,8,Electronics,1,1,Champions
+CUST1975,53,Male,Hyderabad,23,46,14,4942.93,6,Groceries,1,2,Loyal Customers
+CUST1976,44,Female,Jaipur,9,103,8,780.25,6,Fashion,4,0,Lost Customers
+CUST1977,43,Female,Bangalore,31,2,49,19606.71,9,Sports,14,1,Champions
+CUST1978,46,Female,Kolkata,21,32,14,2127.36,8,Fashion,2,2,Loyal Customers
+CUST1979,29,Male,Kolkata,22,66,9,1313.76,6,Home & Living,4,2,Loyal Customers
+CUST1980,42,Female,Hyderabad,28,22,18,2880.97,7,Groceries,3,2,Loyal Customers
+CUST1981,58,Female,Delhi,7,81,8,1273.58,4,Electronics,3,0,Lost Customers
+CUST1982,41,Male,Hyderabad,49,2,42,12784.06,10,Home & Living,11,1,Champions
+CUST1983,34,Male,Mumbai,45,3,31,18918.51,9,Home & Living,4,1,Champions
+CUST1984,41,Female,Hyderabad,16,136,5,2658.87,4,Home & Living,1,0,Lost Customers
+CUST1985,46,Male,Hyderabad,19,57,12,5713.61,8,Sports,3,2,Loyal Customers
+CUST1986,43,Female,Mumbai,7,96,3,2559.15,6,Home & Living,1,0,Lost Customers
+CUST1987,47,Female,Hyderabad,35,21,10,4019.06,9,Groceries,4,2,Loyal Customers
+CUST1988,35,Male,Kolkata,31,36,15,6032.01,9,Home & Living,1,2,Loyal Customers
+CUST1989,38,Female,Pune,3,270,3,180.84,3,Fashion,0,3,Lost Customers
+CUST1990,22,Male,Kolkata,10,135,3,873.87,6,Groceries,1,3,Lost Customers
+CUST1991,36,Female,Delhi,19,103,7,992.33,6,Groceries,3,2,Loyal Customers
+CUST1992,49,Male,Pune,27,47,15,5698.04,8,Sports,5,2,Loyal Customers
+CUST1993,41,Male,Chennai,6,90,3,1122.32,4,Electronics,0,0,Lost Customers
+CUST1994,54,Female,Jaipur,33,56,12,6232.18,7,Sports,1,2,Loyal Customers
+CUST1995,38,Male,Chennai,53,5,23,9178.52,9,Sports,2,1,Champions
+CUST1996,59,Male,Bangalore,3,196,4,114.5,3,Fashion,0,0,Lost Customers
+CUST1997,44,Female,Kolkata,43,16,31,12638.34,9,Fashion,0,1,Champions
+CUST1998,61,Female,Kolkata,8,207,1,787.89,2,Fashion,0,0,Lost Customers
+CUST1999,49,Male,Jaipur,25,55,15,6206.78,6,Fashion,3,2,Loyal Customers
+CUST2000,38,Male,Hyderabad,37,16,21,11029.28,8,Home & Living,4,1,Champions
+CUST2001,43,Male,Jaipur,14,56,11,3570.22,8,Fashion,2,2,Loyal Customers
+CUST2002,41,Female,Bangalore,1,181,1,580.82,1,Home & Living,0,0,Lost Customers
+CUST2003,37,Female,Kolkata,18,115,5,520.66,6,Sports,0,3,Lost Customers
+CUST2004,58,Female,Hyderabad,4,253,2,805.0,1,Sports,0,0,Lost Customers
+CUST2005,38,Female,Mumbai,15,125,6,2331.14,5,Sports,1,3,Lost Customers
+CUST2006,36,Female,Jaipur,14,96,3,1675.74,5,Sports,0,3,Lost Customers
+CUST2007,47,Female,Delhi,7,340,4,194.29,3,Home & Living,1,0,Lost Customers
+CUST2008,30,Male,Kolkata,34,20,12,4090.0,7,Sports,3,2,Loyal Customers
+CUST2009,38,Male,Delhi,22,56,9,2021.8,8,Sports,0,2,Loyal Customers
+CUST2010,28,Female,Delhi,26,54,17,6691.81,9,Home & Living,8,2,Loyal Customers
+CUST2011,21,Male,Jaipur,2,292,4,189.7,3,Home & Living,2,3,Lost Customers
+CUST2012,25,Male,Kolkata,1,265,1,552.56,3,Home & Living,0,3,Lost Customers
+CUST2013,28,Male,Jaipur,43,25,16,18688.76,9,Groceries,7,1,Champions
+CUST2014,21,Female,Delhi,13,71,3,869.37,5,Electronics,0,3,Lost Customers
+CUST2015,30,Female,Mumbai,3,210,4,643.49,4,Groceries,0,3,Lost Customers
+CUST2016,35,Female,Mumbai,46,25,30,12534.12,9,Home & Living,10,1,Champions
+CUST2017,53,Female,Jaipur,11,71,7,1068.55,6,Fashion,1,0,Lost Customers
+CUST2018,25,Female,Hyderabad,8,329,4,156.6,1,Home & Living,0,3,Lost Customers
+CUST2019,37,Male,Chennai,45,3,36,17151.88,8,Home & Living,0,1,Champions
+CUST2020,43,Female,Chennai,7,139,8,2560.24,6,Sports,3,0,Lost Customers
+CUST2021,45,Female,Hyderabad,21,43,17,4809.91,8,Groceries,8,2,Loyal Customers
+CUST2022,42,Male,Kolkata,1,256,2,958.68,1,Groceries,0,0,Lost Customers
+CUST2023,18,Male,Hyderabad,6,326,4,636.83,2,Electronics,0,3,Lost Customers
+CUST2024,24,Male,Bangalore,8,249,4,748.39,4,Electronics,0,3,Lost Customers
+CUST2025,39,Female,Jaipur,25,25,17,4767.14,8,Fashion,4,2,Loyal Customers
+CUST2026,21,Female,Kolkata,7,166,3,326.96,4,Home & Living,0,3,Lost Customers
+CUST2027,30,Female,Chennai,4,234,1,979.94,2,Fashion,0,3,Lost Customers
+CUST2028,52,Female,Mumbai,26,24,19,5624.55,7,Electronics,8,2,Loyal Customers
+CUST2029,40,Female,Pune,1,169,1,548.32,2,Electronics,0,0,Lost Customers
+CUST2030,37,Male,Pune,50,25,33,5784.15,9,Electronics,13,1,Champions
+CUST2031,47,Female,Bangalore,9,82,4,1181.39,6,Electronics,1,0,Lost Customers
+CUST2032,34,Male,Delhi,27,13,15,2572.66,6,Home & Living,1,2,Loyal Customers
+CUST2033,44,Male,Pune,39,26,33,17499.11,9,Sports,11,1,Champions
+CUST2034,32,Female,Delhi,44,10,15,7179.29,9,Home & Living,0,1,Champions
+CUST2035,49,Female,Jaipur,9,126,8,1493.07,5,Fashion,2,0,Lost Customers
+CUST2036,50,Male,Delhi,26,59,13,3575.04,6,Groceries,6,2,Loyal Customers
+CUST2037,47,Female,Delhi,21,74,7,2529.53,6,Sports,3,2,Loyal Customers
+CUST2038,41,Male,Bangalore,50,15,23,17864.91,8,Groceries,7,1,Champions
+CUST2039,50,Male,Mumbai,26,16,9,5920.94,8,Sports,4,2,Loyal Customers
+CUST2040,53,Male,Chennai,24,59,10,5774.7,6,Sports,3,2,Loyal Customers
+CUST2041,29,Male,Mumbai,13,80,6,677.56,6,Home & Living,3,3,Lost Customers
+CUST2042,51,Male,Bangalore,17,32,13,3890.98,9,Fashion,6,2,Loyal Customers
+CUST2043,20,Male,Chennai,11,129,4,2826.32,4,Home & Living,2,3,Lost Customers
+CUST2044,64,Male,Bangalore,3,327,1,822.49,4,Home & Living,0,0,Lost Customers
+CUST2045,21,Male,Jaipur,22,78,5,2844.41,6,Electronics,1,3,Lost Customers
+CUST2046,54,Female,Mumbai,35,22,18,4078.93,8,Electronics,3,2,Loyal Customers
+CUST2047,34,Male,Delhi,51,5,37,15188.71,8,Fashion,15,1,Champions
+CUST2048,27,Male,Delhi,10,178,3,655.62,2,Fashion,0,3,Lost Customers
+CUST2049,33,Male,Mumbai,25,24,17,11298.06,9,Fashion,1,2,Loyal Customers
+CUST2050,62,Female,Kolkata,11,191,4,546.47,1,Sports,0,0,Lost Customers
+CUST2051,36,Female,Bangalore,17,58,19,4008.97,7,Electronics,2,2,Loyal Customers
+CUST2052,60,Male,Chennai,8,242,2,868.55,1,Home & Living,0,0,Lost Customers
+CUST2053,36,Male,Delhi,10,64,6,2426.61,6,Groceries,3,2,Loyal Customers
+CUST2054,18,Male,Pune,9,285,1,105.19,3,Fashion,0,3,Lost Customers
+CUST2055,51,Male,Mumbai,30,26,15,5510.49,6,Sports,0,2,Loyal Customers
+CUST2056,29,Female,Hyderabad,11,148,9,1674.5,6,Home & Living,2,3,Lost Customers
+CUST2057,42,Female,Jaipur,18,55,8,4066.02,9,Groceries,0,2,Loyal Customers
+CUST2058,49,Female,Pune,30,55,9,5504.09,8,Sports,1,2,Loyal Customers
+CUST2059,51,Female,Bangalore,16,92,7,509.42,5,Groceries,1,0,Lost Customers
+CUST2060,59,Male,Chennai,3,317,2,214.75,4,Home & Living,1,0,Lost Customers
+CUST2061,23,Male,Delhi,11,296,3,462.35,1,Groceries,0,3,Lost Customers
+CUST2062,22,Female,Pune,15,143,6,1058.82,6,Home & Living,2,3,Lost Customers
+CUST2063,39,Male,Pune,27,41,19,2632.4,7,Groceries,5,2,Loyal Customers
+CUST2064,41,Female,Mumbai,16,37,12,3184.9,6,Groceries,3,2,Loyal Customers
+CUST2065,48,Male,Delhi,20,82,9,2691.71,5,Home & Living,2,2,Loyal Customers
+CUST2066,47,Male,Bangalore,34,36,16,3312.86,6,Groceries,7,2,Loyal Customers
+CUST2067,35,Female,Delhi,28,16,31,5671.27,8,Fashion,9,2,Loyal Customers
+CUST2068,43,Male,Jaipur,34,17,12,5792.04,7,Electronics,3,2,Loyal Customers
+CUST2069,31,Male,Hyderabad,17,45,15,3389.33,9,Sports,7,2,Loyal Customers
+CUST2070,41,Female,Delhi,15,57,17,6204.62,9,Home & Living,1,2,Loyal Customers
+CUST2071,43,Male,Chennai,26,54,9,4868.27,7,Sports,2,2,Loyal Customers
+CUST2072,28,Male,Bangalore,56,16,26,6477.42,10,Groceries,7,1,Champions
+CUST2073,26,Male,Kolkata,35,24,46,16484.07,9,Groceries,3,1,Champions
+CUST2074,28,Female,Hyderabad,1,277,1,414.88,1,Sports,0,3,Lost Customers
+CUST2075,35,Female,Delhi,24,52,15,5928.76,8,Groceries,5,2,Loyal Customers
+CUST2076,30,Female,Pune,33,25,9,6945.93,6,Groceries,1,2,Loyal Customers
+CUST2077,52,Male,Jaipur,16,73,8,2524.19,6,Electronics,4,2,Loyal Customers
+CUST2078,29,Male,Hyderabad,17,14,19,6880.07,7,Sports,8,2,Loyal Customers
+CUST2079,60,Female,Mumbai,11,286,4,444.62,4,Electronics,0,0,Lost Customers
+CUST2080,45,Male,Mumbai,13,75,5,780.96,6,Fashion,0,2,Loyal Customers
+CUST2081,36,Male,Delhi,45,26,23,17532.29,9,Groceries,6,1,Champions
+CUST2082,51,Female,Bangalore,35,28,16,4096.25,9,Fashion,1,2,Loyal Customers
+CUST2083,49,Female,Kolkata,7,291,1,812.22,4,Sports,0,0,Lost Customers
+CUST2084,29,Female,Bangalore,11,353,4,543.73,3,Fashion,0,3,Lost Customers
+CUST2085,36,Male,Kolkata,34,45,8,2891.31,8,Fashion,3,2,Loyal Customers
+CUST2086,26,Male,Mumbai,10,66,5,2162.0,6,Groceries,1,3,Lost Customers
+CUST2087,28,Female,Bangalore,47,7,41,13094.24,10,Fashion,2,1,Champions
+CUST2088,34,Female,Pune,10,240,3,603.9,1,Electronics,0,3,Lost Customers
+CUST2089,39,Female,Mumbai,33,45,12,4983.15,6,Electronics,1,2,Loyal Customers
+CUST2090,30,Female,Pune,3,284,1,906.91,2,Sports,0,3,Lost Customers
+CUST2091,53,Female,Mumbai,22,130,7,1032.64,4,Sports,3,0,Lost Customers
+CUST2092,39,Female,Hyderabad,7,118,7,2610.52,4,Groceries,0,3,Lost Customers
+CUST2093,40,Female,Jaipur,33,20,13,3487.46,6,Home & Living,5,2,Loyal Customers
+CUST2094,41,Female,Hyderabad,27,57,13,2522.41,8,Sports,6,2,Loyal Customers
+CUST2095,38,Female,Jaipur,59,12,46,15740.95,9,Groceries,23,1,Champions
+CUST2096,54,Male,Delhi,28,19,16,6125.96,6,Fashion,4,2,Loyal Customers
+CUST2097,28,Male,Chennai,32,4,15,11699.03,9,Home & Living,4,1,Champions
+CUST2098,52,Female,Chennai,11,82,8,2312.73,6,Groceries,0,0,Lost Customers
+CUST2099,42,Female,Delhi,14,18,9,2529.78,9,Electronics,4,2,Loyal Customers
+CUST2100,39,Male,Hyderabad,40,16,49,6595.52,9,Sports,7,1,Champions
+CUST2101,64,Female,Hyderabad,5,249,3,366.46,1,Groceries,1,0,Lost Customers
+CUST2102,19,Female,Chennai,11,346,1,545.79,3,Sports,0,3,Lost Customers
+CUST2103,29,Female,Pune,1,231,2,601.16,1,Fashion,0,3,Lost Customers
+CUST2104,48,Female,Kolkata,11,251,3,244.28,1,Fashion,0,0,Lost Customers
+CUST2105,44,Female,Delhi,33,17,31,8281.1,8,Electronics,5,1,Champions
+CUST2106,54,Female,Hyderabad,33,51,19,6830.5,6,Sports,1,2,Loyal Customers
+CUST2107,48,Female,Mumbai,8,116,3,2323.57,6,Groceries,0,0,Lost Customers
+CUST2108,58,Male,Bangalore,21,132,8,2436.19,6,Home & Living,3,0,Lost Customers
+CUST2109,29,Female,Delhi,46,12,32,5661.38,10,Fashion,11,1,Champions
+CUST2110,20,Female,Pune,11,189,3,204.11,2,Fashion,0,3,Lost Customers
+CUST2111,37,Male,Delhi,16,38,8,2534.6,7,Home & Living,0,2,Loyal Customers
+CUST2112,54,Male,Delhi,23,40,19,4670.14,7,Fashion,3,2,Loyal Customers
+CUST2113,45,Male,Delhi,12,49,8,6123.62,8,Electronics,3,2,Loyal Customers
+CUST2114,37,Female,Delhi,20,75,8,1343.09,4,Groceries,1,3,Lost Customers
+CUST2115,22,Male,Chennai,14,121,7,1513.51,6,Fashion,1,3,Lost Customers
+CUST2116,28,Female,Delhi,45,22,38,12661.09,8,Fashion,16,1,Champions
+CUST2117,47,Female,Delhi,10,251,1,237.97,1,Groceries,0,0,Lost Customers
+CUST2118,34,Female,Delhi,35,22,19,2095.86,6,Sports,8,2,Loyal Customers
+CUST2119,43,Male,Jaipur,31,5,29,17207.44,8,Sports,11,1,Champions
+CUST2120,51,Female,Pune,1,268,3,974.73,1,Fashion,0,0,Lost Customers
+CUST2121,47,Male,Chennai,3,173,3,480.77,4,Sports,0,0,Lost Customers
+CUST2122,39,Female,Chennai,1,309,3,822.67,3,Groceries,1,0,Lost Customers
+CUST2123,28,Male,Chennai,7,250,2,195.15,2,Groceries,1,3,Lost Customers
+CUST2124,54,Female,Hyderabad,22,136,4,1594.44,5,Fashion,0,0,Lost Customers
+CUST2125,48,Male,Jaipur,10,94,3,2967.92,6,Home & Living,1,0,Lost Customers
+CUST2126,39,Female,Chennai,26,16,24,15486.59,9,Electronics,9,1,Champions
+CUST2127,51,Female,Delhi,33,45,18,3795.81,6,Sports,0,2,Loyal Customers
+CUST2128,40,Male,Delhi,30,31,10,4276.59,6,Sports,3,2,Loyal Customers
+CUST2129,34,Male,Kolkata,31,11,19,2343.75,7,Sports,0,2,Loyal Customers
+CUST2130,32,Female,Delhi,8,63,3,2786.1,5,Groceries,0,3,Lost Customers
+CUST2131,41,Male,Delhi,14,35,15,6836.07,6,Sports,1,2,Loyal Customers
+CUST2132,35,Male,Kolkata,24,3,18,16152.54,10,Sports,3,1,Champions
+CUST2133,49,Female,Mumbai,27,20,18,3730.54,7,Fashion,7,2,Loyal Customers
+CUST2134,28,Female,Jaipur,22,120,8,970.1,5,Fashion,4,3,Lost Customers
+CUST2135,28,Male,Hyderabad,30,18,20,8226.28,8,Sports,9,2,Loyal Customers
+CUST2136,63,Female,Jaipur,5,199,4,762.34,2,Electronics,1,0,Lost Customers
+CUST2137,38,Female,Jaipur,14,15,19,4287.84,8,Sports,5,2,Loyal Customers
+CUST2138,38,Male,Bangalore,16,28,9,5632.93,6,Home & Living,3,2,Loyal Customers
+CUST2139,35,Female,Kolkata,15,103,9,2210.06,5,Sports,0,3,Lost Customers
+CUST2140,21,Female,Hyderabad,2,348,4,410.66,3,Groceries,1,3,Lost Customers
+CUST2141,28,Male,Mumbai,28,21,10,3213.57,9,Sports,0,2,Loyal Customers
+CUST2142,34,Male,Jaipur,7,118,9,2314.43,6,Sports,3,3,Lost Customers
+CUST2143,53,Female,Jaipur,12,98,5,1692.09,6,Home & Living,0,0,Lost Customers
+CUST2144,36,Male,Hyderabad,31,45,8,6529.95,6,Fashion,3,2,Loyal Customers
+CUST2145,25,Male,Mumbai,1,254,4,682.4,1,Home & Living,0,3,Lost Customers
+CUST2146,39,Female,Mumbai,11,125,7,1720.24,4,Sports,2,3,Lost Customers
+CUST2147,49,Female,Mumbai,9,95,3,2462.21,5,Home & Living,0,0,Lost Customers
+CUST2148,59,Male,Mumbai,4,351,3,764.92,2,Home & Living,1,0,Lost Customers
+CUST2149,44,Male,Kolkata,10,291,2,326.67,1,Home & Living,0,0,Lost Customers
+CUST2150,55,Female,Chennai,20,126,4,1411.02,4,Groceries,0,0,Lost Customers
+CUST2151,61,Male,Jaipur,9,265,3,528.13,4,Fashion,1,0,Lost Customers
+CUST2152,24,Male,Hyderabad,15,138,9,2297.02,5,Sports,0,3,Lost Customers
+CUST2153,51,Male,Delhi,21,75,9,1396.27,6,Home & Living,1,2,Loyal Customers
+CUST2154,36,Male,Mumbai,14,122,6,2474.94,6,Fashion,3,3,Lost Customers
+CUST2155,31,Male,Kolkata,12,130,3,2932.24,5,Sports,1,3,Lost Customers
+CUST2156,30,Female,Hyderabad,56,2,22,10039.55,8,Fashion,6,1,Champions
+CUST2157,56,Female,Delhi,8,186,2,401.58,3,Fashion,0,0,Lost Customers
+CUST2158,19,Female,Delhi,7,232,2,288.88,1,Groceries,0,3,Lost Customers
+CUST2159,32,Male,Pune,57,24,16,13618.62,9,Sports,7,1,Champions
+CUST2160,48,Male,Jaipur,4,328,4,432.95,3,Sports,1,0,Lost Customers
+CUST2161,42,Female,Chennai,39,24,32,17026.21,8,Electronics,8,1,Champions
+CUST2162,41,Male,Delhi,30,22,11,4071.54,9,Electronics,5,2,Loyal Customers
+CUST2163,35,Female,Bangalore,22,126,4,2775.68,5,Electronics,1,3,Lost Customers
+CUST2164,41,Female,Jaipur,38,2,28,6837.79,9,Sports,4,1,Champions
+CUST2165,44,Female,Delhi,3,262,4,569.69,4,Electronics,0,0,Lost Customers
+CUST2166,50,Female,Delhi,1,197,3,380.21,3,Home & Living,0,0,Lost Customers
+CUST2167,40,Female,Chennai,27,32,17,4363.97,8,Electronics,7,2,Loyal Customers
+CUST2168,39,Female,Hyderabad,27,24,27,9340.29,9,Fashion,1,1,Champions
+CUST2169,53,Female,Jaipur,31,56,17,4651.32,7,Home & Living,6,2,Loyal Customers
+CUST2170,37,Female,Delhi,22,96,3,1085.07,6,Fashion,1,2,Loyal Customers
+CUST2171,62,Female,Chennai,2,315,4,608.91,3,Sports,1,0,Lost Customers
+CUST2172,21,Male,Chennai,20,134,4,2940.2,6,Home & Living,1,3,Lost Customers
+CUST2173,50,Female,Hyderabad,30,44,9,6150.89,9,Home & Living,0,2,Loyal Customers
+CUST2174,51,Male,Jaipur,20,78,8,1895.58,5,Electronics,2,0,Lost Customers
+CUST2175,33,Female,Jaipur,28,39,8,4355.55,6,Electronics,1,2,Loyal Customers
+CUST2176,58,Male,Jaipur,9,116,7,1125.62,5,Groceries,2,0,Lost Customers
+CUST2177,30,Female,Hyderabad,40,19,45,9756.1,10,Electronics,10,1,Champions
+CUST2178,53,Male,Jaipur,16,81,6,1994.78,6,Sports,0,0,Lost Customers
+CUST2179,35,Female,Jaipur,18,55,17,2885.22,9,Fashion,8,2,Loyal Customers
+CUST2180,39,Male,Bangalore,9,290,3,621.44,1,Fashion,0,0,Lost Customers
+CUST2181,38,Female,Pune,16,42,17,3723.93,6,Sports,7,2,Loyal Customers
+CUST2182,20,Female,Kolkata,8,97,7,2983.07,5,Groceries,2,3,Lost Customers
+CUST2183,56,Male,Jaipur,3,195,4,431.01,4,Sports,2,0,Lost Customers
+CUST2184,26,Male,Chennai,57,5,34,12874.01,10,Electronics,17,1,Champions
+CUST2185,44,Male,Hyderabad,6,332,1,647.68,4,Fashion,0,0,Lost Customers
+CUST2186,56,Female,Pune,11,106,9,2840.86,5,Groceries,3,0,Lost Customers
+CUST2187,39,Female,Jaipur,56,2,41,13674.33,9,Electronics,14,1,Champions
+CUST2188,41,Female,Bangalore,28,33,13,5061.56,7,Electronics,6,2,Loyal Customers
+CUST2189,46,Male,Delhi,19,111,6,1717.02,4,Electronics,0,0,Lost Customers
+CUST2190,26,Male,Mumbai,31,17,31,12983.69,8,Home & Living,5,1,Champions
+CUST2191,22,Female,Mumbai,7,111,9,1779.76,4,Sports,2,3,Lost Customers
+CUST2192,52,Male,Mumbai,25,39,14,2121.2,7,Fashion,7,2,Loyal Customers
+CUST2193,59,Female,Kolkata,7,129,5,735.53,4,Groceries,2,0,Lost Customers
+CUST2194,26,Male,Hyderabad,37,15,27,7182.37,9,Fashion,7,1,Champions
+CUST2195,53,Female,Jaipur,4,318,3,514.29,1,Home & Living,1,0,Lost Customers
+CUST2196,43,Male,Chennai,6,333,3,598.09,4,Home & Living,0,0,Lost Customers
+CUST2197,44,Female,Hyderabad,8,242,4,801.84,1,Sports,1,0,Lost Customers
+CUST2198,43,Female,Hyderabad,13,98,9,1693.72,4,Groceries,0,0,Lost Customers
+CUST2199,31,Female,Pune,41,9,49,13302.96,10,Groceries,23,1,Champions
+CUST2200,21,Male,Delhi,13,108,6,1511.51,5,Groceries,0,3,Lost Customers
+CUST2201,39,Male,Delhi,38,9,27,8636.28,9,Groceries,7,1,Champions
+CUST2202,31,Male,Pune,33,6,16,15189.75,8,Home & Living,2,1,Champions
+CUST2203,52,Female,Chennai,20,56,11,2067.11,6,Electronics,3,2,Loyal Customers
+CUST2204,48,Male,Chennai,22,59,15,2428.76,9,Sports,2,2,Loyal Customers
+CUST2205,54,Female,Jaipur,13,78,9,1085.49,6,Sports,3,0,Lost Customers
+CUST2206,43,Male,Jaipur,22,100,5,2111.41,5,Fashion,1,2,Loyal Customers
+CUST2207,32,Male,Delhi,31,22,14,5501.07,6,Fashion,2,2,Loyal Customers
+CUST2208,35,Male,Delhi,33,46,15,6375.61,6,Electronics,0,2,Loyal Customers
+CUST2209,37,Male,Jaipur,4,327,1,474.16,1,Groceries,0,3,Lost Customers
+CUST2210,40,Male,Delhi,23,56,18,4258.71,8,Electronics,8,2,Loyal Customers
+CUST2211,39,Male,Pune,22,36,14,4730.49,9,Electronics,6,2,Loyal Customers
+CUST2212,37,Male,Mumbai,25,9,34,16250.92,9,Sports,11,1,Champions
+CUST2213,49,Male,Bangalore,19,119,3,529.41,6,Electronics,1,0,Lost Customers
+CUST2214,20,Female,Bangalore,16,72,9,1786.2,5,Home & Living,4,3,Lost Customers
+CUST2215,54,Male,Delhi,21,50,17,3550.74,8,Sports,8,2,Loyal Customers
+CUST2216,44,Female,Hyderabad,44,27,42,12203.55,8,Fashion,14,1,Champions
+CUST2217,44,Male,Jaipur,18,114,3,2372.07,4,Sports,1,0,Lost Customers
+CUST2218,42,Female,Bangalore,16,82,6,2047.73,6,Sports,2,2,Loyal Customers
+CUST2219,30,Male,Hyderabad,34,21,13,4420.19,9,Home & Living,5,2,Loyal Customers
+CUST2220,28,Male,Pune,8,251,3,764.64,3,Fashion,1,3,Lost Customers
+CUST2221,43,Male,Delhi,54,29,28,5053.66,10,Home & Living,11,1,Champions
+CUST2222,43,Female,Jaipur,28,27,16,6563.51,6,Groceries,7,2,Loyal Customers
+CUST2223,50,Female,Chennai,7,349,4,172.3,1,Electronics,1,0,Lost Customers
+CUST2224,34,Male,Kolkata,12,23,8,5932.74,9,Home & Living,4,2,Loyal Customers
+CUST2225,32,Male,Hyderabad,7,77,8,2033.61,6,Electronics,1,3,Lost Customers
+CUST2226,50,Female,Mumbai,17,23,13,5902.6,7,Electronics,1,2,Loyal Customers
+CUST2227,51,Female,Pune,25,45,8,4173.04,7,Fashion,3,2,Loyal Customers
+CUST2228,31,Female,Mumbai,8,342,3,356.21,1,Groceries,0,3,Lost Customers
+CUST2229,33,Male,Pune,17,47,13,3884.75,9,Groceries,6,2,Loyal Customers
+CUST2230,31,Male,Hyderabad,6,184,4,444.77,2,Home & Living,1,3,Lost Customers
+CUST2231,28,Male,Kolkata,17,25,19,2622.53,6,Home & Living,2,2,Loyal Customers
+CUST2232,31,Female,Mumbai,30,52,10,2891.99,9,Groceries,1,2,Loyal Customers
+CUST2233,39,Male,Chennai,58,16,36,17931.26,9,Sports,11,1,Champions
+CUST2234,37,Female,Bangalore,13,64,9,1854.22,5,Electronics,0,2,Loyal Customers
+CUST2235,51,Female,Mumbai,12,33,15,4513.2,7,Groceries,2,2,Loyal Customers
+CUST2236,40,Female,Jaipur,6,311,3,237.8,3,Electronics,0,0,Lost Customers
+CUST2237,28,Female,Hyderabad,31,48,11,6751.72,9,Home & Living,4,2,Loyal Customers
+CUST2238,32,Female,Bangalore,4,279,4,174.01,3,Groceries,1,3,Lost Customers
+CUST2239,35,Female,Hyderabad,27,21,43,9854.14,8,Groceries,12,1,Champions
+CUST2240,46,Female,Jaipur,2,229,1,703.32,2,Groceries,0,0,Lost Customers
+CUST2241,58,Female,Bangalore,21,98,4,1639.87,5,Fashion,1,0,Lost Customers
+CUST2242,34,Male,Chennai,23,86,9,1485.65,6,Electronics,1,2,Loyal Customers
+CUST2243,46,Male,Mumbai,6,223,2,342.56,1,Sports,0,0,Lost Customers
+CUST2244,58,Male,Kolkata,13,73,7,2935.08,5,Electronics,3,0,Lost Customers
+CUST2245,38,Female,Bangalore,22,130,5,1810.09,5,Groceries,0,3,Lost Customers
+CUST2246,35,Male,Bangalore,28,19,47,15420.08,9,Fashion,7,1,Champions
+CUST2247,42,Male,Pune,43,10,26,14414.3,8,Groceries,9,1,Champions
+CUST2248,40,Male,Hyderabad,11,247,1,516.31,2,Groceries,0,0,Lost Customers
+CUST2249,28,Male,Chennai,14,113,3,1829.56,5,Electronics,1,3,Lost Customers
+CUST2250,34,Male,Chennai,12,108,9,2246.2,4,Electronics,3,3,Lost Customers
+CUST2251,35,Male,Pune,26,15,19,3119.53,7,Home & Living,4,2,Loyal Customers
+CUST2252,36,Female,Chennai,50,18,49,13738.31,8,Sports,5,1,Champions
+CUST2253,40,Male,Bangalore,44,8,29,10972.32,8,Fashion,8,1,Champions
+CUST2254,30,Female,Mumbai,21,96,6,761.39,4,Electronics,1,3,Lost Customers
+CUST2255,49,Male,Kolkata,30,12,12,6327.15,6,Home & Living,2,2,Loyal Customers
+CUST2256,31,Male,Pune,23,32,18,5247.55,8,Fashion,0,2,Loyal Customers
+CUST2257,30,Male,Mumbai,17,37,9,2589.3,7,Electronics,3,2,Loyal Customers
+CUST2258,40,Female,Pune,55,9,29,10877.65,9,Groceries,5,1,Champions
+CUST2259,47,Female,Kolkata,19,67,6,2764.88,5,Electronics,3,2,Loyal Customers
+CUST2260,44,Male,Delhi,31,16,15,4361.4,6,Home & Living,0,2,Loyal Customers
+CUST2261,58,Male,Bangalore,11,97,5,2506.69,6,Fashion,0,0,Lost Customers
+CUST2262,49,Female,Delhi,31,18,13,2089.37,9,Home & Living,4,2,Loyal Customers
+CUST2263,28,Male,Jaipur,24,51,9,6744.23,7,Fashion,2,2,Loyal Customers
+CUST2264,39,Male,Kolkata,37,29,45,18067.81,10,Groceries,8,1,Champions
+CUST2265,28,Male,Hyderabad,41,5,42,12669.44,8,Fashion,7,1,Champions
+CUST2266,53,Female,Pune,28,33,11,6811.46,9,Home & Living,1,2,Loyal Customers
+CUST2267,29,Male,Mumbai,31,55,12,3521.84,9,Groceries,6,2,Loyal Customers
+CUST2268,20,Male,Jaipur,23,100,6,1163.86,4,Electronics,3,3,Lost Customers
+CUST2269,36,Male,Delhi,23,37,13,2370.8,8,Groceries,4,2,Loyal Customers
+CUST2270,26,Female,Hyderabad,10,93,9,2567.37,6,Home & Living,1,3,Lost Customers
+CUST2271,63,Female,Mumbai,10,173,2,757.57,2,Sports,1,0,Lost Customers
+CUST2272,26,Female,Pune,21,61,7,1556.72,5,Electronics,1,3,Lost Customers
+CUST2273,41,Male,Jaipur,43,23,21,18633.31,10,Home & Living,2,1,Champions
+CUST2274,34,Male,Bangalore,17,29,19,2941.0,6,Sports,6,2,Loyal Customers
+CUST2275,40,Female,Jaipur,45,8,36,18869.51,9,Electronics,12,1,Champions
+CUST2276,49,Female,Bangalore,21,27,15,3216.51,7,Sports,4,2,Loyal Customers
+CUST2277,45,Female,Hyderabad,9,205,4,129.21,4,Fashion,2,0,Lost Customers
+CUST2278,40,Male,Pune,28,1,31,19730.67,10,Fashion,2,1,Champions
+CUST2279,34,Female,Delhi,20,58,15,5296.88,7,Electronics,1,2,Loyal Customers
+CUST2280,44,Male,Jaipur,9,115,8,1382.84,6,Fashion,1,0,Lost Customers
+CUST2281,29,Female,Delhi,15,124,4,1772.51,6,Sports,2,3,Lost Customers
+CUST2282,23,Female,Chennai,12,99,3,942.6,4,Fashion,1,3,Lost Customers
+CUST2283,37,Female,Bangalore,47,23,39,17848.52,10,Electronics,4,1,Champions
+CUST2284,37,Male,Jaipur,19,22,18,5885.81,9,Groceries,5,2,Loyal Customers
+CUST2285,36,Female,Pune,32,53,19,6338.74,6,Fashion,9,2,Loyal Customers
+CUST2286,41,Male,Chennai,53,10,43,9273.07,9,Groceries,20,1,Champions
+CUST2287,48,Female,Jaipur,32,30,8,2930.17,6,Sports,0,2,Loyal Customers
+CUST2288,29,Female,Bangalore,29,19,21,14686.86,9,Electronics,5,1,Champions
+CUST2289,40,Male,Chennai,29,5,45,8034.1,10,Home & Living,12,1,Champions
+CUST2290,29,Male,Bangalore,14,53,17,4469.18,6,Electronics,5,2,Loyal Customers
+CUST2291,34,Male,Mumbai,45,10,23,5132.22,8,Sports,4,1,Champions
+CUST2292,20,Male,Mumbai,12,99,5,2179.17,5,Fashion,0,3,Lost Customers
+CUST2293,58,Female,Bangalore,7,129,5,2855.86,6,Home & Living,1,0,Lost Customers
+CUST2294,28,Male,Bangalore,10,216,2,798.93,1,Sports,1,3,Lost Customers
+CUST2295,48,Female,Delhi,19,20,10,2779.51,9,Fashion,3,2,Loyal Customers
+CUST2296,33,Female,Mumbai,39,18,18,6601.34,9,Home & Living,8,2,Loyal Customers
+CUST2297,39,Male,Delhi,26,27,33,8434.14,8,Electronics,14,1,Champions
+CUST2298,34,Female,Mumbai,13,66,8,1495.52,5,Fashion,0,3,Lost Customers
+CUST2299,35,Female,Delhi,12,128,8,742.91,6,Fashion,1,3,Lost Customers
+CUST2300,32,Male,Chennai,28,29,28,14387.88,8,Electronics,5,1,Champions
+CUST2301,39,Male,Hyderabad,2,245,4,832.66,4,Electronics,0,3,Lost Customers
+CUST2302,42,Female,Pune,41,10,42,17251.51,8,Fashion,17,1,Champions
+CUST2303,29,Male,Bangalore,21,25,8,6951.33,6,Groceries,4,2,Loyal Customers
+CUST2304,23,Female,Chennai,18,103,5,750.58,6,Groceries,1,3,Lost Customers
+CUST2305,61,Female,Hyderabad,3,357,4,562.29,3,Electronics,1,0,Lost Customers
+CUST2306,49,Male,Pune,7,72,8,1142.24,5,Home & Living,0,0,Lost Customers
+CUST2307,35,Male,Bangalore,3,254,1,545.16,3,Electronics,0,3,Lost Customers
+CUST2308,31,Male,Mumbai,17,51,14,5960.85,9,Home & Living,6,2,Loyal Customers
+CUST2309,28,Male,Pune,7,253,1,857.95,3,Home & Living,0,3,Lost Customers
+CUST2310,42,Male,Hyderabad,41,8,39,18351.73,9,Fashion,11,1,Champions
+CUST2311,47,Female,Jaipur,2,291,3,745.12,3,Sports,1,0,Lost Customers
+CUST2312,37,Male,Bangalore,12,58,9,6172.37,7,Home & Living,4,2,Loyal Customers
+CUST2313,57,Female,Chennai,11,361,3,367.05,4,Fashion,0,0,Lost Customers
+CUST2314,31,Male,Pune,24,15,19,6291.55,7,Electronics,6,2,Loyal Customers
+CUST2315,30,Male,Delhi,23,134,3,2872.93,6,Groceries,0,3,Lost Customers
+CUST2316,52,Male,Bangalore,31,40,19,3302.78,9,Groceries,0,2,Loyal Customers
+CUST2317,53,Female,Chennai,9,118,7,2255.99,5,Groceries,0,0,Lost Customers
+CUST2318,42,Female,Kolkata,51,20,16,10308.59,9,Electronics,5,1,Champions
+CUST2319,28,Female,Delhi,55,11,33,7381.37,9,Groceries,3,1,Champions
+CUST2320,36,Female,Chennai,32,37,17,3264.04,9,Fashion,7,2,Loyal Customers
+CUST2321,29,Male,Bangalore,29,24,18,6960.9,8,Electronics,3,2,Loyal Customers
+CUST2322,64,Male,Bangalore,3,254,3,423.5,3,Groceries,0,0,Lost Customers
+CUST2323,38,Male,Kolkata,26,37,8,4956.21,7,Groceries,2,2,Loyal Customers
+CUST2324,46,Male,Kolkata,6,295,1,182.89,2,Fashion,0,0,Lost Customers
+CUST2325,37,Male,Delhi,24,30,14,4609.12,8,Home & Living,3,2,Loyal Customers
+CUST2326,26,Male,Mumbai,27,17,17,11904.9,8,Electronics,5,1,Champions
+CUST2327,20,Male,Delhi,12,66,5,1723.23,6,Home & Living,1,3,Lost Customers
+CUST2328,49,Female,Bangalore,17,136,6,1168.32,6,Fashion,3,0,Lost Customers
+CUST2329,52,Male,Pune,23,50,9,4305.71,6,Electronics,1,2,Loyal Customers
+CUST2330,24,Female,Delhi,23,104,7,1848.37,6,Home & Living,0,3,Lost Customers
+CUST2331,36,Female,Pune,12,82,7,1430.7,4,Sports,1,3,Lost Customers
+CUST2332,45,Male,Pune,32,24,12,5255.96,6,Fashion,2,2,Loyal Customers
+CUST2333,61,Female,Delhi,3,262,4,421.64,2,Home & Living,1,0,Lost Customers
+CUST2334,47,Female,Bangalore,11,313,3,346.46,3,Sports,0,0,Lost Customers
+CUST2335,55,Female,Bangalore,13,105,3,1452.21,6,Home & Living,0,0,Lost Customers
+CUST2336,38,Male,Bangalore,38,8,21,16918.28,10,Home & Living,7,1,Champions
+CUST2337,23,Male,Mumbai,19,128,8,649.28,5,Groceries,4,3,Lost Customers
+CUST2338,34,Female,Mumbai,56,3,25,12984.96,10,Home & Living,2,1,Champions
+CUST2339,37,Female,Jaipur,47,5,26,13542.68,8,Sports,4,1,Champions
+CUST2340,46,Male,Chennai,32,45,12,3024.01,9,Groceries,5,2,Loyal Customers
+CUST2341,53,Male,Pune,25,15,16,3995.71,7,Fashion,7,2,Loyal Customers
+CUST2342,23,Female,Chennai,6,224,3,954.08,3,Fashion,1,3,Lost Customers
+CUST2343,25,Female,Pune,22,149,4,2465.25,5,Sports,2,3,Lost Customers
+CUST2344,41,Male,Jaipur,12,108,4,899.91,4,Home & Living,2,0,Lost Customers
+CUST2345,42,Male,Chennai,16,53,9,3197.97,8,Fashion,4,2,Loyal Customers
+CUST2346,50,Female,Bangalore,26,13,8,2359.38,7,Fashion,0,2,Loyal Customers
+CUST2347,53,Female,Kolkata,26,30,10,4429.1,6,Home & Living,1,2,Loyal Customers
+CUST2348,28,Male,Mumbai,6,191,4,435.08,4,Groceries,2,3,Lost Customers
+CUST2349,32,Female,Pune,42,9,40,15069.55,10,Fashion,8,1,Champions
+CUST2350,21,Male,Hyderabad,5,271,2,850.94,4,Home & Living,0,3,Lost Customers
+CUST2351,37,Female,Mumbai,18,134,7,1720.15,4,Fashion,1,3,Lost Customers
+CUST2352,52,Male,Hyderabad,27,14,13,5883.2,7,Home & Living,1,2,Loyal Customers
+CUST2353,42,Male,Mumbai,18,93,9,609.93,6,Sports,1,2,Loyal Customers
+CUST2354,45,Female,Jaipur,34,49,10,2328.14,7,Fashion,4,2,Loyal Customers
+CUST2355,40,Male,Mumbai,10,349,3,109.33,3,Sports,0,0,Lost Customers
+CUST2356,54,Female,Jaipur,11,194,3,127.99,2,Groceries,1,0,Lost Customers
+CUST2357,46,Female,Bangalore,24,12,12,4941.54,6,Sports,4,2,Loyal Customers
+CUST2358,38,Male,Mumbai,26,36,13,4978.4,6,Sports,0,2,Loyal Customers
+CUST2359,24,Male,Hyderabad,13,148,5,2739.5,4,Groceries,2,3,Lost Customers
+CUST2360,61,Female,Chennai,11,307,3,634.42,1,Sports,1,0,Lost Customers
+CUST2361,50,Male,Chennai,34,25,19,5321.77,8,Groceries,2,2,Loyal Customers
+CUST2362,39,Female,Jaipur,11,66,8,672.83,4,Fashion,1,3,Lost Customers
+CUST2363,34,Male,Delhi,7,98,6,1355.77,4,Sports,3,3,Lost Customers
+CUST2364,20,Female,Hyderabad,7,68,3,1271.98,5,Fashion,1,3,Lost Customers
+CUST2365,34,Female,Chennai,31,18,28,5766.97,10,Sports,7,1,Champions
+CUST2366,34,Male,Delhi,22,86,3,2449.02,5,Sports,1,3,Lost Customers
+CUST2367,51,Male,Bangalore,3,250,1,950.67,3,Electronics,0,0,Lost Customers
+CUST2368,27,Female,Chennai,24,14,28,5414.48,9,Home & Living,12,2,Loyal Customers
+CUST2369,53,Male,Delhi,19,42,8,4514.47,7,Groceries,2,2,Loyal Customers
+CUST2370,29,Female,Bangalore,6,165,2,865.72,4,Home & Living,0,3,Lost Customers
+CUST2371,33,Male,Hyderabad,24,1,41,19194.63,9,Groceries,7,1,Champions
+CUST2372,48,Female,Pune,7,337,3,199.49,3,Fashion,0,0,Lost Customers
+CUST2373,38,Male,Bangalore,33,51,9,2087.34,8,Electronics,0,2,Loyal Customers
+CUST2374,43,Female,Chennai,17,58,17,3094.9,7,Fashion,3,2,Loyal Customers
+CUST2375,46,Female,Delhi,4,198,2,769.87,2,Fashion,0,0,Lost Customers
+CUST2376,46,Female,Chennai,32,26,17,5025.36,6,Home & Living,8,2,Loyal Customers
+CUST2377,39,Male,Chennai,21,45,9,2054.82,8,Home & Living,1,2,Loyal Customers
+CUST2378,40,Male,Jaipur,19,12,14,3614.07,6,Fashion,0,2,Loyal Customers
+CUST2379,56,Female,Mumbai,10,129,5,2598.92,6,Electronics,1,0,Lost Customers
+CUST2380,38,Male,Jaipur,24,26,18,6492.36,8,Groceries,6,2,Loyal Customers
+CUST2381,39,Male,Chennai,32,18,18,4972.75,8,Fashion,0,2,Loyal Customers
+CUST2382,19,Male,Chennai,7,195,3,577.08,4,Home & Living,0,3,Lost Customers
+CUST2383,47,Male,Delhi,20,13,12,4244.9,8,Electronics,0,2,Loyal Customers
+CUST2384,53,Male,Jaipur,21,124,8,2717.27,5,Groceries,2,0,Lost Customers
+CUST2385,44,Male,Chennai,35,14,9,6798.87,9,Electronics,2,2,Loyal Customers
+CUST2386,29,Male,Hyderabad,12,138,7,2565.91,4,Home & Living,3,3,Lost Customers
+CUST2387,26,Male,Hyderabad,36,20,42,9607.25,10,Home & Living,8,1,Champions
+CUST2388,40,Female,Pune,7,305,2,938.27,2,Groceries,1,0,Lost Customers
+CUST2389,42,Female,Jaipur,24,12,19,6992.8,7,Sports,0,2,Loyal Customers
+CUST2390,44,Female,Kolkata,26,16,19,3572.38,9,Sports,7,2,Loyal Customers
+CUST2391,34,Female,Chennai,53,4,49,15134.0,8,Fashion,20,1,Champions
+CUST2392,40,Female,Pune,33,29,37,19522.37,8,Sports,18,1,Champions
+CUST2393,48,Male,Hyderabad,12,42,9,3353.67,6,Home & Living,3,2,Loyal Customers
+CUST2394,53,Male,Delhi,25,56,13,3776.34,7,Electronics,2,2,Loyal Customers
+CUST2395,19,Male,Bangalore,2,316,3,137.84,2,Sports,1,3,Lost Customers
+CUST2396,34,Male,Chennai,15,55,19,3890.76,6,Electronics,9,2,Loyal Customers
+CUST2397,43,Male,Delhi,13,45,14,2089.39,7,Fashion,5,2,Loyal Customers
+CUST2398,36,Female,Pune,17,102,9,2909.61,5,Sports,1,3,Lost Customers
+CUST2399,58,Female,Delhi,9,110,8,1382.11,6,Home & Living,0,0,Lost Customers
+CUST2400,43,Female,Mumbai,27,20,39,12638.17,9,Electronics,12,1,Champions
+CUST2401,33,Female,Kolkata,38,20,28,16415.91,8,Sports,3,1,Champions
+CUST2402,33,Female,Kolkata,42,8,46,17728.81,8,Home & Living,10,1,Champions
+CUST2403,34,Female,Delhi,20,101,5,1984.68,4,Electronics,2,3,Lost Customers
+CUST2404,54,Female,Pune,23,98,6,2453.73,5,Groceries,3,0,Lost Customers
+CUST2405,32,Male,Kolkata,14,39,17,6472.69,7,Home & Living,3,2,Loyal Customers
+CUST2406,62,Male,Mumbai,6,240,4,575.52,4,Sports,2,0,Lost Customers
+CUST2407,32,Male,Jaipur,6,295,2,217.66,3,Electronics,0,3,Lost Customers
+CUST2408,46,Male,Pune,14,93,5,1443.86,4,Groceries,1,0,Lost Customers
+CUST2409,49,Female,Mumbai,10,298,3,913.2,1,Groceries,1,0,Lost Customers
+CUST2410,45,Male,Kolkata,34,33,14,3606.85,9,Electronics,3,2,Loyal Customers
+CUST2411,38,Male,Delhi,36,24,45,14027.77,9,Electronics,3,1,Champions
+CUST2412,43,Male,Pune,34,37,9,3407.87,9,Electronics,4,2,Loyal Customers
+CUST2413,37,Female,Jaipur,40,29,26,15415.96,8,Groceries,13,1,Champions
+CUST2414,34,Male,Hyderabad,21,33,17,2500.85,9,Fashion,8,2,Loyal Customers
+CUST2415,32,Female,Chennai,2,223,3,622.38,1,Fashion,0,3,Lost Customers
+CUST2416,33,Male,Hyderabad,38,17,24,11838.87,10,Groceries,9,1,Champions
+CUST2417,28,Male,Chennai,40,9,40,9581.16,10,Electronics,12,1,Champions
+CUST2418,44,Female,Pune,27,50,18,3164.86,7,Groceries,0,2,Loyal Customers
+CUST2419,19,Male,Mumbai,2,152,2,427.86,2,Home & Living,0,3,Lost Customers
+CUST2420,53,Male,Kolkata,23,38,18,4319.33,6,Home & Living,9,2,Loyal Customers
+CUST2421,53,Male,Kolkata,31,46,12,5860.76,6,Sports,6,2,Loyal Customers
+CUST2422,36,Male,Pune,58,19,34,7695.4,8,Fashion,14,1,Champions
+CUST2423,42,Female,Delhi,46,2,27,19242.43,8,Home & Living,2,1,Champions
+CUST2424,28,Male,Mumbai,9,294,4,720.61,1,Fashion,1,3,Lost Customers
+CUST2425,29,Male,Hyderabad,10,266,1,791.27,2,Groceries,0,3,Lost Customers
+CUST2426,34,Male,Delhi,24,20,24,5281.76,9,Home & Living,4,2,Loyal Customers
+CUST2427,36,Female,Hyderabad,4,362,1,913.75,1,Sports,0,3,Lost Customers
+CUST2428,46,Female,Bangalore,22,84,7,1231.53,4,Home & Living,0,0,Lost Customers
+CUST2429,32,Female,Kolkata,2,317,1,246.05,3,Electronics,0,3,Lost Customers
+CUST2430,31,Male,Kolkata,32,13,19,6289.98,6,Electronics,0,2,Loyal Customers
+CUST2431,42,Male,Hyderabad,17,25,9,3663.24,7,Sports,2,2,Loyal Customers
+CUST2432,34,Male,Delhi,27,54,18,3243.46,8,Home & Living,0,2,Loyal Customers
+CUST2433,53,Female,Kolkata,21,128,9,2911.27,6,Fashion,4,0,Lost Customers
+CUST2434,37,Female,Jaipur,32,20,40,10761.72,8,Home & Living,11,1,Champions
+CUST2435,44,Male,Mumbai,53,25,38,15981.48,8,Electronics,3,1,Champions
+CUST2436,30,Female,Kolkata,12,23,10,2914.47,9,Groceries,1,2,Loyal Customers
+CUST2437,36,Female,Kolkata,22,61,4,2993.01,5,Sports,1,2,Loyal Customers
+CUST2438,51,Female,Pune,15,38,10,2801.92,8,Groceries,5,2,Loyal Customers
+CUST2439,21,Male,Kolkata,18,103,6,1101.34,4,Home & Living,3,3,Lost Customers
+CUST2440,55,Female,Kolkata,11,249,1,929.92,4,Sports,0,0,Lost Customers
+CUST2441,38,Male,Delhi,45,13,40,8633.53,10,Fashion,9,1,Champions
+CUST2442,49,Male,Mumbai,12,77,8,2597.73,6,Fashion,4,2,Loyal Customers
+CUST2443,44,Male,Mumbai,17,34,15,2061.45,8,Groceries,3,2,Loyal Customers
+CUST2444,25,Male,Delhi,10,164,3,972.9,4,Sports,1,3,Lost Customers
+CUST2445,30,Male,Mumbai,48,8,28,10351.94,8,Fashion,13,1,Champions
+CUST2446,43,Male,Delhi,9,91,7,1961.52,6,Sports,1,2,Loyal Customers
+CUST2447,54,Female,Mumbai,10,239,4,508.97,4,Home & Living,2,0,Lost Customers
+CUST2448,34,Female,Delhi,2,278,1,484.01,1,Electronics,0,3,Lost Customers
+CUST2449,26,Male,Kolkata,19,103,6,924.31,6,Electronics,0,3,Lost Customers
+CUST2450,37,Male,Jaipur,13,29,11,4209.82,8,Groceries,0,2,Loyal Customers
+CUST2451,32,Female,Kolkata,8,114,3,1342.41,6,Fashion,0,3,Lost Customers
+CUST2452,30,Male,Bangalore,10,173,3,977.39,3,Groceries,1,3,Lost Customers
+CUST2453,49,Male,Bangalore,19,111,8,1068.79,4,Home & Living,4,0,Lost Customers
+CUST2454,29,Female,Pune,35,16,32,19837.76,10,Sports,5,1,Champions
+CUST2455,21,Male,Pune,10,236,1,188.59,3,Fashion,0,3,Lost Customers
+CUST2456,43,Female,Bangalore,12,94,3,1913.91,4,Sports,1,0,Lost Customers
+CUST2457,29,Female,Hyderabad,19,149,4,2260.97,5,Groceries,0,3,Lost Customers
+CUST2458,54,Female,Jaipur,24,29,14,2866.95,7,Sports,5,2,Loyal Customers
+CUST2459,54,Female,Pune,7,141,7,549.33,6,Sports,1,0,Lost Customers
+CUST2460,32,Male,Mumbai,16,38,9,2227.32,8,Home & Living,2,2,Loyal Customers
+CUST2461,50,Male,Delhi,17,123,7,1632.54,4,Electronics,0,0,Lost Customers
+CUST2462,28,Female,Delhi,34,18,16,18098.66,8,Electronics,4,1,Champions
+CUST2463,47,Female,Bangalore,13,143,7,2518.76,6,Sports,0,0,Lost Customers
+CUST2464,22,Female,Hyderabad,9,305,3,348.12,3,Sports,0,3,Lost Customers
+CUST2465,37,Female,Jaipur,30,29,29,19400.19,9,Fashion,13,1,Champions
+CUST2466,37,Male,Mumbai,7,171,1,586.88,3,Fashion,0,3,Lost Customers
+CUST2467,42,Female,Chennai,21,12,15,6639.85,7,Groceries,4,2,Loyal Customers
+CUST2468,32,Female,Mumbai,10,320,1,396.22,2,Electronics,0,3,Lost Customers
+CUST2469,21,Female,Kolkata,19,68,9,2591.78,5,Fashion,4,3,Lost Customers
+CUST2470,21,Male,Delhi,16,134,8,651.12,5,Electronics,0,3,Lost Customers
+CUST2471,57,Female,Hyderabad,21,103,9,1041.91,6,Groceries,1,0,Lost Customers
+CUST2472,56,Female,Bangalore,11,284,2,678.32,3,Groceries,1,0,Lost Customers
+CUST2473,48,Female,Bangalore,26,26,10,6042.3,9,Fashion,3,2,Loyal Customers
+CUST2474,28,Male,Pune,15,18,14,4017.95,7,Fashion,5,2,Loyal Customers
+CUST2475,28,Male,Hyderabad,22,128,5,1946.75,5,Groceries,1,3,Lost Customers
+CUST2476,23,Male,Pune,2,269,2,673.26,1,Groceries,0,3,Lost Customers
+CUST2477,31,Male,Jaipur,23,110,3,1510.78,4,Fashion,0,3,Lost Customers
+CUST2478,43,Male,Hyderabad,7,66,3,629.3,6,Groceries,0,2,Loyal Customers
+CUST2479,41,Female,Pune,24,30,12,5060.75,6,Groceries,4,2,Loyal Customers
+CUST2480,36,Male,Delhi,5,268,3,654.83,1,Electronics,1,3,Lost Customers
+CUST2481,42,Female,Jaipur,41,26,45,10252.84,8,Fashion,18,1,Champions
+CUST2482,28,Female,Mumbai,30,24,19,3446.41,6,Home & Living,5,2,Loyal Customers
+CUST2483,42,Female,Pune,33,15,44,17300.89,10,Groceries,19,1,Champions
+CUST2484,28,Female,Delhi,30,20,13,6117.25,8,Groceries,3,2,Loyal Customers
+CUST2485,51,Female,Pune,35,52,12,4893.48,7,Home & Living,0,2,Loyal Customers
+CUST2486,54,Male,Pune,17,19,9,2567.77,8,Home & Living,1,2,Loyal Customers
+CUST2487,28,Female,Hyderabad,10,104,3,2038.77,5,Fashion,1,3,Lost Customers
+CUST2488,32,Male,Mumbai,28,30,12,4368.92,9,Electronics,4,2,Loyal Customers
+CUST2489,49,Female,Kolkata,19,16,14,2364.59,6,Fashion,6,2,Loyal Customers
+CUST2490,37,Male,Kolkata,33,56,9,6192.67,7,Groceries,3,2,Loyal Customers
+CUST2491,43,Female,Mumbai,33,55,11,5070.16,6,Fashion,5,2,Loyal Customers
+CUST2492,51,Female,Bangalore,27,48,15,3737.79,6,Sports,3,2,Loyal Customers
+CUST2493,25,Female,Chennai,31,19,40,14082.94,10,Groceries,20,1,Champions
+CUST2494,38,Male,Mumbai,6,117,7,681.71,4,Home & Living,0,3,Lost Customers
+CUST2495,25,Male,Chennai,22,82,7,1983.18,5,Home & Living,3,3,Lost Customers
+CUST2496,45,Male,Chennai,16,131,7,904.04,4,Sports,3,0,Lost Customers
+CUST2497,40,Male,Jaipur,20,49,8,2062.96,7,Groceries,3,2,Loyal Customers
+CUST2498,30,Female,Mumbai,30,58,14,4545.01,8,Fashion,4,2,Loyal Customers
+CUST2499,18,Female,Kolkata,9,199,2,714.23,2,Electronics,1,3,Lost Customers
+CUST2500,30,Female,Jaipur,28,27,8,4426.27,8,Home & Living,0,2,Loyal Customers
+CUST2501,36,Male,Bangalore,23,49,8,6251.05,6,Home & Living,4,2,Loyal Customers
+CUST2502,28,Female,Chennai,37,22,39,12096.42,9,Electronics,1,1,Champions
+CUST2503,31,Female,Mumbai,27,17,11,2514.16,7,Electronics,3,2,Loyal Customers
+CUST2504,34,Female,Kolkata,12,38,15,2165.87,8,Electronics,2,2,Loyal Customers
+CUST2505,40,Female,Pune,12,10,8,5880.7,9,Home & Living,3,2,Loyal Customers
+CUST2506,34,Male,Hyderabad,15,148,6,2081.82,6,Home & Living,0,3,Lost Customers
+CUST2507,45,Male,Jaipur,26,21,8,2196.95,7,Fashion,1,2,Loyal Customers
+CUST2508,25,Male,Jaipur,19,68,7,2901.85,4,Electronics,2,3,Lost Customers
+CUST2509,54,Female,Kolkata,9,146,5,1039.96,5,Home & Living,1,0,Lost Customers
+CUST2510,63,Male,Delhi,3,155,1,405.08,1,Fashion,0,0,Lost Customers
+CUST2511,46,Male,Hyderabad,23,126,4,2254.88,6,Sports,2,2,Loyal Customers
+CUST2512,55,Female,Jaipur,2,197,2,410.05,3,Electronics,1,0,Lost Customers
+CUST2513,32,Male,Pune,45,4,19,15794.96,9,Sports,4,1,Champions
+CUST2514,29,Female,Mumbai,46,3,37,7822.62,10,Sports,1,1,Champions
+CUST2515,32,Male,Jaipur,27,22,22,14621.91,9,Fashion,4,1,Champions
+CUST2516,37,Male,Bangalore,17,146,3,2964.08,4,Home & Living,0,3,Lost Customers
+CUST2517,56,Male,Mumbai,3,212,4,550.45,3,Sports,2,0,Lost Customers
+CUST2518,54,Male,Jaipur,29,28,8,5309.59,9,Groceries,3,2,Loyal Customers
+CUST2519,28,Female,Mumbai,1,250,1,146.61,3,Fashion,0,3,Lost Customers
+CUST2520,26,Female,Delhi,42,2,21,12450.59,9,Electronics,7,1,Champions
+CUST2521,37,Female,Kolkata,9,224,1,326.81,4,Fashion,0,3,Lost Customers
+CUST2522,40,Male,Chennai,19,33,8,3777.25,8,Sports,2,2,Loyal Customers
+CUST2523,40,Female,Hyderabad,54,21,18,9272.01,9,Groceries,5,1,Champions
+CUST2524,34,Male,Hyderabad,13,42,12,6504.34,7,Fashion,0,2,Loyal Customers
+CUST2525,31,Female,Mumbai,31,37,8,6119.93,9,Fashion,2,2,Loyal Customers
+CUST2526,39,Female,Chennai,20,52,8,5317.29,8,Home & Living,0,2,Loyal Customers
+CUST2527,44,Male,Bangalore,14,14,9,4691.0,8,Fashion,1,2,Loyal Customers
+CUST2528,59,Male,Kolkata,5,185,3,164.54,3,Sports,1,0,Lost Customers
+CUST2529,31,Male,Bangalore,23,21,10,6400.53,7,Groceries,1,2,Loyal Customers
+CUST2530,52,Male,Jaipur,24,57,8,5904.87,6,Sports,2,2,Loyal Customers
+CUST2531,52,Female,Chennai,16,97,3,1605.81,6,Home & Living,0,0,Lost Customers
+CUST2532,34,Female,Pune,17,69,3,1130.25,5,Sports,1,3,Lost Customers
+CUST2533,40,Female,Mumbai,28,21,17,4555.04,8,Fashion,0,2,Loyal Customers
+CUST2534,51,Female,Hyderabad,29,56,19,2212.62,9,Home & Living,1,2,Loyal Customers
+CUST2535,25,Female,Pune,38,27,34,10374.49,9,Groceries,14,1,Champions
+CUST2536,27,Female,Pune,30,27,19,16961.27,9,Electronics,2,1,Champions
+CUST2537,42,Male,Pune,23,66,6,2391.73,4,Home & Living,0,2,Loyal Customers
+CUST2538,32,Female,Kolkata,38,9,29,5861.53,10,Fashion,1,1,Champions
+CUST2539,51,Male,Delhi,34,45,11,5694.14,7,Electronics,4,2,Loyal Customers
+CUST2540,39,Female,Jaipur,7,128,4,2510.99,5,Home & Living,1,3,Lost Customers
+CUST2541,38,Male,Delhi,35,25,34,14399.38,8,Groceries,5,1,Champions
+CUST2542,43,Male,Chennai,10,104,8,2659.89,4,Groceries,4,0,Lost Customers
+CUST2543,50,Female,Chennai,15,25,9,6362.07,6,Groceries,2,2,Loyal Customers
+CUST2544,35,Male,Kolkata,7,282,4,114.55,2,Electronics,0,3,Lost Customers
+CUST2545,40,Male,Chennai,15,50,17,4826.06,6,Sports,3,2,Loyal Customers
+CUST2546,22,Female,Jaipur,6,233,1,170.82,2,Fashion,0,3,Lost Customers
+CUST2547,44,Female,Kolkata,18,96,7,2013.93,6,Home & Living,0,2,Loyal Customers
+CUST2548,34,Male,Chennai,34,21,34,14196.83,8,Groceries,1,1,Champions
+CUST2549,20,Female,Pune,8,97,7,1527.9,6,Home & Living,1,3,Lost Customers
+CUST2550,32,Female,Mumbai,6,335,2,153.57,2,Groceries,0,3,Lost Customers
+CUST2551,48,Male,Chennai,14,67,5,1759.33,6,Groceries,2,2,Loyal Customers
+CUST2552,26,Male,Bangalore,4,303,1,244.31,2,Sports,0,3,Lost Customers
+CUST2553,41,Female,Bangalore,11,285,2,788.56,1,Fashion,0,0,Lost Customers
+CUST2554,52,Female,Jaipur,18,35,9,2376.61,9,Home & Living,0,2,Loyal Customers
+CUST2555,31,Female,Bangalore,21,12,13,3925.08,6,Electronics,0,2,Loyal Customers
+CUST2556,46,Female,Pune,16,79,8,2443.33,6,Electronics,3,2,Loyal Customers
+CUST2557,49,Male,Kolkata,12,19,8,5246.21,9,Electronics,3,2,Loyal Customers
+CUST2558,52,Female,Pune,4,303,1,946.57,2,Electronics,0,0,Lost Customers
+CUST2559,54,Female,Delhi,6,299,1,639.36,3,Groceries,0,0,Lost Customers
+CUST2560,39,Female,Kolkata,16,41,11,4689.62,7,Electronics,4,2,Loyal Customers
+CUST2561,36,Female,Hyderabad,21,33,14,5573.46,7,Sports,5,2,Loyal Customers
+CUST2562,37,Female,Hyderabad,18,136,9,2210.18,5,Electronics,4,3,Lost Customers
+CUST2563,30,Male,Chennai,23,42,11,3453.25,8,Fashion,3,2,Loyal Customers
+CUST2564,56,Female,Bangalore,8,183,3,746.98,1,Sports,1,0,Lost Customers
+CUST2565,44,Male,Kolkata,21,29,13,6179.62,9,Sports,1,2,Loyal Customers
+CUST2566,21,Female,Jaipur,17,97,3,629.16,6,Sports,0,3,Lost Customers
+CUST2567,31,Female,Kolkata,38,26,49,16216.65,8,Electronics,3,1,Champions
+CUST2568,34,Female,Hyderabad,17,81,5,932.31,6,Fashion,1,2,Loyal Customers
+CUST2569,42,Female,Delhi,24,18,9,2592.01,9,Home & Living,2,2,Loyal Customers
+CUST2570,27,Female,Delhi,6,78,3,771.77,5,Groceries,1,3,Lost Customers
+CUST2571,38,Female,Kolkata,29,11,17,16958.89,10,Fashion,5,1,Champions
+CUST2572,34,Male,Mumbai,17,140,5,680.78,4,Sports,0,3,Lost Customers
+CUST2573,20,Male,Hyderabad,10,334,3,933.57,2,Fashion,1,3,Lost Customers
+CUST2574,50,Male,Bangalore,34,33,18,3956.68,7,Fashion,2,2,Loyal Customers
+CUST2575,27,Male,Jaipur,28,2,29,13829.66,10,Sports,0,1,Champions
+CUST2576,32,Female,Mumbai,30,26,31,13178.59,9,Electronics,14,1,Champions
+CUST2577,24,Male,Hyderabad,9,111,5,636.03,4,Fashion,0,3,Lost Customers
+CUST2578,48,Male,Chennai,9,67,4,1313.48,6,Sports,0,0,Lost Customers
+CUST2579,46,Male,Kolkata,23,41,19,3383.11,9,Electronics,1,2,Loyal Customers
+CUST2580,30,Female,Bangalore,33,52,14,4932.95,7,Sports,1,2,Loyal Customers
+CUST2581,50,Female,Delhi,34,59,13,5663.1,6,Sports,3,2,Loyal Customers
+CUST2582,20,Male,Kolkata,20,82,6,545.8,4,Groceries,2,3,Lost Customers
+CUST2583,40,Male,Pune,28,59,19,4605.48,7,Sports,6,2,Loyal Customers
+CUST2584,18,Male,Hyderabad,11,246,1,957.18,3,Groceries,0,3,Lost Customers
+CUST2585,41,Female,Jaipur,37,26,39,11460.58,8,Groceries,5,1,Champions
+CUST2586,59,Male,Kolkata,18,113,5,1991.66,5,Home & Living,0,0,Lost Customers
+CUST2587,32,Female,Mumbai,25,46,10,2505.76,8,Groceries,1,2,Loyal Customers
+CUST2588,41,Male,Kolkata,31,41,14,3067.49,9,Home & Living,5,2,Loyal Customers
+CUST2589,25,Female,Kolkata,9,117,8,558.76,6,Home & Living,4,3,Lost Customers
+CUST2590,22,Female,Bangalore,8,142,8,2063.39,5,Groceries,4,3,Lost Customers
+CUST2591,32,Female,Kolkata,3,209,2,868.6,1,Groceries,1,3,Lost Customers
+CUST2592,42,Male,Bangalore,35,8,15,7307.75,9,Home & Living,0,2,Loyal Customers
+CUST2593,39,Female,Bangalore,30,3,20,8118.33,10,Electronics,6,2,Loyal Customers
+CUST2594,45,Male,Bangalore,13,77,8,2829.02,4,Sports,2,0,Lost Customers
+CUST2595,46,Male,Mumbai,14,90,9,1563.76,4,Fashion,3,0,Lost Customers
+CUST2596,28,Male,Kolkata,31,53,18,4175.06,9,Fashion,1,2,Loyal Customers
+CUST2597,38,Female,Mumbai,48,16,18,12523.68,10,Fashion,0,1,Champions
+CUST2598,26,Male,Mumbai,47,26,24,6203.12,9,Groceries,0,1,Champions
+CUST2599,55,Female,Delhi,11,351,2,250.63,2,Electronics,1,0,Lost Customers
+CUST2600,29,Female,Kolkata,38,3,29,10000.96,10,Fashion,7,1,Champions
+CUST2601,52,Male,Delhi,35,18,19,3417.34,7,Home & Living,8,2,Loyal Customers
+CUST2602,43,Female,Delhi,21,57,19,3462.01,6,Groceries,2,2,Loyal Customers
+CUST2603,42,Male,Pune,24,52,13,6709.8,7,Sports,1,2,Loyal Customers
+CUST2604,39,Male,Pune,50,23,33,5177.83,8,Home & Living,4,1,Champions
+CUST2605,33,Male,Mumbai,26,53,17,4650.97,9,Home & Living,8,2,Loyal Customers
+CUST2606,37,Male,Hyderabad,31,19,48,8238.88,10,Sports,11,1,Champions
+CUST2607,43,Female,Kolkata,8,257,1,478.68,1,Home & Living,0,0,Lost Customers
+CUST2608,48,Female,Chennai,19,47,16,4262.17,9,Fashion,3,2,Loyal Customers
+CUST2609,30,Male,Kolkata,25,55,9,3185.74,6,Electronics,0,2,Loyal Customers
+CUST2610,45,Female,Pune,5,254,2,881.33,1,Electronics,0,0,Lost Customers
+CUST2611,50,Female,Kolkata,7,63,5,1233.17,6,Groceries,1,0,Lost Customers
+CUST2612,29,Female,Bangalore,26,34,13,3777.68,9,Fashion,5,2,Loyal Customers
+CUST2613,30,Male,Delhi,12,36,13,2374.72,9,Groceries,1,2,Loyal Customers
+CUST2614,36,Female,Bangalore,18,13,11,3832.28,9,Home & Living,3,2,Loyal Customers
+CUST2615,41,Male,Mumbai,21,133,4,1091.59,6,Fashion,0,2,Loyal Customers
+CUST2616,21,Male,Pune,5,292,4,673.57,1,Groceries,2,3,Lost Customers
+CUST2617,56,Male,Kolkata,15,107,8,1535.69,5,Home & Living,1,0,Lost Customers
+CUST2618,37,Male,Kolkata,7,70,8,1581.44,6,Fashion,4,2,Loyal Customers
+CUST2619,28,Male,Jaipur,12,60,8,1248.53,4,Sports,3,3,Lost Customers
+CUST2620,38,Female,Pune,31,27,8,4736.23,6,Sports,3,2,Loyal Customers
+CUST2621,30,Male,Jaipur,49,1,29,17516.34,8,Groceries,2,1,Champions
+CUST2622,58,Male,Pune,9,113,8,605.67,4,Fashion,4,0,Lost Customers
+CUST2623,43,Male,Kolkata,5,185,4,976.54,2,Groceries,2,0,Lost Customers
+CUST2624,41,Female,Delhi,47,28,22,15116.62,9,Home & Living,1,1,Champions
+CUST2625,27,Male,Delhi,12,61,4,2231.77,5,Home & Living,1,3,Lost Customers
+CUST2626,45,Male,Kolkata,33,24,18,3791.21,7,Home & Living,3,2,Loyal Customers
+CUST2627,40,Male,Chennai,35,22,18,2531.53,7,Sports,2,2,Loyal Customers
+CUST2628,44,Female,Chennai,38,13,18,11429.72,8,Fashion,0,1,Champions
+CUST2629,40,Male,Pune,24,47,10,6010.89,6,Sports,1,2,Loyal Customers
+CUST2630,29,Female,Hyderabad,18,62,8,1591.12,4,Fashion,2,3,Lost Customers
+CUST2631,42,Male,Pune,20,16,17,5461.68,8,Home & Living,1,2,Loyal Customers
+CUST2632,31,Female,Delhi,13,138,4,1485.62,5,Sports,2,3,Lost Customers
+CUST2633,38,Female,Kolkata,16,127,8,1383.42,4,Sports,0,3,Lost Customers
+CUST2634,44,Female,Jaipur,4,283,3,959.2,2,Fashion,0,0,Lost Customers
+CUST2635,30,Male,Mumbai,15,32,8,6622.85,9,Fashion,1,2,Loyal Customers
+CUST2636,33,Female,Mumbai,31,36,17,4651.1,8,Groceries,0,2,Loyal Customers
+CUST2637,26,Male,Delhi,51,21,40,18619.44,9,Groceries,12,1,Champions
+CUST2638,46,Male,Bangalore,8,264,1,857.52,2,Groceries,0,0,Lost Customers
+CUST2639,31,Female,Mumbai,6,332,1,964.99,2,Electronics,0,3,Lost Customers
+CUST2640,32,Male,Bangalore,33,49,17,6646.74,7,Home & Living,5,2,Loyal Customers
+CUST2641,28,Female,Kolkata,9,291,3,487.96,2,Home & Living,0,3,Lost Customers
+CUST2642,47,Male,Bangalore,26,15,8,6249.88,7,Groceries,4,2,Loyal Customers
+CUST2643,57,Female,Kolkata,6,140,9,1954.46,6,Groceries,3,0,Lost Customers
+CUST2644,38,Male,Mumbai,36,22,44,14751.51,9,Electronics,8,1,Champions
+CUST2645,53,Female,Delhi,14,107,6,696.77,6,Electronics,3,0,Lost Customers
+CUST2646,34,Female,Jaipur,33,28,35,19728.77,8,Groceries,0,1,Champions
+CUST2647,29,Female,Pune,2,217,4,744.48,3,Sports,1,3,Lost Customers
+CUST2648,46,Female,Jaipur,15,101,4,2316.18,5,Electronics,0,0,Lost Customers
+CUST2649,50,Male,Bangalore,22,88,6,2937.75,4,Electronics,1,0,Lost Customers
+CUST2650,40,Female,Bangalore,39,8,19,15113.55,8,Home & Living,7,1,Champions
+CUST2651,42,Female,Hyderabad,29,17,14,3693.2,7,Home & Living,6,2,Loyal Customers
+CUST2652,47,Female,Bangalore,20,47,9,2182.85,9,Groceries,1,2,Loyal Customers
+CUST2653,46,Female,Hyderabad,22,13,13,6793.49,6,Home & Living,1,2,Loyal Customers
+CUST2654,27,Female,Delhi,46,24,46,7586.78,10,Home & Living,12,1,Champions
+CUST2655,30,Female,Chennai,9,275,1,257.0,2,Home & Living,0,3,Lost Customers
+CUST2656,32,Male,Pune,20,137,7,2892.22,6,Fashion,1,3,Lost Customers
+CUST2657,53,Male,Chennai,25,49,10,4746.38,7,Electronics,1,2,Loyal Customers
+CUST2658,51,Male,Chennai,17,30,17,4584.0,7,Home & Living,3,2,Loyal Customers
+CUST2659,31,Female,Jaipur,32,39,9,4321.35,6,Sports,4,2,Loyal Customers
+CUST2660,21,Male,Chennai,14,63,3,1750.23,6,Fashion,1,3,Lost Customers
+CUST2661,38,Male,Pune,15,57,16,3402.3,7,Groceries,8,2,Loyal Customers
+CUST2662,25,Female,Delhi,7,248,2,849.04,3,Electronics,0,3,Lost Customers
+CUST2663,43,Female,Chennai,20,54,17,6694.46,7,Fashion,8,2,Loyal Customers
+CUST2664,61,Male,Chennai,10,317,1,828.88,4,Groceries,0,0,Lost Customers
+CUST2665,53,Female,Delhi,2,247,4,277.93,2,Sports,2,0,Lost Customers
+CUST2666,32,Female,Bangalore,18,26,16,5381.2,7,Fashion,4,2,Loyal Customers
+CUST2667,37,Male,Jaipur,4,322,4,885.84,4,Sports,1,3,Lost Customers
+CUST2668,26,Female,Delhi,41,26,43,13058.08,8,Electronics,16,1,Champions
+CUST2669,44,Female,Delhi,5,172,2,831.81,1,Fashion,1,0,Lost Customers
+CUST2670,39,Male,Hyderabad,28,51,17,4156.83,8,Home & Living,4,2,Loyal Customers
+CUST2671,24,Male,Hyderabad,6,343,2,429.39,4,Sports,1,3,Lost Customers
+CUST2672,57,Female,Hyderabad,7,168,1,593.85,1,Home & Living,0,0,Lost Customers
+CUST2673,61,Male,Mumbai,9,281,4,523.39,2,Home & Living,2,0,Lost Customers
+CUST2674,24,Male,Pune,6,144,4,1037.48,4,Sports,1,3,Lost Customers
+CUST2675,48,Female,Chennai,26,14,17,4384.21,6,Fashion,3,2,Loyal Customers
+CUST2676,34,Female,Kolkata,36,27,41,10759.4,9,Electronics,9,1,Champions
+CUST2677,40,Male,Pune,19,31,15,6675.38,6,Electronics,4,2,Loyal Customers
+CUST2678,33,Female,Chennai,58,27,36,17831.24,9,Groceries,5,1,Champions
+CUST2679,33,Female,Chennai,20,121,9,1468.95,5,Home & Living,3,3,Lost Customers
+CUST2680,42,Female,Kolkata,29,48,18,2859.85,8,Groceries,7,2,Loyal Customers
+CUST2681,52,Male,Kolkata,5,297,1,352.35,2,Sports,0,0,Lost Customers
+CUST2682,31,Female,Hyderabad,21,83,3,1020.96,4,Groceries,0,3,Lost Customers
+CUST2683,27,Male,Chennai,8,308,4,449.89,1,Electronics,1,3,Lost Customers
+CUST2684,32,Female,Pune,54,6,16,17971.85,10,Groceries,0,1,Champions
+CUST2685,63,Female,Bangalore,3,321,2,578.08,2,Electronics,0,0,Lost Customers
+CUST2686,58,Male,Hyderabad,5,259,1,695.41,3,Electronics,0,0,Lost Customers
+CUST2687,35,Female,Bangalore,32,58,19,5923.68,8,Fashion,7,2,Loyal Customers
+CUST2688,21,Male,Hyderabad,7,127,4,1885.74,5,Home & Living,1,3,Lost Customers
+CUST2689,39,Male,Delhi,7,141,6,2864.34,6,Home & Living,3,3,Lost Customers
+CUST2690,34,Male,Kolkata,33,4,45,19192.96,8,Home & Living,18,1,Champions
+CUST2691,46,Male,Mumbai,23,45,10,2298.2,7,Home & Living,0,2,Loyal Customers
+CUST2692,32,Male,Kolkata,28,37,17,6920.7,7,Sports,5,2,Loyal Customers
+CUST2693,26,Female,Delhi,24,7,20,18107.3,8,Groceries,3,1,Champions
+CUST2694,41,Female,Chennai,14,46,14,6702.91,7,Electronics,3,2,Loyal Customers
+CUST2695,33,Male,Jaipur,50,18,47,8246.65,10,Home & Living,12,1,Champions
+CUST2696,34,Male,Pune,43,19,42,5504.14,8,Sports,11,1,Champions
+CUST2697,31,Male,Hyderabad,43,11,21,19308.43,9,Fashion,2,1,Champions
+CUST2698,40,Male,Jaipur,11,176,3,574.07,4,Groceries,1,3,Lost Customers
+CUST2699,42,Female,Delhi,25,47,11,2768.73,7,Fashion,1,2,Loyal Customers
+CUST2700,58,Male,Pune,11,214,4,949.76,3,Home & Living,2,0,Lost Customers
+CUST2701,47,Male,Bangalore,33,21,14,2780.89,7,Home & Living,4,2,Loyal Customers
+CUST2702,28,Male,Pune,19,19,10,5198.31,9,Electronics,2,2,Loyal Customers
+CUST2703,29,Male,Jaipur,14,42,12,5418.65,6,Sports,2,2,Loyal Customers
+CUST2704,39,Female,Mumbai,12,59,12,6999.08,9,Sports,3,2,Loyal Customers
+CUST2705,31,Female,Jaipur,31,20,36,18105.64,9,Home & Living,14,1,Champions
+CUST2706,40,Female,Hyderabad,21,67,8,1899.47,6,Home & Living,4,2,Loyal Customers
+CUST2707,32,Male,Kolkata,22,25,17,3323.47,6,Groceries,3,2,Loyal Customers
+CUST2708,21,Female,Mumbai,17,93,6,2032.14,6,Home & Living,3,3,Lost Customers
+CUST2709,28,Female,Chennai,9,96,4,1210.45,4,Fashion,2,3,Lost Customers
+CUST2710,41,Female,Delhi,27,27,45,16592.07,9,Fashion,11,1,Champions
+CUST2711,29,Female,Kolkata,31,2,40,9273.63,8,Electronics,2,1,Champions
+CUST2712,41,Female,Hyderabad,19,137,3,2495.51,5,Sports,1,0,Lost Customers
+CUST2713,38,Female,Bangalore,28,18,10,3576.19,9,Fashion,4,2,Loyal Customers
+CUST2714,40,Male,Mumbai,31,5,37,10844.84,9,Electronics,16,1,Champions
+CUST2715,59,Male,Pune,2,211,3,251.71,3,Electronics,0,0,Lost Customers
+CUST2716,35,Male,Bangalore,28,5,29,16338.1,8,Fashion,14,1,Champions
+CUST2717,59,Female,Kolkata,21,138,9,2948.06,6,Home & Living,4,0,Lost Customers
+CUST2718,25,Female,Delhi,11,158,1,305.28,3,Groceries,0,3,Lost Customers
+CUST2719,48,Female,Hyderabad,27,27,17,2714.29,6,Home & Living,4,2,Loyal Customers
+CUST2720,40,Female,Mumbai,37,14,46,19856.99,8,Sports,13,1,Champions
+CUST2721,34,Male,Kolkata,27,19,49,8094.38,10,Fashion,10,1,Champions
+CUST2722,32,Male,Jaipur,24,43,14,2404.35,6,Fashion,5,2,Loyal Customers
+CUST2723,35,Female,Delhi,41,20,27,15951.13,9,Groceries,5,1,Champions
+CUST2724,50,Female,Mumbai,23,60,5,981.89,5,Groceries,1,2,Loyal Customers
+CUST2725,33,Male,Jaipur,57,7,29,5204.87,8,Fashion,5,1,Champions
+CUST2726,32,Male,Chennai,23,40,12,4441.77,8,Electronics,3,2,Loyal Customers
+CUST2727,18,Female,Chennai,11,327,2,331.06,3,Electronics,1,3,Lost Customers
+CUST2728,51,Female,Delhi,3,181,4,811.59,3,Fashion,1,0,Lost Customers
+CUST2729,42,Male,Chennai,10,105,9,1056.32,6,Groceries,0,2,Loyal Customers
+CUST2730,52,Female,Kolkata,13,19,19,6690.36,8,Home & Living,1,2,Loyal Customers
+CUST2731,54,Female,Pune,10,73,4,2521.28,4,Home & Living,1,0,Lost Customers
+CUST2732,48,Female,Delhi,27,18,17,6448.79,8,Home & Living,7,2,Loyal Customers
+CUST2733,46,Male,Pune,20,57,10,4322.67,9,Fashion,3,2,Loyal Customers
+CUST2734,42,Female,Mumbai,55,4,24,7741.83,9,Home & Living,12,1,Champions
+CUST2735,64,Female,Bangalore,8,293,4,290.67,2,Groceries,1,0,Lost Customers
+CUST2736,28,Male,Mumbai,34,37,14,2037.02,9,Electronics,0,2,Loyal Customers
+CUST2737,43,Male,Hyderabad,47,10,37,19444.64,8,Home & Living,2,1,Champions
+CUST2738,34,Female,Chennai,30,24,8,3890.71,8,Fashion,4,2,Loyal Customers
+CUST2739,34,Male,Delhi,16,57,10,2731.88,8,Electronics,4,2,Loyal Customers
+CUST2740,37,Male,Delhi,1,204,3,244.26,4,Home & Living,0,3,Lost Customers
+CUST2741,48,Male,Jaipur,15,78,5,2382.53,6,Sports,0,2,Loyal Customers
+CUST2742,31,Female,Kolkata,18,64,4,1142.79,5,Sports,0,3,Lost Customers
+CUST2743,35,Female,Bangalore,45,22,15,18608.71,10,Home & Living,5,1,Champions
+CUST2744,37,Female,Mumbai,33,37,14,5930.0,9,Electronics,1,2,Loyal Customers
+CUST2745,54,Female,Jaipur,27,29,17,3264.8,9,Electronics,2,2,Loyal Customers
+CUST2746,42,Female,Chennai,52,23,25,6841.1,10,Sports,12,1,Champions
+CUST2747,52,Female,Bangalore,30,35,15,4611.39,9,Electronics,5,2,Loyal Customers
+CUST2748,54,Female,Hyderabad,14,113,7,1950.55,4,Electronics,1,0,Lost Customers
+CUST2749,40,Female,Mumbai,45,21,35,19012.2,10,Fashion,9,1,Champions
+CUST2750,32,Male,Pune,23,47,12,2194.67,9,Fashion,6,2,Loyal Customers
+CUST2751,33,Female,Bangalore,20,25,16,2350.98,8,Groceries,8,2,Loyal Customers
+CUST2752,37,Male,Mumbai,50,4,30,18758.32,9,Sports,13,1,Champions
+CUST2753,34,Male,Hyderabad,19,14,9,6588.17,7,Electronics,2,2,Loyal Customers
+CUST2754,50,Male,Jaipur,5,180,3,178.07,3,Electronics,1,0,Lost Customers
+CUST2755,38,Female,Kolkata,9,190,3,461.73,2,Groceries,0,3,Lost Customers
+CUST2756,29,Female,Kolkata,1,169,1,977.26,2,Groceries,0,3,Lost Customers
+CUST2757,45,Female,Delhi,14,15,18,5425.95,8,Home & Living,1,2,Loyal Customers
+CUST2758,39,Male,Pune,56,9,40,10923.0,8,Fashion,18,1,Champions
+CUST2759,29,Male,Bangalore,34,33,12,3292.53,6,Electronics,4,2,Loyal Customers
+CUST2760,33,Female,Chennai,30,22,10,2154.49,8,Groceries,3,2,Loyal Customers
+CUST2761,27,Female,Pune,8,282,2,548.14,4,Fashion,0,3,Lost Customers
+CUST2762,32,Male,Pune,56,3,41,13976.93,9,Sports,11,1,Champions
+CUST2763,42,Male,Pune,21,44,9,6155.42,6,Electronics,1,2,Loyal Customers
+CUST2764,35,Female,Delhi,30,15,23,13605.84,10,Fashion,5,1,Champions
+CUST2765,46,Female,Chennai,17,14,12,3753.51,9,Fashion,6,2,Loyal Customers
+CUST2766,47,Male,Chennai,6,105,3,1658.69,5,Electronics,0,0,Lost Customers
+CUST2767,28,Female,Chennai,17,51,17,3604.86,6,Groceries,1,2,Loyal Customers
+CUST2768,53,Male,Pune,33,46,8,2129.91,8,Groceries,3,2,Loyal Customers
+CUST2769,50,Male,Jaipur,16,54,13,2958.5,7,Electronics,4,2,Loyal Customers
+CUST2770,49,Male,Chennai,16,54,8,4943.46,7,Electronics,0,2,Loyal Customers
+CUST2771,38,Male,Delhi,12,115,4,2602.31,4,Groceries,0,3,Lost Customers
+CUST2772,49,Female,Kolkata,8,204,4,319.93,1,Fashion,2,0,Lost Customers
+CUST2773,64,Male,Bangalore,4,298,4,231.48,4,Home & Living,2,0,Lost Customers
+CUST2774,20,Female,Delhi,20,77,6,1605.15,6,Fashion,3,3,Lost Customers
+CUST2775,28,Female,Jaipur,16,47,11,2545.94,9,Electronics,1,2,Loyal Customers
+CUST2776,30,Female,Jaipur,17,99,6,1710.11,4,Electronics,0,3,Lost Customers
+CUST2777,43,Female,Jaipur,13,37,9,5496.89,9,Fashion,2,2,Loyal Customers
+CUST2778,45,Male,Bangalore,14,13,13,2078.47,7,Sports,3,2,Loyal Customers
+CUST2779,41,Male,Pune,6,192,4,479.82,2,Groceries,0,0,Lost Customers
+CUST2780,30,Male,Kolkata,25,22,24,5949.79,8,Groceries,4,2,Loyal Customers
+CUST2781,53,Female,Mumbai,8,324,3,220.05,3,Electronics,0,0,Lost Customers
+CUST2782,49,Female,Mumbai,28,46,11,5780.08,7,Fashion,1,2,Loyal Customers
+CUST2783,43,Female,Hyderabad,9,145,8,651.38,6,Fashion,1,0,Lost Customers
+CUST2784,35,Male,Delhi,16,100,5,1802.08,4,Electronics,2,3,Lost Customers
+CUST2785,26,Female,Kolkata,7,360,1,322.8,4,Electronics,0,3,Lost Customers
+CUST2786,38,Female,Jaipur,22,142,9,2017.08,6,Sports,1,2,Loyal Customers
+CUST2787,20,Female,Chennai,16,76,4,1740.91,4,Sports,2,3,Lost Customers
+CUST2788,43,Male,Jaipur,32,12,45,15094.26,9,Sports,20,1,Champions
+CUST2789,31,Female,Mumbai,22,16,16,6977.83,9,Fashion,6,2,Loyal Customers
+CUST2790,28,Female,Bangalore,43,7,49,8495.5,8,Electronics,3,1,Champions
+CUST2791,54,Female,Pune,17,102,8,746.88,4,Electronics,4,0,Lost Customers
+CUST2792,44,Female,Kolkata,23,54,15,4341.13,7,Fashion,5,2,Loyal Customers
+CUST2793,32,Female,Pune,23,71,4,1645.04,6,Electronics,2,2,Loyal Customers
+CUST2794,35,Female,Bangalore,40,14,17,7347.62,8,Electronics,6,2,Loyal Customers
+CUST2795,43,Female,Mumbai,26,3,28,12827.24,9,Electronics,5,1,Champions
+CUST2796,46,Female,Kolkata,10,86,7,2262.24,5,Electronics,2,0,Lost Customers
+CUST2797,37,Female,Jaipur,30,10,24,17564.55,10,Home & Living,8,1,Champions
+CUST2798,37,Male,Delhi,42,3,22,6463.69,9,Electronics,11,1,Champions
+CUST2799,36,Female,Delhi,35,26,49,17834.42,9,Fashion,23,1,Champions
+CUST2800,28,Male,Jaipur,10,302,3,200.14,4,Groceries,0,3,Lost Customers
+CUST2801,36,Female,Kolkata,18,66,5,1396.56,4,Electronics,0,3,Lost Customers
+CUST2802,38,Male,Mumbai,35,23,18,4691.65,7,Home & Living,3,2,Loyal Customers
+CUST2803,51,Female,Bangalore,13,48,8,2697.33,7,Electronics,4,2,Loyal Customers
+CUST2804,30,Male,Kolkata,34,16,16,3226.15,7,Fashion,0,2,Loyal Customers
+CUST2805,20,Male,Delhi,10,73,5,1062.73,6,Fashion,0,3,Lost Customers
+CUST2806,21,Male,Jaipur,20,116,8,1578.0,4,Groceries,1,3,Lost Customers
+CUST2807,33,Female,Jaipur,32,23,47,15177.03,9,Groceries,19,1,Champions
+CUST2808,37,Female,Kolkata,57,19,40,5551.91,8,Groceries,16,1,Champions
+CUST2809,42,Male,Mumbai,44,16,27,10573.79,10,Electronics,2,1,Champions
+CUST2810,52,Male,Pune,11,65,8,1946.18,5,Home & Living,2,0,Lost Customers
+CUST2811,29,Female,Kolkata,23,142,3,2192.9,5,Sports,1,3,Lost Customers
+CUST2812,49,Female,Jaipur,22,25,9,4282.56,8,Electronics,2,2,Loyal Customers
+CUST2813,43,Male,Jaipur,32,5,26,11655.66,10,Home & Living,9,1,Champions
+CUST2814,29,Female,Chennai,55,22,46,16351.09,10,Fashion,12,1,Champions
+CUST2815,37,Female,Mumbai,5,215,3,705.71,1,Groceries,0,3,Lost Customers
+CUST2816,37,Male,Kolkata,35,49,14,3033.36,9,Groceries,0,2,Loyal Customers
+CUST2817,41,Female,Jaipur,13,108,8,1415.04,6,Home & Living,3,2,Loyal Customers
+CUST2818,43,Female,Jaipur,13,148,7,1816.72,4,Home & Living,0,0,Lost Customers
+CUST2819,44,Female,Delhi,13,21,8,4149.09,7,Groceries,4,2,Loyal Customers
+CUST2820,34,Male,Jaipur,25,52,9,2610.22,9,Home & Living,0,2,Loyal Customers
+CUST2821,40,Female,Bangalore,49,20,43,8371.4,8,Fashion,6,1,Champions
+CUST2822,32,Female,Chennai,15,132,3,1845.85,5,Sports,1,3,Lost Customers
+CUST2823,43,Female,Kolkata,18,120,5,1707.18,5,Home & Living,2,0,Lost Customers
+CUST2824,38,Male,Mumbai,16,137,8,607.24,5,Home & Living,1,3,Lost Customers
+CUST2825,37,Male,Jaipur,33,22,11,2727.84,6,Fashion,2,2,Loyal Customers
+CUST2826,25,Male,Kolkata,29,14,29,18300.9,10,Home & Living,4,1,Champions
+CUST2827,63,Male,Pune,2,215,1,202.89,1,Fashion,0,0,Lost Customers
+CUST2828,37,Male,Kolkata,21,132,9,2630.81,4,Sports,4,3,Lost Customers
+CUST2829,46,Female,Hyderabad,14,52,13,5833.62,9,Home & Living,1,2,Loyal Customers
+CUST2830,19,Female,Jaipur,5,152,2,169.78,3,Sports,1,3,Lost Customers
+CUST2831,42,Male,Mumbai,8,140,4,1448.98,4,Sports,0,0,Lost Customers
+CUST2832,40,Female,Delhi,19,84,8,1098.6,5,Groceries,2,2,Loyal Customers
+CUST2833,45,Female,Jaipur,9,68,7,1476.76,6,Sports,2,2,Loyal Customers
+CUST2834,25,Male,Kolkata,1,278,3,353.85,2,Groceries,0,3,Lost Customers
+CUST2835,30,Female,Delhi,11,70,9,2835.39,4,Home & Living,1,3,Lost Customers
+CUST2836,27,Female,Pune,28,4,42,12423.67,8,Sports,10,1,Champions
+CUST2837,40,Male,Bangalore,33,53,13,4345.51,9,Sports,3,2,Loyal Customers
+CUST2838,38,Female,Pune,7,160,3,746.74,1,Electronics,0,3,Lost Customers
+CUST2839,40,Male,Chennai,16,22,8,5057.66,7,Sports,1,2,Loyal Customers
+CUST2840,41,Female,Bangalore,17,25,10,4624.39,9,Home & Living,0,2,Loyal Customers
+CUST2841,37,Female,Pune,21,43,16,6253.9,7,Electronics,7,2,Loyal Customers
+CUST2842,42,Female,Jaipur,20,30,15,2309.86,9,Fashion,1,2,Loyal Customers
+CUST2843,59,Female,Jaipur,11,71,5,2723.21,4,Home & Living,0,0,Lost Customers
+CUST2844,39,Female,Mumbai,8,315,3,407.89,3,Sports,0,0,Lost Customers
+CUST2845,41,Female,Chennai,22,27,9,4409.72,8,Home & Living,0,2,Loyal Customers
+CUST2846,30,Male,Jaipur,27,19,46,11345.88,10,Fashion,22,1,Champions
+CUST2847,32,Male,Chennai,43,28,25,12271.12,9,Electronics,12,1,Champions
+CUST2848,50,Female,Mumbai,4,301,2,192.18,1,Electronics,0,0,Lost Customers
+CUST2849,26,Female,Bangalore,21,90,9,2077.66,5,Fashion,3,3,Lost Customers
+CUST2850,40,Female,Chennai,19,54,18,6884.64,9,Sports,2,2,Loyal Customers
+CUST2851,29,Female,Mumbai,3,209,1,432.4,1,Electronics,0,3,Lost Customers
+CUST2852,58,Male,Kolkata,6,270,3,690.35,4,Sports,0,0,Lost Customers
+CUST2853,56,Female,Bangalore,7,331,4,266.08,2,Home & Living,1,0,Lost Customers
+CUST2854,51,Female,Delhi,3,294,4,115.83,4,Sports,0,0,Lost Customers
+CUST2855,32,Male,Pune,27,16,17,5203.11,8,Home & Living,7,2,Loyal Customers
+CUST2856,39,Female,Hyderabad,17,96,8,2195.18,6,Fashion,0,2,Loyal Customers
+CUST2857,40,Female,Delhi,34,10,10,3651.08,7,Groceries,0,2,Loyal Customers
+CUST2858,48,Female,Hyderabad,2,229,4,683.85,2,Home & Living,0,0,Lost Customers
+CUST2859,35,Male,Delhi,18,124,9,926.89,5,Home & Living,3,3,Lost Customers
+CUST2860,30,Male,Jaipur,15,60,9,1511.2,4,Fashion,2,3,Lost Customers
+CUST2861,21,Female,Bangalore,12,81,6,2189.07,6,Home & Living,2,3,Lost Customers
+CUST2862,28,Female,Pune,30,15,19,9537.56,10,Fashion,9,1,Champions
+CUST2863,32,Male,Pune,12,23,16,4868.33,6,Home & Living,0,2,Loyal Customers
+CUST2864,23,Male,Bangalore,11,352,2,826.9,1,Sports,1,3,Lost Customers
+CUST2865,34,Female,Kolkata,11,311,4,220.87,2,Sports,2,3,Lost Customers
+CUST2866,29,Female,Pune,31,29,48,8766.68,8,Electronics,9,1,Champions
+CUST2867,42,Male,Mumbai,57,23,48,13023.17,8,Fashion,24,1,Champions
+CUST2868,32,Female,Delhi,55,7,21,5276.99,10,Fashion,0,1,Champions
+CUST2869,23,Female,Kolkata,17,75,7,2813.12,6,Sports,1,3,Lost Customers
+CUST2870,57,Male,Pune,8,332,3,195.02,3,Electronics,1,0,Lost Customers
+CUST2871,33,Male,Chennai,27,53,18,4199.1,7,Sports,0,2,Loyal Customers
+CUST2872,46,Male,Pune,18,36,11,3992.13,8,Sports,1,2,Loyal Customers
+CUST2873,31,Male,Kolkata,9,259,4,873.48,2,Home & Living,1,3,Lost Customers
+CUST2874,21,Female,Hyderabad,22,148,8,2574.81,6,Sports,1,3,Lost Customers
+CUST2875,36,Male,Delhi,35,12,10,5128.21,9,Electronics,3,2,Loyal Customers
+CUST2876,24,Female,Kolkata,14,145,7,1845.36,4,Home & Living,2,3,Lost Customers
+CUST2877,48,Male,Jaipur,22,39,18,4704.3,6,Fashion,6,2,Loyal Customers
+CUST2878,46,Female,Hyderabad,12,40,16,2946.05,8,Fashion,7,2,Loyal Customers
+CUST2879,56,Female,Jaipur,18,136,3,1225.74,5,Home & Living,1,0,Lost Customers
+CUST2880,53,Male,Hyderabad,13,73,5,1753.1,4,Home & Living,1,0,Lost Customers
+CUST2881,45,Female,Jaipur,9,264,4,569.89,4,Sports,1,0,Lost Customers
+CUST2882,45,Male,Mumbai,14,108,6,1028.68,4,Fashion,1,0,Lost Customers
+CUST2883,55,Female,Bangalore,18,112,9,1172.21,5,Fashion,2,0,Lost Customers
+CUST2884,39,Female,Chennai,40,27,16,10078.79,10,Fashion,0,1,Champions
+CUST2885,54,Male,Mumbai,26,54,12,3077.43,9,Groceries,1,2,Loyal Customers
+CUST2886,29,Female,Kolkata,40,21,22,12024.86,8,Electronics,11,1,Champions
+CUST2887,49,Male,Chennai,24,40,8,3422.8,9,Fashion,1,2,Loyal Customers
+CUST2888,49,Male,Delhi,13,139,4,2352.7,4,Electronics,2,0,Lost Customers
+CUST2889,46,Male,Delhi,4,316,1,279.41,4,Home & Living,0,0,Lost Customers
+CUST2890,28,Male,Jaipur,27,24,47,17282.49,8,Fashion,14,1,Champions
+CUST2891,39,Male,Jaipur,14,35,19,6343.4,9,Electronics,7,2,Loyal Customers
+CUST2892,36,Female,Chennai,10,273,4,811.67,2,Sports,1,3,Lost Customers
+CUST2893,49,Male,Kolkata,15,21,19,2345.76,6,Fashion,1,2,Loyal Customers
+CUST2894,49,Male,Kolkata,19,107,3,1766.38,5,Fashion,0,0,Lost Customers
+CUST2895,52,Male,Chennai,22,82,4,2454.6,4,Home & Living,1,0,Lost Customers
+CUST2896,33,Male,Pune,9,96,9,1837.77,4,Fashion,3,3,Lost Customers
+CUST2897,38,Female,Chennai,37,16,25,6905.8,9,Groceries,1,1,Champions
+CUST2898,43,Male,Kolkata,15,45,12,5437.91,8,Electronics,6,2,Loyal Customers
+CUST2899,52,Female,Chennai,22,75,8,2709.49,4,Fashion,4,0,Lost Customers
+CUST2900,42,Male,Kolkata,11,95,8,874.94,6,Groceries,3,2,Loyal Customers
+CUST2901,39,Male,Chennai,42,14,26,16531.02,8,Groceries,4,1,Champions
+CUST2902,39,Male,Mumbai,6,92,5,2606.13,6,Sports,1,3,Lost Customers
+CUST2903,37,Male,Kolkata,36,26,42,13382.26,9,Sports,21,1,Champions
+CUST2904,52,Female,Bangalore,20,122,8,1435.66,4,Sports,0,0,Lost Customers
+CUST2905,38,Male,Pune,12,34,8,4390.31,7,Sports,2,2,Loyal Customers
+CUST2906,27,Female,Kolkata,6,251,3,139.96,2,Home & Living,1,3,Lost Customers
+CUST2907,38,Female,Bangalore,34,54,11,2416.51,7,Groceries,2,2,Loyal Customers
+CUST2908,44,Male,Hyderabad,12,31,16,6789.56,8,Groceries,5,2,Loyal Customers
+CUST2909,25,Male,Bangalore,47,28,29,18010.18,10,Electronics,6,1,Champions
+CUST2910,51,Female,Delhi,12,42,16,5489.88,7,Home & Living,7,2,Loyal Customers
+CUST2911,21,Male,Mumbai,10,342,3,344.27,3,Sports,0,3,Lost Customers
+CUST2912,27,Male,Pune,7,288,3,754.98,1,Electronics,1,3,Lost Customers
+CUST2913,46,Male,Bangalore,13,48,8,6389.22,8,Electronics,1,2,Loyal Customers
+CUST2914,52,Male,Kolkata,18,12,13,5446.37,7,Home & Living,2,2,Loyal Customers
+CUST2915,40,Female,Jaipur,19,65,9,2075.71,6,Fashion,3,2,Loyal Customers
+CUST2916,19,Male,Pune,1,256,4,703.65,2,Groceries,2,3,Lost Customers
+CUST2917,37,Female,Mumbai,18,147,7,1099.36,4,Electronics,0,3,Lost Customers
+CUST2918,50,Female,Jaipur,32,42,14,6665.47,9,Fashion,5,2,Loyal Customers
+CUST2919,45,Male,Mumbai,27,48,11,2901.47,6,Electronics,5,2,Loyal Customers
+CUST2920,39,Male,Delhi,23,67,6,797.89,5,Fashion,3,2,Loyal Customers
+CUST2921,39,Female,Kolkata,50,23,49,6145.03,8,Groceries,14,1,Champions
+CUST2922,42,Male,Chennai,18,104,3,907.8,5,Fashion,1,0,Lost Customers
+CUST2923,33,Female,Delhi,22,37,14,4915.03,7,Electronics,2,2,Loyal Customers
+CUST2924,48,Female,Chennai,10,105,4,1041.71,5,Electronics,1,0,Lost Customers
+CUST2925,35,Female,Pune,27,21,27,11126.16,9,Electronics,3,1,Champions
+CUST2926,58,Male,Jaipur,6,93,4,1670.75,6,Fashion,2,0,Lost Customers
+CUST2927,48,Male,Delhi,26,51,14,2551.67,9,Groceries,1,2,Loyal Customers
+CUST2928,33,Female,Jaipur,21,120,6,799.71,6,Electronics,0,3,Lost Customers
+CUST2929,29,Male,Delhi,29,12,32,10602.83,8,Electronics,11,1,Champions
+CUST2930,36,Male,Chennai,6,100,9,1575.57,6,Sports,4,3,Lost Customers
+CUST2931,54,Male,Bangalore,18,139,4,814.29,6,Home & Living,2,0,Lost Customers
+CUST2932,50,Male,Jaipur,9,109,3,2465.29,6,Fashion,0,0,Lost Customers
+CUST2933,42,Male,Hyderabad,9,117,5,1223.86,4,Groceries,2,0,Lost Customers
+CUST2934,35,Male,Delhi,12,117,3,1025.71,6,Electronics,0,3,Lost Customers
+CUST2935,47,Male,Chennai,11,280,3,282.96,2,Electronics,0,0,Lost Customers
+CUST2936,31,Female,Jaipur,34,12,15,6564.29,7,Home & Living,1,2,Loyal Customers
+CUST2937,53,Male,Chennai,9,252,3,272.78,1,Groceries,0,0,Lost Customers
+CUST2938,38,Male,Chennai,31,34,16,2598.64,8,Fashion,4,2,Loyal Customers
+CUST2939,28,Female,Chennai,33,14,30,17910.53,9,Home & Living,13,1,Champions
+CUST2940,36,Female,Jaipur,43,9,29,19572.82,9,Sports,2,1,Champions
+CUST2941,48,Female,Hyderabad,31,44,18,5098.32,8,Fashion,2,2,Loyal Customers
+CUST2942,35,Male,Bangalore,10,101,7,1944.14,4,Fashion,1,3,Lost Customers
+CUST2943,58,Female,Jaipur,10,92,9,2281.52,4,Electronics,2,0,Lost Customers
+CUST2944,42,Male,Chennai,18,111,5,1792.54,4,Fashion,1,0,Lost Customers
+CUST2945,53,Male,Chennai,14,36,18,6678.76,9,Home & Living,3,2,Loyal Customers
+CUST2946,52,Female,Pune,23,14,17,6682.38,6,Groceries,2,2,Loyal Customers
+CUST2947,39,Female,Mumbai,34,6,34,14124.79,9,Electronics,17,1,Champions
+CUST2948,37,Female,Kolkata,32,40,11,3780.7,7,Sports,2,2,Loyal Customers
+CUST2949,41,Female,Jaipur,12,52,18,4698.24,6,Electronics,8,2,Loyal Customers
+CUST2950,28,Female,Kolkata,24,24,15,14723.28,10,Home & Living,3,1,Champions
+CUST2951,42,Male,Jaipur,26,38,11,3092.74,8,Home & Living,0,2,Loyal Customers
+CUST2952,39,Female,Delhi,10,100,3,2691.87,4,Fashion,1,3,Lost Customers
+CUST2953,52,Male,Pune,21,141,4,1339.9,6,Groceries,1,0,Lost Customers
+CUST2954,42,Female,Bangalore,1,358,4,854.36,2,Electronics,2,0,Lost Customers
+CUST2955,53,Male,Pune,3,262,4,432.72,2,Home & Living,2,0,Lost Customers
+CUST2956,53,Male,Kolkata,22,71,3,1192.47,4,Electronics,1,0,Lost Customers
+CUST2957,43,Male,Hyderabad,35,11,13,5827.66,8,Fashion,5,2,Loyal Customers
+CUST2958,33,Male,Jaipur,20,94,9,880.29,6,Fashion,2,2,Loyal Customers
+CUST2959,57,Female,Jaipur,18,78,4,1626.67,5,Electronics,2,0,Lost Customers
+CUST2960,39,Male,Pune,46,23,24,12693.95,8,Electronics,7,1,Champions
+CUST2961,33,Male,Mumbai,16,12,8,6308.29,7,Sports,2,2,Loyal Customers
+CUST2962,32,Female,Mumbai,5,359,4,711.42,3,Electronics,1,3,Lost Customers
+CUST2963,31,Male,Mumbai,15,28,12,6629.96,8,Home & Living,0,2,Loyal Customers
+CUST2964,46,Female,Jaipur,17,139,3,2854.55,5,Sports,0,0,Lost Customers
+CUST2965,59,Male,Hyderabad,15,92,3,2564.93,5,Sports,0,0,Lost Customers
+CUST2966,27,Male,Bangalore,45,10,46,16782.37,10,Electronics,1,1,Champions
+CUST2967,28,Female,Bangalore,18,20,17,5264.09,8,Groceries,5,2,Loyal Customers
+CUST2968,48,Female,Jaipur,26,48,14,4784.08,7,Groceries,2,2,Loyal Customers
+CUST2969,34,Male,Mumbai,41,23,29,11008.84,9,Fashion,13,1,Champions
+CUST2970,36,Female,Pune,47,13,26,13477.96,9,Electronics,0,1,Champions
+CUST2971,26,Female,Mumbai,5,216,2,635.95,1,Groceries,1,3,Lost Customers
+CUST2972,41,Female,Pune,25,25,16,4351.65,7,Home & Living,8,2,Loyal Customers
+CUST2973,30,Female,Bangalore,21,43,13,6796.65,9,Fashion,0,2,Loyal Customers
+CUST2974,45,Male,Kolkata,20,42,13,6471.68,9,Fashion,4,2,Loyal Customers
+CUST2975,18,Female,Kolkata,8,153,4,252.6,3,Electronics,2,3,Lost Customers
+CUST2976,45,Female,Kolkata,12,22,17,6491.3,6,Sports,3,2,Loyal Customers
+CUST2977,37,Female,Bangalore,33,19,17,5068.53,6,Home & Living,5,2,Loyal Customers
+CUST2978,58,Male,Delhi,2,241,4,958.22,4,Electronics,2,0,Lost Customers
+CUST2979,59,Female,Delhi,9,206,2,750.07,4,Groceries,0,0,Lost Customers
+CUST2980,44,Male,Chennai,31,9,27,7860.14,10,Sports,4,1,Champions
+CUST2981,36,Female,Delhi,3,212,3,964.54,2,Electronics,0,3,Lost Customers
+CUST2982,50,Female,Jaipur,22,49,9,3157.06,6,Electronics,0,2,Loyal Customers
+CUST2983,44,Female,Delhi,17,56,16,2173.61,9,Electronics,3,2,Loyal Customers
+CUST2984,32,Female,Pune,26,29,23,17245.55,8,Groceries,0,1,Champions
+CUST2985,39,Female,Kolkata,42,4,42,10883.72,9,Home & Living,15,1,Champions
+CUST2986,21,Female,Kolkata,21,132,6,733.11,4,Fashion,1,3,Lost Customers
+CUST2987,30,Male,Mumbai,12,49,11,5721.4,6,Fashion,1,2,Loyal Customers
+CUST2988,46,Female,Mumbai,26,15,14,3534.19,6,Home & Living,3,2,Loyal Customers
+CUST2989,48,Male,Hyderabad,12,102,7,1238.07,4,Fashion,0,0,Lost Customers
+CUST2990,47,Female,Bangalore,19,66,8,2822.09,5,Electronics,2,2,Loyal Customers
+CUST2991,32,Male,Delhi,26,14,46,6087.48,10,Electronics,11,1,Champions
+CUST2992,33,Male,Pune,23,67,5,2150.43,5,Electronics,0,2,Loyal Customers
+CUST2993,28,Female,Jaipur,56,10,39,17904.31,8,Home & Living,16,1,Champions
+CUST2994,21,Male,Kolkata,8,69,9,2022.01,5,Sports,0,3,Lost Customers
+CUST2995,44,Female,Bangalore,6,61,5,1227.7,5,Fashion,1,0,Lost Customers
+CUST2996,33,Female,Jaipur,2,328,2,201.2,4,Fashion,0,3,Lost Customers
+CUST2997,42,Female,Mumbai,52,13,39,12154.22,9,Home & Living,2,1,Champions
+CUST2998,34,Female,Bangalore,51,27,19,11931.72,9,Sports,2,1,Champions
+CUST2999,53,Female,Pune,24,46,11,5591.45,8,Sports,3,2,Loyal Customers
